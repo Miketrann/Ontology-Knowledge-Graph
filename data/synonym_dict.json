@@ -1,0 +1,6161 @@
+{
+  "an toàn, vệ sinh lao động": [
+    "atvslđ",
+    "vệ sinh công nghiệp",
+    "an toàn lao động"
+  ],
+  "atvslđ": [
+    "an toàn, vệ sinh lao động",
+    "vệ sinh công nghiệp",
+    "an toàn lao động"
+  ],
+  "vệ sinh công nghiệp": [
+    "an toàn, vệ sinh lao động",
+    "atvslđ",
+    "an toàn lao động"
+  ],
+  "an toàn lao động": [
+    "an toàn, vệ sinh lao động",
+    "atvslđ",
+    "vệ sinh công nghiệp"
+  ],
+  "ban lãnh đạo": [
+    "bgđ",
+    "quản lý",
+    "điều hành"
+  ],
+  "bgđ": [
+    "ban lãnh đạo",
+    "quản lý",
+    "điều hành"
+  ],
+  "quản lý": [
+    "ban lãnh đạo",
+    "bgđ",
+    "điều hành"
+  ],
+  "điều hành": [
+    "ban lãnh đạo",
+    "bgđ",
+    "quản lý"
+  ],
+  "ban trọng tài lao động": [
+    "trọng tài lao động",
+    "hội đồng trọng tài",
+    "cơ quan trọng tài"
+  ],
+  "trọng tài lao động": [
+    "ban trọng tài lao động",
+    "hội đồng trọng tài",
+    "cơ quan trọng tài",
+    "hòa giải viên lao động",
+    "người hòa giải",
+    "cán bộ hòa giải",
+    "trọng tài viên lao động",
+    "trọng tài viên",
+    "người giải quyết tranh chấp"
+  ],
+  "hội đồng trọng tài": [
+    "ban trọng tài lao động",
+    "trọng tài lao động",
+    "cơ quan trọng tài"
+  ],
+  "cơ quan trọng tài": [
+    "ban trọng tài lao động",
+    "trọng tài lao động",
+    "hội đồng trọng tài"
+  ],
+  "biên bản hòa giải thành": [
+    "biên bản hòa giải",
+    "hòa giải thành công",
+    "biên bản thỏa thuận"
+  ],
+  "biên bản hòa giải": [
+    "biên bản hòa giải thành",
+    "hòa giải thành công",
+    "biên bản thỏa thuận"
+  ],
+  "hòa giải thành công": [
+    "biên bản hòa giải thành",
+    "biên bản hòa giải",
+    "biên bản thỏa thuận"
+  ],
+  "biên bản thỏa thuận": [
+    "biên bản hòa giải thành",
+    "biên bản hòa giải",
+    "hòa giải thành công"
+  ],
+  "buồng tắm": [
+    "phòng tắm",
+    "buồng vệ sinh",
+    "khu tắm"
+  ],
+  "phòng tắm": [
+    "buồng tắm",
+    "buồng vệ sinh",
+    "khu tắm"
+  ],
+  "buồng vệ sinh": [
+    "buồng tắm",
+    "phòng tắm",
+    "khu tắm",
+    "nhà vệ sinh",
+    "phòng vệ sinh",
+    "buồng toilet"
+  ],
+  "khu tắm": [
+    "buồng tắm",
+    "phòng tắm",
+    "buồng vệ sinh"
+  ],
+  "nhà vệ sinh": [
+    "buồng vệ sinh",
+    "phòng vệ sinh",
+    "buồng toilet"
+  ],
+  "phòng vệ sinh": [
+    "buồng vệ sinh",
+    "nhà vệ sinh",
+    "buồng toilet"
+  ],
+  "buồng toilet": [
+    "buồng vệ sinh",
+    "nhà vệ sinh",
+    "phòng vệ sinh"
+  ],
+  "bình đẳng giới": [
+    "bình đẳng nam nữ",
+    "công bằng giới"
+  ],
+  "bình đẳng nam nữ": [
+    "bình đẳng giới",
+    "công bằng giới"
+  ],
+  "công bằng giới": [
+    "bình đẳng giới",
+    "bình đẳng nam nữ"
+  ],
+  "bảng lương": [
+    "bảng thanh toán",
+    "bảng lương tháng"
+  ],
+  "bảng thanh toán": [
+    "bảng lương",
+    "bảng lương tháng"
+  ],
+  "bảng lương tháng": [
+    "bảng lương",
+    "bảng thanh toán"
+  ],
+  "bảo hiểm tai nạn lao động": [
+    "bhtnlđ",
+    "bảo hiểm lao động"
+  ],
+  "bhtnlđ": [
+    "bảo hiểm tai nạn lao động",
+    "bảo hiểm lao động"
+  ],
+  "bảo hiểm lao động": [
+    "bảo hiểm tai nạn lao động",
+    "bhtnlđ"
+  ],
+  "bảo hiểm thất nghiệp": [
+    "bhtn",
+    "chế độ bảo hiểm thất nghiệp",
+    "chế độ thất nghiệp",
+    "quyền lợi thất nghiệp"
+  ],
+  "bhtn": [
+    "bảo hiểm thất nghiệp"
+  ],
+  "bảo hiểm xã hội": [
+    "bhxh",
+    "chế độ bảo hiểm xã hội",
+    "chế độ xã hội",
+    "quyền lợi xã hội",
+    "bảo hiểm",
+    "quỹ bảo hiểm"
+  ],
+  "bhxh": [
+    "bảo hiểm xã hội",
+    "cơ quan bảo hiểm xã hội",
+    "cơ quan bảo hiểm",
+    "cơ quan an sinh xã hội",
+    "luật bảo hiểm xã hội",
+    "bảo hiểm",
+    "quỹ bảo hiểm"
+  ],
+  "bảo hiểm y tế": [
+    "bhyt",
+    "chế độ bảo hiểm y tế",
+    "chế độ y tế",
+    "quyền lợi y tế",
+    "bảo hiểm sức khỏe",
+    "quỹ y tế"
+  ],
+  "bhyt": [
+    "bảo hiểm y tế",
+    "bảo hiểm sức khỏe",
+    "quỹ y tế"
+  ],
+  "bảo vệ thai sản": [
+    "bảo vệ mẹ bầu",
+    "chế độ thai sản"
+  ],
+  "bảo vệ mẹ bầu": [
+    "bảo vệ thai sản",
+    "chế độ thai sản"
+  ],
+  "chế độ thai sản": [
+    "bảo vệ thai sản",
+    "bảo vệ mẹ bầu",
+    "nghỉ thai sản",
+    "chế độ mẹ",
+    "phúc lợi thai sản",
+    "thai sản",
+    "phép thai sản"
+  ],
+  "bảo đảm an toàn, vệ sinh lao động": [
+    "đảm bảo atvslđ",
+    "bảo đảm vệ sinh lao động"
+  ],
+  "đảm bảo atvslđ": [
+    "bảo đảm an toàn, vệ sinh lao động",
+    "bảo đảm vệ sinh lao động"
+  ],
+  "bảo đảm vệ sinh lao động": [
+    "bảo đảm an toàn, vệ sinh lao động",
+    "đảm bảo atvslđ"
+  ],
+  "bảo đảm việc làm": [
+    "đảm bảo công việc",
+    "bảo đảm ổn định"
+  ],
+  "đảm bảo công việc": [
+    "bảo đảm việc làm",
+    "bảo đảm ổn định"
+  ],
+  "bảo đảm ổn định": [
+    "bảo đảm việc làm",
+    "đảm bảo công việc"
+  ],
+  "bệnh nghề nghiệp": [
+    "bệnh liên quan nghề",
+    "bệnh lao động",
+    "work-related illness"
+  ],
+  "bệnh liên quan nghề": [
+    "bệnh nghề nghiệp",
+    "bệnh lao động",
+    "work-related illness"
+  ],
+  "bệnh lao động": [
+    "bệnh nghề nghiệp",
+    "bệnh liên quan nghề",
+    "work-related illness"
+  ],
+  "work-related illness": [
+    "bệnh nghề nghiệp",
+    "bệnh liên quan nghề",
+    "bệnh lao động"
+  ],
+  "bồi thường thiệt hại": [
+    "bồi thường",
+    "đền bù thiệt hại"
+  ],
+  "bồi thường": [
+    "bồi thường thiệt hại",
+    "đền bù thiệt hại",
+    "xử lý bồi thường thiệt hại",
+    "xử lý thiệt hại",
+    "bồi hoàn"
+  ],
+  "đền bù thiệt hại": [
+    "bồi thường thiệt hại",
+    "bồi thường"
+  ],
+  "bộ lao động - thương binh và xã hội": [
+    "blđtbxh",
+    "bộ lđ-tb&xh"
+  ],
+  "blđtbxh": [
+    "bộ lao động - thương binh và xã hội",
+    "bộ lđ-tb&xh"
+  ],
+  "bộ lđ-tb&xh": [
+    "bộ lao động - thương binh và xã hội",
+    "blđtbxh"
+  ],
+  "bữa ăn": [
+    "bữa ăn trưa",
+    "bữa ăn chính",
+    "meal",
+    "lunch"
+  ],
+  "bữa ăn trưa": [
+    "bữa ăn",
+    "bữa ăn chính",
+    "meal",
+    "lunch"
+  ],
+  "bữa ăn chính": [
+    "bữa ăn",
+    "bữa ăn trưa",
+    "meal",
+    "lunch"
+  ],
+  "meal": [
+    "bữa ăn",
+    "bữa ăn trưa",
+    "bữa ăn chính",
+    "lunch"
+  ],
+  "lunch": [
+    "bữa ăn",
+    "bữa ăn trưa",
+    "bữa ăn chính",
+    "meal"
+  ],
+  "chi phí thương lượng, ký kết": [
+    "chi phí đàm phán",
+    "chi phí ký kết",
+    "chi phí thương thảo"
+  ],
+  "chi phí đàm phán": [
+    "chi phí thương lượng, ký kết",
+    "chi phí ký kết",
+    "chi phí thương thảo"
+  ],
+  "chi phí ký kết": [
+    "chi phí thương lượng, ký kết",
+    "chi phí đàm phán",
+    "chi phí thương thảo"
+  ],
+  "chi phí thương thảo": [
+    "chi phí thương lượng, ký kết",
+    "chi phí đàm phán",
+    "chi phí ký kết"
+  ],
+  "chi phí tuyển dụng lao động": [
+    "chi phí tuyển dụng",
+    "chi phí tìm nhân sự",
+    "chi phí tuyển chọn"
+  ],
+  "chi phí tuyển dụng": [
+    "chi phí tuyển dụng lao động",
+    "chi phí tìm nhân sự",
+    "chi phí tuyển chọn"
+  ],
+  "chi phí tìm nhân sự": [
+    "chi phí tuyển dụng lao động",
+    "chi phí tuyển dụng",
+    "chi phí tuyển chọn"
+  ],
+  "chi phí tuyển chọn": [
+    "chi phí tuyển dụng lao động",
+    "chi phí tuyển dụng",
+    "chi phí tìm nhân sự"
+  ],
+  "chi phí đào tạo": [
+    "chi phí huấn luyện",
+    "chi phí đào tạo nghề",
+    "chi phí phát triển",
+    "trách nhiệm hoàn trả chi phí đào tạo",
+    "hoàn trả đào tạo",
+    "trả lại chi phí"
+  ],
+  "chi phí huấn luyện": [
+    "chi phí đào tạo",
+    "chi phí đào tạo nghề",
+    "chi phí phát triển"
+  ],
+  "chi phí đào tạo nghề": [
+    "chi phí đào tạo",
+    "chi phí huấn luyện",
+    "chi phí phát triển"
+  ],
+  "chi phí phát triển": [
+    "chi phí đào tạo",
+    "chi phí huấn luyện",
+    "chi phí đào tạo nghề"
+  ],
+  "cho thuê lại lao động": [
+    "thuê lao động",
+    "cho thuê nhân sự",
+    "cho thuê công nhân",
+    "thuê lại lao động",
+    "cung ứng lao động",
+    "phái cử lao động"
+  ],
+  "thuê lao động": [
+    "cho thuê lại lao động",
+    "cho thuê nhân sự",
+    "cho thuê công nhân"
+  ],
+  "cho thuê nhân sự": [
+    "cho thuê lại lao động",
+    "thuê lao động",
+    "cho thuê công nhân"
+  ],
+  "cho thuê công nhân": [
+    "cho thuê lại lao động",
+    "thuê lao động",
+    "cho thuê nhân sự"
+  ],
+  "chuyển người lao động làm công việc khác": [
+    "chuyển công việc",
+    "điều chuyển lao động",
+    "chuyển đổi công việc"
+  ],
+  "chuyển công việc": [
+    "chuyển người lao động làm công việc khác",
+    "điều chuyển lao động",
+    "chuyển đổi công việc"
+  ],
+  "điều chuyển lao động": [
+    "chuyển người lao động làm công việc khác",
+    "chuyển công việc",
+    "chuyển đổi công việc"
+  ],
+  "chuyển đổi công việc": [
+    "chuyển người lao động làm công việc khác",
+    "chuyển công việc",
+    "điều chuyển lao động"
+  ],
+  "chính phủ": [
+    "nhà nước",
+    "cơ quan chính phủ",
+    "chính quyền",
+    "cơ quan nhà nước",
+    "nhà cầm quyền"
+  ],
+  "nhà nước": [
+    "chính phủ",
+    "cơ quan chính phủ",
+    "chính quyền",
+    "cơ quan nhà nước",
+    "nhà cầm quyền"
+  ],
+  "cơ quan chính phủ": [
+    "chính phủ",
+    "nhà nước",
+    "chính quyền"
+  ],
+  "chính quyền": [
+    "chính phủ",
+    "nhà nước",
+    "cơ quan chính phủ"
+  ],
+  "chính sách giảm thuế": [
+    "chính sách thuế",
+    "giảm thuế",
+    "ưu đãi thuế"
+  ],
+  "chính sách thuế": [
+    "chính sách giảm thuế",
+    "giảm thuế",
+    "ưu đãi thuế"
+  ],
+  "giảm thuế": [
+    "chính sách giảm thuế",
+    "chính sách thuế",
+    "ưu đãi thuế"
+  ],
+  "ưu đãi thuế": [
+    "chính sách giảm thuế",
+    "chính sách thuế",
+    "giảm thuế"
+  ],
+  "chính sách tiền lương": [
+    "chế độ lương",
+    "chính sách đãi ngộ",
+    "chính sách trả lương"
+  ],
+  "chế độ lương": [
+    "chính sách tiền lương",
+    "chính sách đãi ngộ",
+    "chính sách trả lương"
+  ],
+  "chính sách đãi ngộ": [
+    "chính sách tiền lương",
+    "chế độ lương",
+    "chính sách trả lương"
+  ],
+  "chính sách trả lương": [
+    "chính sách tiền lương",
+    "chế độ lương",
+    "chính sách đãi ngộ"
+  ],
+  "chính sách, pháp luật của nhà nước": [
+    "pháp luật nhà nước",
+    "chính sách nhà nước",
+    "quy định nhà nước"
+  ],
+  "pháp luật nhà nước": [
+    "chính sách, pháp luật của nhà nước",
+    "chính sách nhà nước",
+    "quy định nhà nước"
+  ],
+  "chính sách nhà nước": [
+    "chính sách, pháp luật của nhà nước",
+    "pháp luật nhà nước",
+    "quy định nhà nước"
+  ],
+  "quy định nhà nước": [
+    "chính sách, pháp luật của nhà nước",
+    "pháp luật nhà nước",
+    "chính sách nhà nước"
+  ],
+  "chương trình an toàn, vệ sinh lao động của địa phương": [
+    "chương trình an toàn lao động",
+    "chương trình vệ sinh lao động",
+    "chương trình địa phương"
+  ],
+  "chương trình an toàn lao động": [
+    "chương trình an toàn, vệ sinh lao động của địa phương",
+    "chương trình vệ sinh lao động",
+    "chương trình địa phương"
+  ],
+  "chương trình vệ sinh lao động": [
+    "chương trình an toàn, vệ sinh lao động của địa phương",
+    "chương trình an toàn lao động",
+    "chương trình địa phương"
+  ],
+  "chương trình địa phương": [
+    "chương trình an toàn, vệ sinh lao động của địa phương",
+    "chương trình an toàn lao động",
+    "chương trình vệ sinh lao động"
+  ],
+  "chương trình quốc gia về an toàn, vệ sinh lao động": [
+    "chương trình quốc gia",
+    "chương trình an toàn quốc gia",
+    "chương trình vệ sinh quốc gia"
+  ],
+  "chương trình quốc gia": [
+    "chương trình quốc gia về an toàn, vệ sinh lao động",
+    "chương trình an toàn quốc gia",
+    "chương trình vệ sinh quốc gia"
+  ],
+  "chương trình an toàn quốc gia": [
+    "chương trình quốc gia về an toàn, vệ sinh lao động",
+    "chương trình quốc gia",
+    "chương trình vệ sinh quốc gia"
+  ],
+  "chương trình vệ sinh quốc gia": [
+    "chương trình quốc gia về an toàn, vệ sinh lao động",
+    "chương trình quốc gia",
+    "chương trình an toàn quốc gia"
+  ],
+  "chấm dứt hợp đồng lao động": [
+    "kết thúc hđlđ",
+    "chấm dứt hợp đồng",
+    "hủy hợp đồng lao động"
+  ],
+  "kết thúc hđlđ": [
+    "chấm dứt hợp đồng lao động",
+    "chấm dứt hợp đồng",
+    "hủy hợp đồng lao động"
+  ],
+  "chấm dứt hợp đồng": [
+    "chấm dứt hợp đồng lao động",
+    "kết thúc hđlđ",
+    "hủy hợp đồng lao động",
+    "đơn phương chấm dứt hợp đồng lao động",
+    "ngừng hợp đồng",
+    "đơn phương nghỉ việc"
+  ],
+  "hủy hợp đồng lao động": [
+    "chấm dứt hợp đồng lao động",
+    "kết thúc hđlđ",
+    "chấm dứt hợp đồng"
+  ],
+  "chế độ bảo hiểm thất nghiệp": [
+    "bảo hiểm thất nghiệp",
+    "chế độ thất nghiệp",
+    "quyền lợi thất nghiệp"
+  ],
+  "chế độ thất nghiệp": [
+    "chế độ bảo hiểm thất nghiệp",
+    "bảo hiểm thất nghiệp",
+    "quyền lợi thất nghiệp"
+  ],
+  "quyền lợi thất nghiệp": [
+    "chế độ bảo hiểm thất nghiệp",
+    "bảo hiểm thất nghiệp",
+    "chế độ thất nghiệp"
+  ],
+  "chế độ bảo hiểm xã hội": [
+    "bảo hiểm xã hội",
+    "chế độ xã hội",
+    "quyền lợi xã hội"
+  ],
+  "chế độ xã hội": [
+    "chế độ bảo hiểm xã hội",
+    "bảo hiểm xã hội",
+    "quyền lợi xã hội"
+  ],
+  "quyền lợi xã hội": [
+    "chế độ bảo hiểm xã hội",
+    "bảo hiểm xã hội",
+    "chế độ xã hội"
+  ],
+  "chế độ bảo hiểm y tế": [
+    "bảo hiểm y tế",
+    "chế độ y tế",
+    "quyền lợi y tế"
+  ],
+  "chế độ y tế": [
+    "chế độ bảo hiểm y tế",
+    "bảo hiểm y tế",
+    "quyền lợi y tế"
+  ],
+  "quyền lợi y tế": [
+    "chế độ bảo hiểm y tế",
+    "bảo hiểm y tế",
+    "chế độ y tế"
+  ],
+  "chế độ khác": [
+    "phúc lợi khác",
+    "chế độ phụ trợ",
+    "các chế độ khác"
+  ],
+  "phúc lợi khác": [
+    "chế độ khác",
+    "chế độ phụ trợ",
+    "các chế độ khác"
+  ],
+  "chế độ phụ trợ": [
+    "chế độ khác",
+    "phúc lợi khác",
+    "các chế độ khác"
+  ],
+  "các chế độ khác": [
+    "chế độ khác",
+    "phúc lợi khác",
+    "chế độ phụ trợ"
+  ],
+  "chế độ lao động": [
+    "quy định lao động",
+    "chế độ làm việc",
+    "chế độ nhân sự"
+  ],
+  "quy định lao động": [
+    "chế độ lao động",
+    "chế độ làm việc",
+    "chế độ nhân sự",
+    "hiệu lực của nội quy lao động",
+    "nội quy có hiệu lực",
+    "hiệu lực quy định",
+    "nội quy lao động",
+    "quy tắc làm việc",
+    "nội quy làm việc",
+    "văn bản quy phạm pháp luật về lao động",
+    "văn bản lao động",
+    "điều lệ tổ chức của người lao động tại doanh nghiệp",
+    "quy chế lao động",
+    "nội quy tổ chức",
+    "quy định",
+    "quy định pháp luật",
+    "quy định nội bộ"
+  ],
+  "chế độ làm việc": [
+    "chế độ lao động",
+    "quy định lao động",
+    "chế độ nhân sự"
+  ],
+  "chế độ nhân sự": [
+    "chế độ lao động",
+    "quy định lao động",
+    "chế độ làm việc"
+  ],
+  "chế độ làm việc theo thời gian biểu linh hoạt": [
+    "làm việc linh hoạt",
+    "thời gian làm việc tự do",
+    "thời gian biểu linh hoạt"
+  ],
+  "làm việc linh hoạt": [
+    "chế độ làm việc theo thời gian biểu linh hoạt",
+    "thời gian làm việc tự do",
+    "thời gian biểu linh hoạt"
+  ],
+  "thời gian làm việc tự do": [
+    "chế độ làm việc theo thời gian biểu linh hoạt",
+    "làm việc linh hoạt",
+    "thời gian biểu linh hoạt",
+    "thời gian làm việc linh hoạt",
+    "thời gian làm việc không cố định"
+  ],
+  "thời gian biểu linh hoạt": [
+    "chế độ làm việc theo thời gian biểu linh hoạt",
+    "làm việc linh hoạt",
+    "thời gian làm việc tự do"
+  ],
+  "chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp": [
+    "nâng bậc",
+    "phụ cấp",
+    "trợ cấp lương"
+  ],
+  "nâng bậc": [
+    "chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+    "phụ cấp",
+    "trợ cấp lương"
+  ],
+  "phụ cấp": [
+    "chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+    "nâng bậc",
+    "trợ cấp lương"
+  ],
+  "trợ cấp lương": [
+    "chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+    "nâng bậc",
+    "phụ cấp"
+  ],
+  "nghỉ thai sản": [
+    "chế độ thai sản",
+    "chế độ mẹ",
+    "phúc lợi thai sản",
+    "thai sản",
+    "phép thai sản",
+    "thời gian nghỉ thai sản",
+    "thời gian nghỉ sinh",
+    "thời gian nghỉ cho mẹ",
+    "nghỉ sinh",
+    "nghỉ chăm sóc con",
+    "nghỉ nuôi con"
+  ],
+  "chế độ mẹ": [
+    "chế độ thai sản",
+    "nghỉ thai sản",
+    "phúc lợi thai sản"
+  ],
+  "phúc lợi thai sản": [
+    "chế độ thai sản",
+    "nghỉ thai sản",
+    "chế độ mẹ"
+  ],
+  "cán bộ, công chức": [
+    "cán bộ nhà nước",
+    "nhân viên công chức",
+    "công chức nhà nước"
+  ],
+  "cán bộ nhà nước": [
+    "cán bộ, công chức",
+    "nhân viên công chức",
+    "công chức nhà nước"
+  ],
+  "nhân viên công chức": [
+    "cán bộ, công chức",
+    "cán bộ nhà nước",
+    "công chức nhà nước"
+  ],
+  "công chức nhà nước": [
+    "cán bộ, công chức",
+    "cán bộ nhà nước",
+    "nhân viên công chức"
+  ],
+  "công an nhân dân": [
+    "cảnh sát",
+    "lực lượng công an",
+    "công an việt nam"
+  ],
+  "cảnh sát": [
+    "công an nhân dân",
+    "lực lượng công an",
+    "công an việt nam"
+  ],
+  "lực lượng công an": [
+    "công an nhân dân",
+    "cảnh sát",
+    "công an việt nam"
+  ],
+  "công an việt nam": [
+    "công an nhân dân",
+    "cảnh sát",
+    "lực lượng công an"
+  ],
+  "công việc cấm": [
+    "nghề cấm",
+    "công việc bị cấm",
+    "công việc trái phép"
+  ],
+  "nghề cấm": [
+    "công việc cấm",
+    "công việc bị cấm",
+    "công việc trái phép"
+  ],
+  "công việc bị cấm": [
+    "công việc cấm",
+    "nghề cấm",
+    "công việc trái phép"
+  ],
+  "công việc trái phép": [
+    "công việc cấm",
+    "nghề cấm",
+    "công việc bị cấm"
+  ],
+  "công việc theo hợp đồng lao động": [
+    "công việc hđlđ",
+    "công việc hợp đồng",
+    "công việc theo hợp đồng"
+  ],
+  "công việc hđlđ": [
+    "công việc theo hợp đồng lao động",
+    "công việc hợp đồng",
+    "công việc theo hợp đồng"
+  ],
+  "công việc hợp đồng": [
+    "công việc theo hợp đồng lao động",
+    "công việc hđlđ",
+    "công việc theo hợp đồng"
+  ],
+  "công việc theo hợp đồng": [
+    "công việc theo hợp đồng lao động",
+    "công việc hđlđ",
+    "công việc hợp đồng"
+  ],
+  "công đoàn cơ sở": [
+    "công đoàn địa phương",
+    "công đoàn tại nơi làm việc",
+    "tổ chức đại diện người lao động tại cơ sở",
+    "tổ chức lao động cơ sở",
+    "đại diện tại cơ sở"
+  ],
+  "công đoàn địa phương": [
+    "công đoàn cơ sở",
+    "công đoàn tại nơi làm việc"
+  ],
+  "công đoàn tại nơi làm việc": [
+    "công đoàn cơ sở",
+    "công đoàn địa phương"
+  ],
+  "cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động": [
+    "giải quyết tranh chấp",
+    "phòng ngừa tranh chấp",
+    "cơ chế giải quyết"
+  ],
+  "giải quyết tranh chấp": [
+    "cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động",
+    "phòng ngừa tranh chấp",
+    "cơ chế giải quyết",
+    "hòa giải",
+    "hòa giải tranh chấp",
+    "giải quyết mâu thuẫn",
+    "thủ tục hòa giải"
+  ],
+  "phòng ngừa tranh chấp": [
+    "cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động",
+    "giải quyết tranh chấp",
+    "cơ chế giải quyết"
+  ],
+  "cơ chế giải quyết": [
+    "cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động",
+    "giải quyết tranh chấp",
+    "phòng ngừa tranh chấp"
+  ],
+  "cơ quan bảo hiểm xã hội": [
+    "bhxh",
+    "cơ quan bảo hiểm",
+    "cơ quan an sinh xã hội"
+  ],
+  "cơ quan bảo hiểm": [
+    "cơ quan bảo hiểm xã hội",
+    "bhxh",
+    "cơ quan an sinh xã hội"
+  ],
+  "cơ quan an sinh xã hội": [
+    "cơ quan bảo hiểm xã hội",
+    "bhxh",
+    "cơ quan bảo hiểm"
+  ],
+  "cơ quan chuyên môn về lao động": [
+    "cơ quan lao động",
+    "cơ quan chuyên ngành",
+    "cơ quan quản lý lao động"
+  ],
+  "cơ quan lao động": [
+    "cơ quan chuyên môn về lao động",
+    "cơ quan chuyên ngành",
+    "cơ quan quản lý lao động",
+    "cơ quan, tổ chức, cá nhân có liên quan đến lao động",
+    "chủ thể",
+    "tổ chức liên quan"
+  ],
+  "cơ quan chuyên ngành": [
+    "cơ quan chuyên môn về lao động",
+    "cơ quan lao động",
+    "cơ quan quản lý lao động"
+  ],
+  "cơ quan quản lý lao động": [
+    "cơ quan chuyên môn về lao động",
+    "cơ quan lao động",
+    "cơ quan chuyên ngành",
+    "cơ quan quản lý nhà nước về lao động",
+    "cơ quan nhà nước lao động",
+    "cơ quan lao động nhà nước"
+  ],
+  "cơ quan nhà nước có thẩm quyền": [
+    "cơ quan có thẩm quyền",
+    "cơ quan nhà nước",
+    "cơ quan quản lý nhà nước"
+  ],
+  "cơ quan có thẩm quyền": [
+    "cơ quan nhà nước có thẩm quyền",
+    "cơ quan nhà nước",
+    "cơ quan quản lý nhà nước"
+  ],
+  "cơ quan nhà nước": [
+    "cơ quan nhà nước có thẩm quyền",
+    "cơ quan có thẩm quyền",
+    "cơ quan quản lý nhà nước",
+    "nhà nước",
+    "chính phủ",
+    "nhà cầm quyền"
+  ],
+  "cơ quan quản lý nhà nước": [
+    "cơ quan nhà nước có thẩm quyền",
+    "cơ quan có thẩm quyền",
+    "cơ quan nhà nước"
+  ],
+  "cơ quan quản lý nhà nước về lao động": [
+    "cơ quan quản lý lao động",
+    "cơ quan nhà nước lao động",
+    "cơ quan lao động nhà nước"
+  ],
+  "cơ quan nhà nước lao động": [
+    "cơ quan quản lý nhà nước về lao động",
+    "cơ quan quản lý lao động",
+    "cơ quan lao động nhà nước"
+  ],
+  "cơ quan lao động nhà nước": [
+    "cơ quan quản lý nhà nước về lao động",
+    "cơ quan quản lý lao động",
+    "cơ quan nhà nước lao động"
+  ],
+  "cơ quan, tổ chức, cá nhân có liên quan đến lao động": [
+    "chủ thể",
+    "cơ quan lao động",
+    "tổ chức liên quan"
+  ],
+  "chủ thể": [
+    "cơ quan, tổ chức, cá nhân có liên quan đến lao động",
+    "cơ quan lao động",
+    "tổ chức liên quan"
+  ],
+  "tổ chức liên quan": [
+    "cơ quan, tổ chức, cá nhân có liên quan đến lao động",
+    "chủ thể",
+    "cơ quan lao động"
+  ],
+  "cơ sở giáo dục nghề nghiệp": [
+    "trường nghề",
+    "trung tâm dạy nghề",
+    "cơ sở đào tạo"
+  ],
+  "trường nghề": [
+    "cơ sở giáo dục nghề nghiệp",
+    "trung tâm dạy nghề",
+    "cơ sở đào tạo"
+  ],
+  "trung tâm dạy nghề": [
+    "cơ sở giáo dục nghề nghiệp",
+    "trường nghề",
+    "cơ sở đào tạo"
+  ],
+  "cơ sở đào tạo": [
+    "cơ sở giáo dục nghề nghiệp",
+    "trường nghề",
+    "trung tâm dạy nghề"
+  ],
+  "cưỡng bức lao động": [
+    "lao động cưỡng bức",
+    "ép buộc lao động",
+    "bắt buộc làm việc"
+  ],
+  "lao động cưỡng bức": [
+    "cưỡng bức lao động",
+    "ép buộc lao động",
+    "bắt buộc làm việc"
+  ],
+  "ép buộc lao động": [
+    "cưỡng bức lao động",
+    "lao động cưỡng bức",
+    "bắt buộc làm việc"
+  ],
+  "bắt buộc làm việc": [
+    "cưỡng bức lao động",
+    "lao động cưỡng bức",
+    "ép buộc lao động"
+  ],
+  "cấm hành động đơn phương": [
+    "cấm đơn phương",
+    "cấm hành động tự ý",
+    "cấm quyết định đơn phương"
+  ],
+  "cấm đơn phương": [
+    "cấm hành động đơn phương",
+    "cấm hành động tự ý",
+    "cấm quyết định đơn phương"
+  ],
+  "cấm hành động tự ý": [
+    "cấm hành động đơn phương",
+    "cấm đơn phương",
+    "cấm quyết định đơn phương"
+  ],
+  "cấm quyết định đơn phương": [
+    "cấm hành động đơn phương",
+    "cấm đơn phương",
+    "cấm hành động tự ý"
+  ],
+  "doanh nghiệp cho thuê lại lao động": [
+    "công ty cho thuê lao động",
+    "doanh nghiệp cho thuê"
+  ],
+  "công ty cho thuê lao động": [
+    "doanh nghiệp cho thuê lại lao động",
+    "doanh nghiệp cho thuê"
+  ],
+  "doanh nghiệp cho thuê": [
+    "doanh nghiệp cho thuê lại lao động",
+    "công ty cho thuê lao động"
+  ],
+  "doanh nghiệp hoạt động cho thuê lại lao động": [
+    "công ty cho thuê lại",
+    "doanh nghiệp cho thuê lại",
+    "dn cho thuê lại"
+  ],
+  "công ty cho thuê lại": [
+    "doanh nghiệp hoạt động cho thuê lại lao động",
+    "doanh nghiệp cho thuê lại",
+    "dn cho thuê lại"
+  ],
+  "doanh nghiệp cho thuê lại": [
+    "doanh nghiệp hoạt động cho thuê lại lao động",
+    "công ty cho thuê lại",
+    "dn cho thuê lại",
+    "công ty cho thuê",
+    "doanh nghiệp cho thuê lao động",
+    "công ty dịch vụ nhân sự"
+  ],
+  "dn cho thuê lại": [
+    "doanh nghiệp hoạt động cho thuê lại lao động",
+    "công ty cho thuê lại",
+    "doanh nghiệp cho thuê lại"
+  ],
+  "giải pháp bảo đảm an toàn, vệ sinh lao động": [
+    "biện pháp an toàn",
+    "giải pháp vệ sinh",
+    "đảm bảo an toàn lao động"
+  ],
+  "biện pháp an toàn": [
+    "giải pháp bảo đảm an toàn, vệ sinh lao động",
+    "giải pháp vệ sinh",
+    "đảm bảo an toàn lao động",
+    "kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động",
+    "kiến thức an toàn",
+    "kỹ năng vệ sinh"
+  ],
+  "giải pháp vệ sinh": [
+    "giải pháp bảo đảm an toàn, vệ sinh lao động",
+    "biện pháp an toàn",
+    "đảm bảo an toàn lao động"
+  ],
+  "đảm bảo an toàn lao động": [
+    "giải pháp bảo đảm an toàn, vệ sinh lao động",
+    "biện pháp an toàn",
+    "giải pháp vệ sinh"
+  ],
+  "giấy khám sức khỏe": [
+    "giấy khám",
+    "giấy chứng nhận sức khỏe",
+    "giấy kiểm tra sức khỏe"
+  ],
+  "giấy khám": [
+    "giấy khám sức khỏe",
+    "giấy chứng nhận sức khỏe",
+    "giấy kiểm tra sức khỏe"
+  ],
+  "giấy chứng nhận sức khỏe": [
+    "giấy khám sức khỏe",
+    "giấy khám",
+    "giấy kiểm tra sức khỏe"
+  ],
+  "giấy kiểm tra sức khỏe": [
+    "giấy khám sức khỏe",
+    "giấy khám",
+    "giấy chứng nhận sức khỏe"
+  ],
+  "giấy phép hoạt động cho thuê lại lao động": [
+    "giấy phép cho thuê",
+    "giấy phép hoạt động",
+    "giấy phép dn cho thuê"
+  ],
+  "giấy phép cho thuê": [
+    "giấy phép hoạt động cho thuê lại lao động",
+    "giấy phép hoạt động",
+    "giấy phép dn cho thuê",
+    "giấy phép cho thuê lại",
+    "giấy phép lao động",
+    "giấy chứng nhận cho thuê"
+  ],
+  "giấy phép hoạt động": [
+    "giấy phép hoạt động cho thuê lại lao động",
+    "giấy phép cho thuê",
+    "giấy phép dn cho thuê"
+  ],
+  "giấy phép dn cho thuê": [
+    "giấy phép hoạt động cho thuê lại lao động",
+    "giấy phép cho thuê",
+    "giấy phép hoạt động"
+  ],
+  "giấy phép lao động": [
+    "giấy phép làm việc",
+    "giấy phép lao động nước ngoài",
+    "giấy phép công việc",
+    "thủ tục cấp giấy phép lao động",
+    "cấp phép lao động",
+    "thủ tục lao động",
+    "giấy phép cho thuê lại",
+    "giấy phép cho thuê",
+    "giấy chứng nhận cho thuê"
+  ],
+  "giấy phép làm việc": [
+    "giấy phép lao động",
+    "giấy phép lao động nước ngoài",
+    "giấy phép công việc"
+  ],
+  "giấy phép lao động nước ngoài": [
+    "giấy phép lao động",
+    "giấy phép làm việc",
+    "giấy phép công việc"
+  ],
+  "giấy phép công việc": [
+    "giấy phép lao động",
+    "giấy phép làm việc",
+    "giấy phép lao động nước ngoài"
+  ],
+  "giờ làm việc ban đêm": [
+    "ca đêm",
+    "làm việc đêm",
+    "giờ làm đêm"
+  ],
+  "ca đêm": [
+    "giờ làm việc ban đêm",
+    "làm việc đêm",
+    "giờ làm đêm"
+  ],
+  "làm việc đêm": [
+    "giờ làm việc ban đêm",
+    "ca đêm",
+    "giờ làm đêm"
+  ],
+  "giờ làm đêm": [
+    "giờ làm việc ban đêm",
+    "ca đêm",
+    "làm việc đêm"
+  ],
+  "hiệu lực của hợp đồng lao động": [
+    "hiệu lực hđlđ",
+    "thời gian hiệu lực",
+    "hiệu lực hợp đồng"
+  ],
+  "hiệu lực hđlđ": [
+    "hiệu lực của hợp đồng lao động",
+    "thời gian hiệu lực",
+    "hiệu lực hợp đồng"
+  ],
+  "thời gian hiệu lực": [
+    "hiệu lực của hợp đồng lao động",
+    "hiệu lực hđlđ",
+    "hiệu lực hợp đồng"
+  ],
+  "hiệu lực hợp đồng": [
+    "hiệu lực của hợp đồng lao động",
+    "hiệu lực hđlđ",
+    "thời gian hiệu lực"
+  ],
+  "hiệu lực của nội quy lao động": [
+    "nội quy có hiệu lực",
+    "quy định lao động",
+    "hiệu lực quy định"
+  ],
+  "nội quy có hiệu lực": [
+    "hiệu lực của nội quy lao động",
+    "quy định lao động",
+    "hiệu lực quy định"
+  ],
+  "hiệu lực quy định": [
+    "hiệu lực của nội quy lao động",
+    "nội quy có hiệu lực",
+    "quy định lao động"
+  ],
+  "hành vi bị nghiêm cấm": [
+    "hành vi cấm",
+    "hành vi không được phép",
+    "hành vi vi phạm"
+  ],
+  "hành vi cấm": [
+    "hành vi bị nghiêm cấm",
+    "hành vi không được phép",
+    "hành vi vi phạm"
+  ],
+  "hành vi không được phép": [
+    "hành vi bị nghiêm cấm",
+    "hành vi cấm",
+    "hành vi vi phạm"
+  ],
+  "hành vi vi phạm": [
+    "hành vi bị nghiêm cấm",
+    "hành vi cấm",
+    "hành vi không được phép",
+    "vi phạm quy định",
+    "hành động sai trái",
+    "hành vi không đúng"
+  ],
+  "vi phạm quy định": [
+    "hành vi vi phạm",
+    "hành động sai trái",
+    "hành vi không đúng",
+    "vi phạm quy tắc",
+    "không tuân thủ",
+    "vi phạm nội quy"
+  ],
+  "hành động sai trái": [
+    "hành vi vi phạm",
+    "vi phạm quy định",
+    "hành vi không đúng"
+  ],
+  "hành vi không đúng": [
+    "hành vi vi phạm",
+    "vi phạm quy định",
+    "hành động sai trái"
+  ],
+  "hình thức xử lý kỷ luật lao động": [
+    "biện pháp kỷ luật",
+    "hình thức xử lý",
+    "cách xử lý kỷ luật"
+  ],
+  "biện pháp kỷ luật": [
+    "hình thức xử lý kỷ luật lao động",
+    "hình thức xử lý",
+    "cách xử lý kỷ luật",
+    "xử lý kỷ luật",
+    "kỷ luật",
+    "xử lý vi phạm",
+    "kỷ luật lao động"
+  ],
+  "hình thức xử lý": [
+    "hình thức xử lý kỷ luật lao động",
+    "biện pháp kỷ luật",
+    "cách xử lý kỷ luật"
+  ],
+  "cách xử lý kỷ luật": [
+    "hình thức xử lý kỷ luật lao động",
+    "biện pháp kỷ luật",
+    "hình thức xử lý"
+  ],
+  "hòa giải": [
+    "giải quyết tranh chấp",
+    "hòa giải tranh chấp",
+    "giải quyết mâu thuẫn",
+    "thủ tục hòa giải"
+  ],
+  "hòa giải tranh chấp": [
+    "hòa giải",
+    "giải quyết tranh chấp",
+    "giải quyết mâu thuẫn",
+    "thủ tục hòa giải"
+  ],
+  "giải quyết mâu thuẫn": [
+    "hòa giải",
+    "giải quyết tranh chấp",
+    "hòa giải tranh chấp"
+  ],
+  "hòa giải viên lao động": [
+    "người hòa giải",
+    "trọng tài lao động",
+    "cán bộ hòa giải"
+  ],
+  "người hòa giải": [
+    "hòa giải viên lao động",
+    "trọng tài lao động",
+    "cán bộ hòa giải"
+  ],
+  "cán bộ hòa giải": [
+    "hòa giải viên lao động",
+    "người hòa giải",
+    "trọng tài lao động"
+  ],
+  "hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động": [
+    "tiêu chuẩn lao động",
+    "quy chuẩn kỹ thuật",
+    "tiêu chuẩn điều kiện làm việc"
+  ],
+  "tiêu chuẩn lao động": [
+    "hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động",
+    "quy chuẩn kỹ thuật",
+    "tiêu chuẩn điều kiện làm việc",
+    "định mức lao động",
+    "mức lao động",
+    "định mức sản xuất"
+  ],
+  "quy chuẩn kỹ thuật": [
+    "hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động",
+    "tiêu chuẩn lao động",
+    "tiêu chuẩn điều kiện làm việc"
+  ],
+  "tiêu chuẩn điều kiện làm việc": [
+    "hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động",
+    "tiêu chuẩn lao động",
+    "quy chuẩn kỹ thuật"
+  ],
+  "hồ sơ đăng ký nội quy lao động": [
+    "hồ sơ nội quy",
+    "đăng ký nội quy",
+    "tài liệu nội quy"
+  ],
+  "hồ sơ nội quy": [
+    "hồ sơ đăng ký nội quy lao động",
+    "đăng ký nội quy",
+    "tài liệu nội quy"
+  ],
+  "đăng ký nội quy": [
+    "hồ sơ đăng ký nội quy lao động",
+    "hồ sơ nội quy",
+    "tài liệu nội quy"
+  ],
+  "tài liệu nội quy": [
+    "hồ sơ đăng ký nội quy lao động",
+    "hồ sơ nội quy",
+    "đăng ký nội quy"
+  ],
+  "hồ sơ, tài liệu": [
+    "tài liệu",
+    "hồ sơ",
+    "giấy tờ"
+  ],
+  "tài liệu": [
+    "hồ sơ, tài liệu",
+    "hồ sơ",
+    "giấy tờ"
+  ],
+  "hồ sơ": [
+    "hồ sơ, tài liệu",
+    "tài liệu",
+    "giấy tờ"
+  ],
+  "giấy tờ": [
+    "hồ sơ, tài liệu",
+    "tài liệu",
+    "hồ sơ"
+  ],
+  "hội đồng thương lượng tập thể": [
+    "hđtltt"
+  ],
+  "hđtltt": [
+    "hội đồng thương lượng tập thể"
+  ],
+  "hội đồng tiền lương quốc gia": [
+    "htlqg"
+  ],
+  "htlqg": [
+    "hội đồng tiền lương quốc gia"
+  ],
+  "hội đồng trọng tài lao động": [
+    "hđtt"
+  ],
+  "hđtt": [
+    "hội đồng trọng tài lao động"
+  ],
+  "hợp đồng cho thuê lại lao động": [
+    "hợp đồng cho thuê",
+    "hợp đồng cho mướn",
+    "hợp đồng thuê lao động"
+  ],
+  "hợp đồng cho thuê": [
+    "hợp đồng cho thuê lại lao động",
+    "hợp đồng cho mướn",
+    "hợp đồng thuê lao động"
+  ],
+  "hợp đồng cho mướn": [
+    "hợp đồng cho thuê lại lao động",
+    "hợp đồng cho thuê",
+    "hợp đồng thuê lao động"
+  ],
+  "hợp đồng thuê lao động": [
+    "hợp đồng cho thuê lại lao động",
+    "hợp đồng cho thuê",
+    "hợp đồng cho mướn"
+  ],
+  "hợp đồng lao động": [
+    "hđlđ",
+    "hợp đồng",
+    "giao kết"
+  ],
+  "hđlđ": [
+    "hợp đồng lao động",
+    "hợp đồng",
+    "giao kết"
+  ],
+  "hợp đồng lao động không xác định thời hạn": [
+    "hđlđ không thời hạn",
+    "hợp đồng dài hạn",
+    "hợp đồng vô thời hạn",
+    "hợp đồng lâu dài"
+  ],
+  "hđlđ không thời hạn": [
+    "hợp đồng lao động không xác định thời hạn",
+    "hợp đồng dài hạn",
+    "hợp đồng vô thời hạn",
+    "hợp đồng lâu dài"
+  ],
+  "hợp đồng dài hạn": [
+    "hợp đồng lao động không xác định thời hạn",
+    "hđlđ không thời hạn",
+    "hợp đồng vô thời hạn"
+  ],
+  "hợp đồng vô thời hạn": [
+    "hợp đồng lao động không xác định thời hạn",
+    "hđlđ không thời hạn",
+    "hợp đồng dài hạn",
+    "hợp đồng lâu dài"
+  ],
+  "hợp đồng lao động vô hiệu": [
+    "hợp đồng không có hiệu lực",
+    "hợp đồng không hợp pháp",
+    "hợp đồng không có giá trị"
+  ],
+  "hợp đồng không có hiệu lực": [
+    "hợp đồng lao động vô hiệu",
+    "hợp đồng không hợp pháp",
+    "hợp đồng không có giá trị"
+  ],
+  "hợp đồng không hợp pháp": [
+    "hợp đồng lao động vô hiệu",
+    "hợp đồng không có hiệu lực",
+    "hợp đồng không có giá trị"
+  ],
+  "hợp đồng không có giá trị": [
+    "hợp đồng lao động vô hiệu",
+    "hợp đồng không có hiệu lực",
+    "hợp đồng không hợp pháp"
+  ],
+  "hợp đồng lao động xác định thời hạn": [
+    "hđlđ xác định thời hạn",
+    "hợp đồng ngắn hạn",
+    "hợp đồng có thời hạn",
+    "hđlđ có thời hạn",
+    "hợp đồng thời hạn",
+    "hợp đồng có thời gian"
+  ],
+  "hđlđ xác định thời hạn": [
+    "hợp đồng lao động xác định thời hạn",
+    "hợp đồng ngắn hạn",
+    "hợp đồng có thời hạn"
+  ],
+  "hợp đồng ngắn hạn": [
+    "hợp đồng lao động xác định thời hạn",
+    "hđlđ xác định thời hạn",
+    "hợp đồng có thời hạn"
+  ],
+  "hợp đồng có thời hạn": [
+    "hợp đồng lao động xác định thời hạn",
+    "hđlđ xác định thời hạn",
+    "hợp đồng ngắn hạn"
+  ],
+  "hợp đồng thử việc": [
+    "hợp đồng thử nghiệm",
+    "hợp đồng thử thách",
+    "hđ thử việc",
+    "hợp đồng thử",
+    "giao kết thử việc"
+  ],
+  "hợp đồng thử nghiệm": [
+    "hợp đồng thử việc",
+    "hợp đồng thử thách"
+  ],
+  "hợp đồng thử thách": [
+    "hợp đồng thử việc",
+    "hợp đồng thử nghiệm"
+  ],
+  "hợp đồng đào tạo nghề": [
+    "hợp đồng đào tạo",
+    "hợp đồng học nghề",
+    "hợp đồng đào tạo lao động"
+  ],
+  "hợp đồng đào tạo": [
+    "hợp đồng đào tạo nghề",
+    "hợp đồng học nghề",
+    "hợp đồng đào tạo lao động"
+  ],
+  "hợp đồng học nghề": [
+    "hợp đồng đào tạo nghề",
+    "hợp đồng đào tạo",
+    "hợp đồng đào tạo lao động"
+  ],
+  "hợp đồng đào tạo lao động": [
+    "hợp đồng đào tạo nghề",
+    "hợp đồng đào tạo",
+    "hợp đồng học nghề"
+  ],
+  "khiếu nại": [
+    "khiếu kiện",
+    "phản ánh",
+    "đơn khiếu nại",
+    "tố cáo",
+    "báo cáo sai phạm",
+    "tố giác"
+  ],
+  "khiếu kiện": [
+    "khiếu nại",
+    "phản ánh",
+    "đơn khiếu nại"
+  ],
+  "phản ánh": [
+    "khiếu nại",
+    "khiếu kiện",
+    "đơn khiếu nại"
+  ],
+  "đơn khiếu nại": [
+    "khiếu nại",
+    "khiếu kiện",
+    "phản ánh"
+  ],
+  "khiếu nại về kỷ luật lao động": [
+    "khiếu nại kỷ luật",
+    "phản đối kỷ luật",
+    "đơn khiếu nại kỷ luật"
+  ],
+  "khiếu nại kỷ luật": [
+    "khiếu nại về kỷ luật lao động",
+    "phản đối kỷ luật",
+    "đơn khiếu nại kỷ luật"
+  ],
+  "phản đối kỷ luật": [
+    "khiếu nại về kỷ luật lao động",
+    "khiếu nại kỷ luật",
+    "đơn khiếu nại kỷ luật"
+  ],
+  "đơn khiếu nại kỷ luật": [
+    "khiếu nại về kỷ luật lao động",
+    "khiếu nại kỷ luật",
+    "phản đối kỷ luật"
+  ],
+  "khiếu nại, tố cáo về lao động": [
+    "tố cáo lao động",
+    "phản ánh lao động",
+    "đơn tố cáo"
+  ],
+  "tố cáo lao động": [
+    "khiếu nại, tố cáo về lao động",
+    "phản ánh lao động",
+    "đơn tố cáo"
+  ],
+  "phản ánh lao động": [
+    "khiếu nại, tố cáo về lao động",
+    "tố cáo lao động",
+    "đơn tố cáo"
+  ],
+  "đơn tố cáo": [
+    "khiếu nại, tố cáo về lao động",
+    "tố cáo lao động",
+    "phản ánh lao động"
+  ],
+  "khung trình độ kỹ năng nghề quốc gia": [
+    "khung kỹ năng",
+    "khung trình độ nghề",
+    "khung năng lực nghề"
+  ],
+  "khung kỹ năng": [
+    "khung trình độ kỹ năng nghề quốc gia",
+    "khung trình độ nghề",
+    "khung năng lực nghề"
+  ],
+  "khung trình độ nghề": [
+    "khung trình độ kỹ năng nghề quốc gia",
+    "khung kỹ năng",
+    "khung năng lực nghề"
+  ],
+  "khung năng lực nghề": [
+    "khung trình độ kỹ năng nghề quốc gia",
+    "khung kỹ năng",
+    "khung trình độ nghề"
+  ],
+  "khung trình độ quốc gia việt nam": [
+    "khung trình độ",
+    "khung năng lực"
+  ],
+  "khung trình độ": [
+    "khung trình độ quốc gia việt nam",
+    "khung năng lực"
+  ],
+  "khung năng lực": [
+    "khung trình độ quốc gia việt nam",
+    "khung trình độ"
+  ],
+  "khả năng lao động": [
+    "năng lực lao động",
+    "khả năng làm việc",
+    "khả năng nghề nghiệp"
+  ],
+  "năng lực lao động": [
+    "khả năng lao động",
+    "khả năng làm việc",
+    "khả năng nghề nghiệp"
+  ],
+  "khả năng làm việc": [
+    "khả năng lao động",
+    "năng lực lao động",
+    "khả năng nghề nghiệp"
+  ],
+  "khả năng nghề nghiệp": [
+    "khả năng lao động",
+    "năng lực lao động",
+    "khả năng làm việc"
+  ],
+  "khấu trừ tiền lương": [
+    "trừ lương",
+    "khấu trừ",
+    "giảm lương"
+  ],
+  "trừ lương": [
+    "khấu trừ tiền lương",
+    "khấu trừ",
+    "giảm lương"
+  ],
+  "khấu trừ": [
+    "khấu trừ tiền lương",
+    "trừ lương",
+    "giảm lương"
+  ],
+  "giảm lương": [
+    "khấu trừ tiền lương",
+    "trừ lương",
+    "khấu trừ"
+  ],
+  "khủng hoảng hoặc suy thoái kinh tế": [
+    "khủng hoảng kinh tế",
+    "suy thoái",
+    "khủng hoảng tài chính"
+  ],
+  "khủng hoảng kinh tế": [
+    "khủng hoảng hoặc suy thoái kinh tế",
+    "suy thoái",
+    "khủng hoảng tài chính"
+  ],
+  "suy thoái": [
+    "khủng hoảng hoặc suy thoái kinh tế",
+    "khủng hoảng kinh tế",
+    "khủng hoảng tài chính"
+  ],
+  "khủng hoảng tài chính": [
+    "khủng hoảng hoặc suy thoái kinh tế",
+    "khủng hoảng kinh tế",
+    "suy thoái"
+  ],
+  "kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động": [
+    "kiến thức an toàn",
+    "kỹ năng vệ sinh",
+    "biện pháp an toàn"
+  ],
+  "kiến thức an toàn": [
+    "kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động",
+    "kỹ năng vệ sinh",
+    "biện pháp an toàn"
+  ],
+  "kỹ năng vệ sinh": [
+    "kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động",
+    "kiến thức an toàn",
+    "biện pháp an toàn"
+  ],
+  "kết thúc thời gian thử việc": [
+    "hết thử việc",
+    "kết thúc thử việc",
+    "đánh giá thử việc"
+  ],
+  "hết thử việc": [
+    "kết thúc thời gian thử việc",
+    "kết thúc thử việc",
+    "đánh giá thử việc"
+  ],
+  "kết thúc thử việc": [
+    "kết thúc thời gian thử việc",
+    "hết thử việc",
+    "đánh giá thử việc"
+  ],
+  "đánh giá thử việc": [
+    "kết thúc thời gian thử việc",
+    "hết thử việc",
+    "kết thúc thử việc"
+  ],
+  "kỷ luật lao động": [
+    "kỷ luật công việc",
+    "kỷ luật nhân viên",
+    "kỷ luật",
+    "xử lý kỷ luật",
+    "biện pháp kỷ luật"
+  ],
+  "kỷ luật công việc": [
+    "kỷ luật lao động",
+    "kỷ luật nhân viên"
+  ],
+  "kỷ luật nhân viên": [
+    "kỷ luật lao động",
+    "kỷ luật công việc"
+  ],
+  "kỹ năng nghề": [
+    "kỹ năng làm việc",
+    "kỹ năng chuyên môn",
+    "kỹ năng nghề nghiệp"
+  ],
+  "kỹ năng làm việc": [
+    "kỹ năng nghề",
+    "kỹ năng chuyên môn",
+    "kỹ năng nghề nghiệp"
+  ],
+  "kỹ năng chuyên môn": [
+    "kỹ năng nghề",
+    "kỹ năng làm việc",
+    "kỹ năng nghề nghiệp"
+  ],
+  "kỹ năng nghề nghiệp": [
+    "kỹ năng nghề",
+    "kỹ năng làm việc",
+    "kỹ năng chuyên môn"
+  ],
+  "lao động chưa thành niên": [
+    "thanh thiếu niên",
+    "lao động trẻ",
+    "lao động vị thành niên"
+  ],
+  "thanh thiếu niên": [
+    "lao động chưa thành niên",
+    "lao động trẻ",
+    "lao động vị thành niên"
+  ],
+  "lao động trẻ": [
+    "lao động chưa thành niên",
+    "thanh thiếu niên",
+    "lao động vị thành niên"
+  ],
+  "lao động vị thành niên": [
+    "lao động chưa thành niên",
+    "thanh thiếu niên",
+    "lao động trẻ"
+  ],
+  "nlđ nam": [
+    "người lao động nam",
+    "công nhân nam",
+    "nhân viên nam"
+  ],
+  "lao động nữ": [
+    "nlđ nữ"
+  ],
+  "nlđ nữ": [
+    "lao động nữ",
+    "người lao động nữ",
+    "công nhân nữ",
+    "nhân viên nữ"
+  ],
+  "liên minh hợp tác xã việt nam": [
+    "vca"
+  ],
+  "vca": [
+    "liên minh hợp tác xã việt nam"
+  ],
+  "luật bảo hiểm xã hội": [
+    "bhxh"
+  ],
+  "làm thêm giờ": [
+    "làm thêm",
+    "làm ngoài giờ",
+    "làm việc thêm",
+    "tăng ca",
+    "thêm giờ",
+    "ngoài giờ"
+  ],
+  "làm thêm": [
+    "làm thêm giờ",
+    "làm ngoài giờ",
+    "làm việc thêm",
+    "tăng ca"
+  ],
+  "làm ngoài giờ": [
+    "làm thêm giờ",
+    "làm thêm",
+    "làm việc thêm",
+    "tăng ca"
+  ],
+  "làm việc thêm": [
+    "làm thêm giờ",
+    "làm thêm",
+    "làm ngoài giờ"
+  ],
+  "làm việc không trọn thời gian": [
+    "làm việc bán thời gian",
+    "làm việc không toàn thời gian",
+    "làm việc không đủ giờ"
+  ],
+  "làm việc bán thời gian": [
+    "làm việc không trọn thời gian",
+    "làm việc không toàn thời gian",
+    "làm việc không đủ giờ"
+  ],
+  "làm việc không toàn thời gian": [
+    "làm việc không trọn thời gian",
+    "làm việc bán thời gian",
+    "làm việc không đủ giờ"
+  ],
+  "làm việc không đủ giờ": [
+    "làm việc không trọn thời gian",
+    "làm việc bán thời gian",
+    "làm việc không toàn thời gian"
+  ],
+  "lớp mẫu giáo": [
+    "mẫu giáo",
+    "trường mầm non",
+    "lớp trẻ em"
+  ],
+  "mẫu giáo": [
+    "lớp mẫu giáo",
+    "trường mầm non",
+    "lớp trẻ em",
+    "hỗ trợ chi phí gửi trẻ",
+    "gửi con",
+    "nhà trẻ",
+    "chi phí trông con"
+  ],
+  "trường mầm non": [
+    "lớp mẫu giáo",
+    "mẫu giáo",
+    "lớp trẻ em"
+  ],
+  "lớp trẻ em": [
+    "lớp mẫu giáo",
+    "mẫu giáo",
+    "trường mầm non"
+  ],
+  "lực lượng quân đội nhân dân": [
+    "quân đội",
+    "lực lượng vũ trang",
+    "quân nhân"
+  ],
+  "quân đội": [
+    "lực lượng quân đội nhân dân",
+    "lực lượng vũ trang",
+    "quân nhân"
+  ],
+  "lực lượng vũ trang": [
+    "lực lượng quân đội nhân dân",
+    "quân đội",
+    "quân nhân"
+  ],
+  "quân nhân": [
+    "lực lượng quân đội nhân dân",
+    "quân đội",
+    "lực lượng vũ trang"
+  ],
+  "mất trật tự, an toàn công cộng": [
+    "rối loạn an ninh",
+    "mất an toàn",
+    "không trật tự"
+  ],
+  "rối loạn an ninh": [
+    "mất trật tự, an toàn công cộng",
+    "mất an toàn",
+    "không trật tự"
+  ],
+  "mất an toàn": [
+    "mất trật tự, an toàn công cộng",
+    "rối loạn an ninh",
+    "không trật tự"
+  ],
+  "không trật tự": [
+    "mất trật tự, an toàn công cộng",
+    "rối loạn an ninh",
+    "mất an toàn"
+  ],
+  "mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động": [
+    "quan hệ lao động",
+    "hợp tác lao động",
+    "giao tiếp lao động"
+  ],
+  "quan hệ lao động": [
+    "mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động",
+    "hợp tác lao động",
+    "giao tiếp lao động",
+    "qhlđ",
+    "mối quan hệ lao động",
+    "quan hệ công việc"
+  ],
+  "hợp tác lao động": [
+    "mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động",
+    "quan hệ lao động",
+    "giao tiếp lao động"
+  ],
+  "giao tiếp lao động": [
+    "mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động",
+    "quan hệ lao động",
+    "hợp tác lao động"
+  ],
+  "mức lao động": [
+    "khối lượng công việc",
+    "cường độ lao động",
+    "tần suất làm việc",
+    "định mức lao động",
+    "tiêu chuẩn lao động",
+    "định mức sản xuất"
+  ],
+  "khối lượng công việc": [
+    "mức lao động",
+    "cường độ lao động",
+    "tần suất làm việc"
+  ],
+  "cường độ lao động": [
+    "mức lao động",
+    "khối lượng công việc",
+    "tần suất làm việc"
+  ],
+  "tần suất làm việc": [
+    "mức lao động",
+    "khối lượng công việc",
+    "cường độ lao động"
+  ],
+  "mức lương tối thiểu": [
+    "lương tối thiểu",
+    "lương cơ bản",
+    "mức lương tối thiểu vùng",
+    "lương tối thiểu vùng",
+    "lương tối thiểu theo vùng",
+    "lương tối thiểu khu vực"
+  ],
+  "lương tối thiểu": [
+    "mức lương tối thiểu",
+    "lương cơ bản",
+    "mức lương tối thiểu vùng"
+  ],
+  "lương cơ bản": [
+    "mức lương tối thiểu",
+    "lương tối thiểu",
+    "mức lương tối thiểu vùng"
+  ],
+  "mức lương tối thiểu vùng": [
+    "mức lương tối thiểu",
+    "lương tối thiểu",
+    "lương cơ bản"
+  ],
+  "nghĩa vụ cung cấp tài liệu": [
+    "cung cấp thông tin",
+    "cung cấp hồ sơ",
+    "nghĩa vụ thông tin"
+  ],
+  "cung cấp thông tin": [
+    "nghĩa vụ cung cấp tài liệu",
+    "cung cấp hồ sơ",
+    "nghĩa vụ thông tin"
+  ],
+  "cung cấp hồ sơ": [
+    "nghĩa vụ cung cấp tài liệu",
+    "cung cấp thông tin",
+    "nghĩa vụ thông tin"
+  ],
+  "nghĩa vụ thông tin": [
+    "nghĩa vụ cung cấp tài liệu",
+    "cung cấp thông tin",
+    "cung cấp hồ sơ"
+  ],
+  "nghĩa vụ của người sử dụng lao động": [
+    "trách nhiệm của nsdlđ",
+    "nghĩa vụ nsdlđ",
+    "trách nhiệm lao động"
+  ],
+  "trách nhiệm của nsdlđ": [
+    "nghĩa vụ của người sử dụng lao động",
+    "nghĩa vụ nsdlđ",
+    "trách nhiệm lao động"
+  ],
+  "nghĩa vụ nsdlđ": [
+    "nghĩa vụ của người sử dụng lao động",
+    "trách nhiệm của nsdlđ",
+    "trách nhiệm lao động"
+  ],
+  "trách nhiệm lao động": [
+    "nghĩa vụ của người sử dụng lao động",
+    "trách nhiệm của nsdlđ",
+    "nghĩa vụ nsdlđ"
+  ],
+  "nghề đào tạo": [
+    "ngành nghề",
+    "hướng nghiệp",
+    "nghề học"
+  ],
+  "ngành nghề": [
+    "nghề đào tạo",
+    "hướng nghiệp",
+    "nghề học"
+  ],
+  "hướng nghiệp": [
+    "nghề đào tạo",
+    "ngành nghề",
+    "nghề học"
+  ],
+  "nghề học": [
+    "nghề đào tạo",
+    "ngành nghề",
+    "hướng nghiệp"
+  ],
+  "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con": [
+    "nghề độc hại",
+    "công việc nguy hiểm",
+    "nghề ảnh hưởng sức khỏe"
+  ],
+  "nghề độc hại": [
+    "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+    "công việc nguy hiểm",
+    "nghề ảnh hưởng sức khỏe"
+  ],
+  "công việc nguy hiểm": [
+    "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+    "nghề độc hại",
+    "nghề ảnh hưởng sức khỏe"
+  ],
+  "nghề ảnh hưởng sức khỏe": [
+    "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+    "nghề độc hại",
+    "công việc nguy hiểm"
+  ],
+  "nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm": [
+    "công việc nặng nhọc",
+    "nghề nguy hiểm",
+    "công việc độc hại"
+  ],
+  "công việc nặng nhọc": [
+    "nghề nặng nhọc, độc hại, nguy hiểm",
+    "nghề nặng nhọc",
+    "công việc độc hại",
+    "nghề độc hại nguy hiểm",
+    "điều kiện lao động nặng nhọc"
+  ],
+  "nghề nguy hiểm": [
+    "nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm",
+    "công việc nặng nhọc",
+    "công việc độc hại"
+  ],
+  "công việc độc hại": [
+    "nghề nặng nhọc, độc hại, nguy hiểm",
+    "nghề nặng nhọc",
+    "công việc nặng nhọc",
+    "nghề độc hại nguy hiểm",
+    "điều kiện lao động nặng nhọc"
+  ],
+  "nghỉ chuyển ca": [
+    "chuyển ca",
+    "nghỉ ca",
+    "nghỉ giữa ca"
+  ],
+  "chuyển ca": [
+    "nghỉ chuyển ca",
+    "nghỉ ca",
+    "nghỉ giữa ca"
+  ],
+  "nghỉ ca": [
+    "nghỉ chuyển ca",
+    "chuyển ca",
+    "nghỉ giữa ca"
+  ],
+  "nghỉ giữa ca": [
+    "nghỉ chuyển ca",
+    "chuyển ca",
+    "nghỉ ca",
+    "nghỉ giải lao",
+    "nghỉ tạm",
+    "nghỉ giữa giờ",
+    "thời gian nghỉ giữa ca",
+    "giữa giờ",
+    "thời gian nghỉ ngắn",
+    "thời gian nghỉ tạm"
+  ],
+  "nghỉ giải lao": [
+    "nghỉ giữa ca",
+    "nghỉ tạm",
+    "nghỉ giữa giờ",
+    "thời gian nghỉ giữa ca",
+    "giữa giờ"
+  ],
+  "nghỉ tạm": [
+    "nghỉ giữa ca",
+    "nghỉ giải lao",
+    "nghỉ giữa giờ"
+  ],
+  "nghỉ giữa giờ": [
+    "nghỉ giữa ca",
+    "nghỉ giải lao",
+    "nghỉ tạm",
+    "nghỉ trong giờ làm việc",
+    "nghỉ ngắn hạn",
+    "thời giờ nghỉ ngơi",
+    "thời gian nghỉ",
+    "thời gian thư giãn"
+  ],
+  "nghỉ hằng năm": [
+    "nghỉ phép",
+    "ngày phép",
+    "phép năm",
+    "nghỉ phép năm"
+  ],
+  "nghỉ phép": [
+    "nghỉ hằng năm",
+    "ngày phép",
+    "phép năm",
+    "nghỉ phép năm"
+  ],
+  "ngày phép": [
+    "nghỉ hằng năm",
+    "nghỉ phép",
+    "phép năm",
+    "nghỉ phép năm"
+  ],
+  "phép năm": [
+    "nghỉ hằng năm",
+    "nghỉ phép",
+    "ngày phép",
+    "nghỉ phép năm"
+  ],
+  "nghỉ hằng tuần": [
+    "ngày nghỉ",
+    "nghỉ cuối tuần",
+    "nghỉ phép tuần"
+  ],
+  "ngày nghỉ": [
+    "nghỉ hằng tuần",
+    "nghỉ cuối tuần",
+    "nghỉ phép tuần"
+  ],
+  "nghỉ cuối tuần": [
+    "nghỉ hằng tuần",
+    "ngày nghỉ",
+    "nghỉ phép tuần"
+  ],
+  "nghỉ phép tuần": [
+    "nghỉ hằng tuần",
+    "ngày nghỉ",
+    "nghỉ cuối tuần"
+  ],
+  "nghỉ không hưởng lương": [
+    "nghỉ không lương",
+    "nghỉ phép không lương",
+    "nghỉ không trả lương",
+    "nghỉ không có lương"
+  ],
+  "nghỉ không lương": [
+    "nghỉ không hưởng lương",
+    "nghỉ phép không lương",
+    "nghỉ không trả lương",
+    "nghỉ việc",
+    "thôi việc",
+    "nghỉ hưu",
+    "nghỉ không có lương"
+  ],
+  "nghỉ phép không lương": [
+    "nghỉ không hưởng lương",
+    "nghỉ không lương",
+    "nghỉ không trả lương",
+    "nghỉ phép không trả lương",
+    "nghỉ phép không có lương",
+    "nghỉ phép không hưởng lương"
+  ],
+  "nghỉ không trả lương": [
+    "nghỉ không hưởng lương",
+    "nghỉ không lương",
+    "nghỉ phép không lương",
+    "nghỉ không có lương"
+  ],
+  "nghỉ lễ, tết": [
+    "ngày lễ",
+    "ngày tết",
+    "nghỉ lễ tết"
+  ],
+  "ngày lễ": [
+    "nghỉ lễ, tết",
+    "ngày tết",
+    "nghỉ lễ tết",
+    "nghỉ lễ",
+    "ngày nghỉ lễ",
+    "ngày nghỉ chính thức"
+  ],
+  "ngày tết": [
+    "nghỉ lễ, tết",
+    "ngày lễ",
+    "nghỉ lễ tết"
+  ],
+  "nghỉ lễ tết": [
+    "nghỉ lễ, tết",
+    "ngày lễ",
+    "ngày tết"
+  ],
+  "nghỉ trong giờ làm việc": [
+    "nghỉ giữa giờ",
+    "nghỉ ngắn hạn"
+  ],
+  "nghỉ ngắn hạn": [
+    "nghỉ trong giờ làm việc",
+    "nghỉ giữa giờ"
+  ],
+  "nghỉ việc riêng": [
+    "nghỉ cá nhân",
+    "nghỉ việc riêng tư",
+    "nghỉ riêng"
+  ],
+  "nghỉ cá nhân": [
+    "nghỉ việc riêng",
+    "nghỉ việc riêng tư",
+    "nghỉ riêng"
+  ],
+  "nghỉ việc riêng tư": [
+    "nghỉ việc riêng",
+    "nghỉ cá nhân",
+    "nghỉ riêng"
+  ],
+  "nghỉ riêng": [
+    "nghỉ việc riêng",
+    "nghỉ cá nhân",
+    "nghỉ việc riêng tư"
+  ],
+  "nguyên tắc giao kết hợp đồng lao động": [
+    "các nguyên tắc hợp đồng",
+    "quy tắc giao kết",
+    "nguyên tắc ký kết"
+  ],
+  "các nguyên tắc hợp đồng": [
+    "nguyên tắc giao kết hợp đồng lao động",
+    "quy tắc giao kết",
+    "nguyên tắc ký kết"
+  ],
+  "quy tắc giao kết": [
+    "nguyên tắc giao kết hợp đồng lao động",
+    "các nguyên tắc hợp đồng",
+    "nguyên tắc ký kết"
+  ],
+  "nguyên tắc ký kết": [
+    "nguyên tắc giao kết hợp đồng lao động",
+    "các nguyên tắc hợp đồng",
+    "quy tắc giao kết"
+  ],
+  "nguyên tắc trả lương": [
+    "quy tắc trả lương",
+    "nguyên tắc lương",
+    "cách thức trả lương"
+  ],
+  "quy tắc trả lương": [
+    "nguyên tắc trả lương",
+    "nguyên tắc lương",
+    "cách thức trả lương"
+  ],
+  "nguyên tắc lương": [
+    "nguyên tắc trả lương",
+    "quy tắc trả lương",
+    "cách thức trả lương"
+  ],
+  "cách thức trả lương": [
+    "nguyên tắc trả lương",
+    "quy tắc trả lương",
+    "nguyên tắc lương"
+  ],
+  "nguồn nhân lực": [
+    "nhân lực",
+    "tài nguyên nhân sự",
+    "nguồn lực lao động"
+  ],
+  "nhân lực": [
+    "nguồn nhân lực",
+    "tài nguyên nhân sự",
+    "nguồn lực lao động"
+  ],
+  "tài nguyên nhân sự": [
+    "nguồn nhân lực",
+    "nhân lực",
+    "nguồn lực lao động"
+  ],
+  "nguồn lực lao động": [
+    "nguồn nhân lực",
+    "nhân lực",
+    "tài nguyên nhân sự"
+  ],
+  "ngày có hiệu lực": [
+    "ngày bắt đầu",
+    "ngày áp dụng",
+    "ngày hiệu lực"
+  ],
+  "ngày bắt đầu": [
+    "ngày có hiệu lực",
+    "ngày áp dụng",
+    "ngày hiệu lực"
+  ],
+  "ngày áp dụng": [
+    "ngày có hiệu lực",
+    "ngày bắt đầu",
+    "ngày hiệu lực"
+  ],
+  "ngày hiệu lực": [
+    "ngày có hiệu lực",
+    "ngày bắt đầu",
+    "ngày áp dụng"
+  ],
+  "người có thẩm quyền xử lý kỷ luật lao động": [
+    "người xử lý kỷ luật",
+    "cán bộ kỷ luật",
+    "người có quyền xử lý"
+  ],
+  "người xử lý kỷ luật": [
+    "người có thẩm quyền xử lý kỷ luật lao động",
+    "cán bộ kỷ luật",
+    "người có quyền xử lý"
+  ],
+  "cán bộ kỷ luật": [
+    "người có thẩm quyền xử lý kỷ luật lao động",
+    "người xử lý kỷ luật",
+    "người có quyền xử lý"
+  ],
+  "người có quyền xử lý": [
+    "người có thẩm quyền xử lý kỷ luật lao động",
+    "người xử lý kỷ luật",
+    "cán bộ kỷ luật"
+  ],
+  "người giúp việc gia đình": [
+    "giúp việc",
+    "người làm thuê",
+    "người giúp việc"
+  ],
+  "giúp việc": [
+    "người giúp việc gia đình",
+    "người làm thuê",
+    "người giúp việc"
+  ],
+  "người làm thuê": [
+    "người giúp việc gia đình",
+    "giúp việc",
+    "người giúp việc"
+  ],
+  "người giúp việc": [
+    "người giúp việc gia đình",
+    "giúp việc",
+    "người làm thuê"
+  ],
+  "người khuyết tật": [
+    "người tàn tật",
+    "người có khuyết tật",
+    "người khuyết tật lao động"
+  ],
+  "người tàn tật": [
+    "người khuyết tật",
+    "người có khuyết tật",
+    "người khuyết tật lao động"
+  ],
+  "người có khuyết tật": [
+    "người khuyết tật",
+    "người tàn tật",
+    "người khuyết tật lao động"
+  ],
+  "người khuyết tật lao động": [
+    "người khuyết tật",
+    "người tàn tật",
+    "người có khuyết tật"
+  ],
+  "người lao động": [
+    "nlđ",
+    "công nhân",
+    "nhân viên"
+  ],
+  "nlđ": [
+    "người lao động",
+    "công nhân",
+    "nhân viên"
+  ],
+  "người lao động cao tuổi": [
+    "lao động lớn tuổi",
+    "người làm việc cao tuổi",
+    "người lao động già"
+  ],
+  "lao động lớn tuổi": [
+    "người lao động cao tuổi",
+    "người làm việc cao tuổi",
+    "người lao động già"
+  ],
+  "người làm việc cao tuổi": [
+    "người lao động cao tuổi",
+    "lao động lớn tuổi",
+    "người lao động già"
+  ],
+  "người lao động già": [
+    "người lao động cao tuổi",
+    "lao động lớn tuổi",
+    "người làm việc cao tuổi"
+  ],
+  "người lao động nước ngoài": [
+    "lao động ngoại",
+    "người nước ngoài làm việc",
+    "người lao động quốc tế"
+  ],
+  "lao động ngoại": [
+    "người lao động nước ngoài",
+    "người nước ngoài làm việc",
+    "người lao động quốc tế"
+  ],
+  "người nước ngoài làm việc": [
+    "người lao động nước ngoài",
+    "lao động ngoại",
+    "người lao động quốc tế"
+  ],
+  "người lao động quốc tế": [
+    "người lao động nước ngoài",
+    "lao động ngoại",
+    "người nước ngoài làm việc"
+  ],
+  "người lao động thuê lại": [
+    "lao động thuê",
+    "người lao động tạm thời",
+    "người làm thuê lại"
+  ],
+  "lao động thuê": [
+    "người lao động thuê lại",
+    "người lao động tạm thời",
+    "người làm thuê lại"
+  ],
+  "người lao động tạm thời": [
+    "người lao động thuê lại",
+    "lao động thuê",
+    "người làm thuê lại"
+  ],
+  "người làm thuê lại": [
+    "người lao động thuê lại",
+    "lao động thuê",
+    "người lao động tạm thời"
+  ],
+  "người làm việc không có quan hệ lao động": [
+    "lao động tự do",
+    "người làm việc tự do",
+    "người lao động ngoài hợp đồng"
+  ],
+  "lao động tự do": [
+    "người làm việc không có quan hệ lao động",
+    "người làm việc tự do",
+    "người lao động ngoài hợp đồng"
+  ],
+  "người làm việc tự do": [
+    "người làm việc không có quan hệ lao động",
+    "lao động tự do",
+    "người lao động ngoài hợp đồng"
+  ],
+  "người lao động ngoài hợp đồng": [
+    "người làm việc không có quan hệ lao động",
+    "lao động tự do",
+    "người làm việc tự do"
+  ],
+  "người sử dụng lao động": [
+    "nsdlđ",
+    "người chủ",
+    "doanh nghiệp"
+  ],
+  "nsdlđ": [
+    "người sử dụng lao động",
+    "người chủ",
+    "doanh nghiệp"
+  ],
+  "nhà cầm quyền": [
+    "nhà nước",
+    "chính phủ",
+    "cơ quan nhà nước"
+  ],
+  "nhà trẻ": [
+    "trường mẫu giáo",
+    "nhà giữ trẻ",
+    "nhà trẻ tư thục",
+    "hỗ trợ chi phí gửi trẻ",
+    "gửi con",
+    "mẫu giáo",
+    "chi phí trông con"
+  ],
+  "trường mẫu giáo": [
+    "nhà trẻ",
+    "nhà giữ trẻ",
+    "nhà trẻ tư thục"
+  ],
+  "nhà giữ trẻ": [
+    "nhà trẻ",
+    "trường mẫu giáo",
+    "nhà trẻ tư thục"
+  ],
+  "nhà trẻ tư thục": [
+    "nhà trẻ",
+    "trường mẫu giáo",
+    "nhà giữ trẻ"
+  ],
+  "nhận lại người lao động": [
+    "tái tuyển dụng",
+    "khôi phục lao động",
+    "đưa người trở lại làm việc"
+  ],
+  "tái tuyển dụng": [
+    "nhận lại người lao động",
+    "khôi phục lao động",
+    "đưa người trở lại làm việc"
+  ],
+  "khôi phục lao động": [
+    "nhận lại người lao động",
+    "tái tuyển dụng",
+    "đưa người trở lại làm việc"
+  ],
+  "đưa người trở lại làm việc": [
+    "nhận lại người lao động",
+    "tái tuyển dụng",
+    "khôi phục lao động"
+  ],
+  "nâng lương": [
+    "tăng lương",
+    "điều chỉnh lương",
+    "cải thiện thu nhập"
+  ],
+  "tăng lương": [
+    "nâng lương",
+    "điều chỉnh lương",
+    "cải thiện thu nhập",
+    "điều chỉnh thu nhập",
+    "cải thiện lương"
+  ],
+  "điều chỉnh lương": [
+    "nâng lương",
+    "tăng lương",
+    "cải thiện thu nhập",
+    "điều chỉnh thu nhập",
+    "cải thiện lương"
+  ],
+  "cải thiện thu nhập": [
+    "nâng lương",
+    "tăng lương",
+    "điều chỉnh lương"
+  ],
+  "nơi sử dụng lao động không được đình công": [
+    "khu vực cấm đình công",
+    "nơi làm việc không đình công",
+    "địa điểm không đình công"
+  ],
+  "khu vực cấm đình công": [
+    "nơi sử dụng lao động không được đình công",
+    "nơi làm việc không đình công",
+    "địa điểm không đình công"
+  ],
+  "nơi làm việc không đình công": [
+    "nơi sử dụng lao động không được đình công",
+    "khu vực cấm đình công",
+    "địa điểm không đình công"
+  ],
+  "địa điểm không đình công": [
+    "nơi sử dụng lao động không được đình công",
+    "khu vực cấm đình công",
+    "nơi làm việc không đình công"
+  ],
+  "nội quy lao động": [
+    "quy định lao động",
+    "quy tắc làm việc",
+    "nội quy làm việc"
+  ],
+  "quy tắc làm việc": [
+    "nội quy lao động",
+    "quy định lao động",
+    "nội quy làm việc"
+  ],
+  "nội quy làm việc": [
+    "nội quy lao động",
+    "quy định lao động",
+    "quy tắc làm việc"
+  ],
+  "nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động": [
+    "quy định an toàn lao động",
+    "hướng dẫn vệ sinh lao động",
+    "quy trình an toàn lao động"
+  ],
+  "quy định an toàn lao động": [
+    "nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động",
+    "hướng dẫn vệ sinh lao động",
+    "quy trình an toàn lao động"
+  ],
+  "hướng dẫn vệ sinh lao động": [
+    "nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động",
+    "quy định an toàn lao động",
+    "quy trình an toàn lao động"
+  ],
+  "quy trình an toàn lao động": [
+    "nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động",
+    "quy định an toàn lao động",
+    "hướng dẫn vệ sinh lao động"
+  ],
+  "phân biệt đối xử trong lao động": [
+    "phân biệt lao động",
+    "kỳ thị trong công việc",
+    "đối xử không công bằng"
+  ],
+  "phân biệt lao động": [
+    "phân biệt đối xử trong lao động",
+    "kỳ thị trong công việc",
+    "đối xử không công bằng"
+  ],
+  "kỳ thị trong công việc": [
+    "phân biệt đối xử trong lao động",
+    "phân biệt lao động",
+    "đối xử không công bằng"
+  ],
+  "đối xử không công bằng": [
+    "phân biệt đối xử trong lao động",
+    "phân biệt lao động",
+    "kỳ thị trong công việc"
+  ],
+  "phòng thương mại và công nghiệp việt nam": [
+    "vcci"
+  ],
+  "vcci": [
+    "phòng thương mại và công nghiệp việt nam"
+  ],
+  "phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc": [
+    "ngăn chặn bạo lực nơi làm việc",
+    "bảo vệ người lao động",
+    "chống quấy rối tại nơi làm việc"
+  ],
+  "ngăn chặn bạo lực nơi làm việc": [
+    "phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc",
+    "bảo vệ người lao động",
+    "chống quấy rối tại nơi làm việc"
+  ],
+  "bảo vệ người lao động": [
+    "phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc",
+    "ngăn chặn bạo lực nơi làm việc",
+    "chống quấy rối tại nơi làm việc"
+  ],
+  "chống quấy rối tại nơi làm việc": [
+    "phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc",
+    "ngăn chặn bạo lực nơi làm việc",
+    "bảo vệ người lao động"
+  ],
+  "phòng, chống quấy rối tình dục": [
+    "ngăn chặn quấy rối",
+    "bảo vệ tình dục",
+    "chống quấy rối tình dục"
+  ],
+  "ngăn chặn quấy rối": [
+    "phòng, chống quấy rối tình dục",
+    "bảo vệ tình dục",
+    "chống quấy rối tình dục"
+  ],
+  "bảo vệ tình dục": [
+    "phòng, chống quấy rối tình dục",
+    "ngăn chặn quấy rối",
+    "chống quấy rối tình dục"
+  ],
+  "chống quấy rối tình dục": [
+    "phòng, chống quấy rối tình dục",
+    "ngăn chặn quấy rối",
+    "bảo vệ tình dục"
+  ],
+  "phúc lợi về vật chất và tinh thần": [
+    "phúc lợi lao động",
+    "lợi ích vật chất và tinh thần",
+    "chế độ phúc lợi"
+  ],
+  "phúc lợi lao động": [
+    "phúc lợi về vật chất và tinh thần",
+    "lợi ích vật chất và tinh thần",
+    "chế độ phúc lợi",
+    "quyền lợi của người lao động",
+    "lợi ích người lao động",
+    "quyền lợi lao động",
+    "phúc lợi",
+    "phúc lợi xã hội",
+    "phúc lợi cho nlđ"
+  ],
+  "lợi ích vật chất và tinh thần": [
+    "phúc lợi về vật chất và tinh thần",
+    "phúc lợi lao động",
+    "chế độ phúc lợi"
+  ],
+  "chế độ phúc lợi": [
+    "phúc lợi về vật chất và tinh thần",
+    "phúc lợi lao động",
+    "lợi ích vật chất và tinh thần"
+  ],
+  "phương tiện hoạt động của tổ chức đại diện người lao động": [
+    "công cụ đại diện",
+    "tài sản tổ chức",
+    "thiết bị hoạt động"
+  ],
+  "công cụ đại diện": [
+    "phương tiện hoạt động của tổ chức đại diện người lao động",
+    "tài sản tổ chức",
+    "thiết bị hoạt động"
+  ],
+  "tài sản tổ chức": [
+    "phương tiện hoạt động của tổ chức đại diện người lao động",
+    "công cụ đại diện",
+    "thiết bị hoạt động"
+  ],
+  "thiết bị hoạt động": [
+    "phương tiện hoạt động của tổ chức đại diện người lao động",
+    "công cụ đại diện",
+    "tài sản tổ chức"
+  ],
+  "phương án sử dụng lao động": [
+    "kế hoạch sử dụng lao động",
+    "đề xuất sử dụng lao động",
+    "chiến lược nhân sự"
+  ],
+  "kế hoạch sử dụng lao động": [
+    "phương án sử dụng lao động",
+    "đề xuất sử dụng lao động",
+    "chiến lược nhân sự"
+  ],
+  "đề xuất sử dụng lao động": [
+    "phương án sử dụng lao động",
+    "kế hoạch sử dụng lao động",
+    "chiến lược nhân sự"
+  ],
+  "chiến lược nhân sự": [
+    "phương án sử dụng lao động",
+    "kế hoạch sử dụng lao động",
+    "đề xuất sử dụng lao động"
+  ],
+  "phụ lục hợp đồng lao động": [
+    "phụ lục hđlđ",
+    "bản bổ sung hợp đồng",
+    "phụ lục lao động"
+  ],
+  "phụ lục hđlđ": [
+    "phụ lục hợp đồng lao động",
+    "bản bổ sung hợp đồng",
+    "phụ lục lao động"
+  ],
+  "bản bổ sung hợp đồng": [
+    "phụ lục hợp đồng lao động",
+    "phụ lục hđlđ",
+    "phụ lục lao động"
+  ],
+  "phụ lục lao động": [
+    "phụ lục hợp đồng lao động",
+    "phụ lục hđlđ",
+    "bản bổ sung hợp đồng"
+  ],
+  "qhlđ": [
+    "quan hệ lao động",
+    "mối quan hệ lao động",
+    "quan hệ công việc"
+  ],
+  "mối quan hệ lao động": [
+    "quan hệ lao động",
+    "qhlđ",
+    "quan hệ công việc"
+  ],
+  "quan hệ công việc": [
+    "quan hệ lao động",
+    "qhlđ",
+    "mối quan hệ lao động"
+  ],
+  "quy chế": [
+    "quy định",
+    "chế độ",
+    "nội quy"
+  ],
+  "quy định": [
+    "quy chế",
+    "chế độ",
+    "nội quy",
+    "quy định pháp luật",
+    "quy định lao động",
+    "quy định nội bộ"
+  ],
+  "chế độ": [
+    "quy chế",
+    "quy định",
+    "nội quy"
+  ],
+  "nội quy": [
+    "quy chế",
+    "quy định",
+    "chế độ"
+  ],
+  "quyết định giải quyết tranh chấp": [
+    "quyết định tranh chấp",
+    "quyết định xử lý",
+    "quyết định phân xử"
+  ],
+  "quyết định tranh chấp": [
+    "quyết định giải quyết tranh chấp",
+    "quyết định xử lý",
+    "quyết định phân xử"
+  ],
+  "quyết định xử lý": [
+    "quyết định giải quyết tranh chấp",
+    "quyết định tranh chấp",
+    "quyết định phân xử"
+  ],
+  "quyết định phân xử": [
+    "quyết định giải quyết tranh chấp",
+    "quyết định tranh chấp",
+    "quyết định xử lý"
+  ],
+  "quyết định hoãn, ngừng đình công": [
+    "quyết định ngừng",
+    "quyết định hoãn đình công",
+    "quyết định tạm dừng"
+  ],
+  "quyết định ngừng": [
+    "quyết định hoãn, ngừng đình công",
+    "quyết định hoãn đình công",
+    "quyết định tạm dừng"
+  ],
+  "quyết định hoãn đình công": [
+    "quyết định hoãn, ngừng đình công",
+    "quyết định ngừng",
+    "quyết định tạm dừng"
+  ],
+  "quyết định tạm dừng": [
+    "quyết định hoãn, ngừng đình công",
+    "quyết định ngừng",
+    "quyết định hoãn đình công"
+  ],
+  "quyết định đình công": [
+    "quyết định bãi công",
+    "quyết định đình công chính thức",
+    "quyết định ngừng việc"
+  ],
+  "quyết định bãi công": [
+    "quyết định đình công",
+    "quyết định đình công chính thức",
+    "quyết định ngừng việc"
+  ],
+  "quyết định đình công chính thức": [
+    "quyết định đình công",
+    "quyết định bãi công",
+    "quyết định ngừng việc"
+  ],
+  "quyết định ngừng việc": [
+    "quyết định đình công",
+    "quyết định bãi công",
+    "quyết định đình công chính thức"
+  ],
+  "quyền của thanh tra lao động": [
+    "quyền kiểm tra",
+    "quyền giám sát"
+  ],
+  "quyền kiểm tra": [
+    "quyền của thanh tra lao động",
+    "quyền giám sát"
+  ],
+  "quyền giám sát": [
+    "quyền của thanh tra lao động",
+    "quyền kiểm tra"
+  ],
+  "quyền lợi của người lao động": [
+    "lợi ích người lao động",
+    "quyền lợi lao động",
+    "phúc lợi lao động"
+  ],
+  "lợi ích người lao động": [
+    "quyền lợi của người lao động",
+    "quyền lợi lao động",
+    "phúc lợi lao động"
+  ],
+  "quyền lợi lao động": [
+    "quyền lợi của người lao động",
+    "lợi ích người lao động",
+    "phúc lợi lao động",
+    "quyền lợi",
+    "quyền lợi của nlđ",
+    "quyền lợi hợp pháp"
+  ],
+  "quyền lợi hợp pháp": [
+    "quyền lợi chính đáng",
+    "quyền lợi hợp thức",
+    "quyền lợi hợp pháp hóa",
+    "quyền lợi",
+    "quyền lợi lao động",
+    "quyền lợi của nlđ"
+  ],
+  "quyền lợi chính đáng": [
+    "quyền lợi hợp pháp",
+    "quyền lợi hợp thức",
+    "quyền lợi hợp pháp hóa"
+  ],
+  "quyền lợi hợp thức": [
+    "quyền lợi hợp pháp",
+    "quyền lợi chính đáng",
+    "quyền lợi hợp pháp hóa"
+  ],
+  "quyền lợi hợp pháp hóa": [
+    "quyền lợi hợp pháp",
+    "quyền lợi chính đáng",
+    "quyền lợi hợp thức"
+  ],
+  "quyền thành lập, gia nhập và tham gia hoạt động": [
+    "quyền gia nhập",
+    "quyền thành lập tổ chức"
+  ],
+  "quyền gia nhập": [
+    "quyền thành lập, gia nhập và tham gia hoạt động",
+    "quyền thành lập tổ chức"
+  ],
+  "quyền thành lập tổ chức": [
+    "quyền thành lập, gia nhập và tham gia hoạt động",
+    "quyền gia nhập"
+  ],
+  "quyền tự định đoạt": [
+    "quyền quyết định",
+    "quyền tự quyết",
+    "quyền tự chủ"
+  ],
+  "quyền quyết định": [
+    "quyền tự định đoạt",
+    "quyền tự quyết",
+    "quyền tự chủ"
+  ],
+  "quyền tự quyết": [
+    "quyền tự định đoạt",
+    "quyền quyết định",
+    "quyền tự chủ"
+  ],
+  "quyền tự chủ": [
+    "quyền tự định đoạt",
+    "quyền quyết định",
+    "quyền tự quyết"
+  ],
+  "quyền và nghĩa vụ": [
+    "quyền lợi và nghĩa vụ",
+    "quyền và trách nhiệm"
+  ],
+  "quyền lợi và nghĩa vụ": [
+    "quyền và nghĩa vụ",
+    "quyền và trách nhiệm",
+    "quyền, nghĩa vụ và lợi ích",
+    "quyền và lợi ích",
+    "nghĩa vụ và quyền"
+  ],
+  "quyền và trách nhiệm": [
+    "quyền và nghĩa vụ",
+    "quyền lợi và nghĩa vụ"
+  ],
+  "quyền đình công": [
+    "quyền bãi công",
+    "quyền ngừng việc",
+    "quyền tham gia đình công"
+  ],
+  "quyền bãi công": [
+    "quyền đình công",
+    "quyền ngừng việc",
+    "quyền tham gia đình công"
+  ],
+  "quyền ngừng việc": [
+    "quyền đình công",
+    "quyền bãi công",
+    "quyền tham gia đình công"
+  ],
+  "quyền tham gia đình công": [
+    "quyền đình công",
+    "quyền bãi công",
+    "quyền ngừng việc"
+  ],
+  "quyền đơn phương chấm dứt hợp đồng lao động": [
+    "quyền chấm dứt hđlđ",
+    "quyền đơn phương chấm dứt",
+    "quyền chấm dứt hợp đồng"
+  ],
+  "quyền chấm dứt hđlđ": [
+    "quyền đơn phương chấm dứt hợp đồng lao động",
+    "quyền đơn phương chấm dứt",
+    "quyền chấm dứt hợp đồng"
+  ],
+  "quyền đơn phương chấm dứt": [
+    "quyền đơn phương chấm dứt hợp đồng lao động",
+    "quyền chấm dứt hđlđ",
+    "quyền chấm dứt hợp đồng"
+  ],
+  "quyền chấm dứt hợp đồng": [
+    "quyền đơn phương chấm dứt hợp đồng lao động",
+    "quyền chấm dứt hđlđ",
+    "quyền đơn phương chấm dứt"
+  ],
+  "quyền, nghĩa vụ và lợi ích": [
+    "quyền lợi và nghĩa vụ",
+    "quyền và lợi ích",
+    "nghĩa vụ và quyền"
+  ],
+  "quyền và lợi ích": [
+    "quyền, nghĩa vụ và lợi ích",
+    "quyền lợi và nghĩa vụ",
+    "nghĩa vụ và quyền"
+  ],
+  "nghĩa vụ và quyền": [
+    "quyền, nghĩa vụ và lợi ích",
+    "quyền lợi và nghĩa vụ",
+    "quyền và lợi ích"
+  ],
+  "quấy rối tình dục tại nơi làm việc": [
+    "quấy rối tình dục",
+    "quấy rối tại nơi làm việc",
+    "quấy rối lao động"
+  ],
+  "quấy rối tình dục": [
+    "quấy rối tình dục tại nơi làm việc",
+    "quấy rối tại nơi làm việc",
+    "quấy rối lao động",
+    "quấy rối",
+    "xâm hại tình dục"
+  ],
+  "quấy rối tại nơi làm việc": [
+    "quấy rối tình dục tại nơi làm việc",
+    "quấy rối tình dục",
+    "quấy rối lao động"
+  ],
+  "quấy rối lao động": [
+    "quấy rối tình dục tại nơi làm việc",
+    "quấy rối tình dục",
+    "quấy rối tại nơi làm việc"
+  ],
+  "sửa đổi, bổ sung thỏa ước lao động tập thể": [
+    "thay đổi thỏa ước",
+    "điều chỉnh thỏa ước",
+    "bổ sung thỏa ước"
+  ],
+  "thay đổi thỏa ước": [
+    "sửa đổi, bổ sung thỏa ước lao động tập thể",
+    "điều chỉnh thỏa ước",
+    "bổ sung thỏa ước"
+  ],
+  "điều chỉnh thỏa ước": [
+    "sửa đổi, bổ sung thỏa ước lao động tập thể",
+    "thay đổi thỏa ước",
+    "bổ sung thỏa ước"
+  ],
+  "bổ sung thỏa ước": [
+    "sửa đổi, bổ sung thỏa ước lao động tập thể",
+    "thay đổi thỏa ước",
+    "điều chỉnh thỏa ước"
+  ],
+  "thai sản": [
+    "nghỉ thai sản",
+    "chế độ thai sản",
+    "phép thai sản"
+  ],
+  "phép thai sản": [
+    "thai sản",
+    "nghỉ thai sản",
+    "chế độ thai sản"
+  ],
+  "thỏa ước lao động tập thể": [
+    "tưlđtt",
+    "thỏa ước",
+    "thỏa thuận lao động",
+    "thỏa ước tập thể"
+  ],
+  "tưlđtt": [
+    "thỏa ước lao động tập thể"
+  ],
+  "thỏa ước lao động tập thể vô hiệu": [
+    "thỏa ước vô hiệu",
+    "hợp đồng tập thể không hiệu lực",
+    "thỏa thuận lao động không hợp lệ"
+  ],
+  "thỏa ước vô hiệu": [
+    "thỏa ước lao động tập thể vô hiệu",
+    "hợp đồng tập thể không hiệu lực",
+    "thỏa thuận lao động không hợp lệ"
+  ],
+  "hợp đồng tập thể không hiệu lực": [
+    "thỏa ước lao động tập thể vô hiệu",
+    "thỏa ước vô hiệu",
+    "thỏa thuận lao động không hợp lệ"
+  ],
+  "thỏa thuận lao động không hợp lệ": [
+    "thỏa ước lao động tập thể vô hiệu",
+    "thỏa ước vô hiệu",
+    "hợp đồng tập thể không hiệu lực"
+  ],
+  "thời gian học nghề": [
+    "thời gian đào tạo nghề",
+    "thời gian thực tập",
+    "thời gian học việc"
+  ],
+  "thời gian đào tạo nghề": [
+    "thời gian học nghề",
+    "thời gian thực tập",
+    "thời gian học việc"
+  ],
+  "thời gian thực tập": [
+    "thời gian học nghề",
+    "thời gian đào tạo nghề",
+    "thời gian học việc"
+  ],
+  "thời gian học việc": [
+    "thời gian học nghề",
+    "thời gian đào tạo nghề",
+    "thời gian thực tập"
+  ],
+  "thời gian làm việc": [
+    "thời gian công tác",
+    "thời gian lao động",
+    "thời gian làm việc chính thức",
+    "thời hạn hợp đồng lao động",
+    "thời gian hđ",
+    "thời hạn hđ",
+    "giờ làm việc"
+  ],
+  "thời gian công tác": [
+    "thời gian làm việc",
+    "thời gian lao động",
+    "thời gian làm việc chính thức",
+    "giờ làm việc"
+  ],
+  "thời gian lao động": [
+    "thời gian làm việc",
+    "thời gian công tác",
+    "thời gian làm việc chính thức",
+    "thời giờ làm việc",
+    "giờ làm việc",
+    "thời gian làm việc thực tế"
+  ],
+  "thời gian làm việc chính thức": [
+    "thời gian làm việc",
+    "thời gian công tác",
+    "thời gian lao động"
+  ],
+  "thời gian nghỉ thai sản": [
+    "nghỉ thai sản",
+    "thời gian nghỉ sinh",
+    "thời gian nghỉ cho mẹ"
+  ],
+  "thời gian nghỉ sinh": [
+    "thời gian nghỉ thai sản",
+    "nghỉ thai sản",
+    "thời gian nghỉ cho mẹ"
+  ],
+  "thời gian nghỉ cho mẹ": [
+    "thời gian nghỉ thai sản",
+    "nghỉ thai sản",
+    "thời gian nghỉ sinh"
+  ],
+  "thời gian thử việc": [
+    "thời gian thử việc chính thức",
+    "thời gian thử việc tạm thời",
+    "thời gian đánh giá",
+    "thời hạn tập nghề",
+    "thời gian tập nghề",
+    "thời gian đào tạo",
+    "thời gian thử",
+    "thời gian làm thử"
+  ],
+  "thời gian thử việc chính thức": [
+    "thời gian thử việc",
+    "thời gian thử việc tạm thời",
+    "thời gian đánh giá"
+  ],
+  "thời gian thử việc tạm thời": [
+    "thời gian thử việc",
+    "thời gian thử việc chính thức",
+    "thời gian đánh giá"
+  ],
+  "thời gian đánh giá": [
+    "thời gian thử việc",
+    "thời gian thử việc chính thức",
+    "thời gian thử việc tạm thời",
+    "thời gian thử",
+    "thời gian làm thử"
+  ],
+  "thời gian đào tạo": [
+    "thời gian huấn luyện",
+    "thời gian tập huấn",
+    "thời gian giáo dục",
+    "thời hạn tập nghề",
+    "thời gian tập nghề",
+    "thời gian thử việc"
+  ],
+  "thời gian huấn luyện": [
+    "thời gian đào tạo",
+    "thời gian tập huấn",
+    "thời gian giáo dục"
+  ],
+  "thời gian tập huấn": [
+    "thời gian đào tạo",
+    "thời gian huấn luyện",
+    "thời gian giáo dục"
+  ],
+  "thời gian giáo dục": [
+    "thời gian đào tạo",
+    "thời gian huấn luyện",
+    "thời gian tập huấn"
+  ],
+  "thời giờ làm việc": [
+    "giờ làm việc",
+    "thời gian lao động",
+    "thời gian làm việc thực tế"
+  ],
+  "giờ làm việc": [
+    "thời giờ làm việc",
+    "thời gian lao động",
+    "thời gian làm việc thực tế",
+    "thời gian làm việc",
+    "thời gian công tác"
+  ],
+  "thời gian làm việc thực tế": [
+    "thời giờ làm việc",
+    "giờ làm việc",
+    "thời gian lao động"
+  ],
+  "thời giờ làm việc bình thường": [
+    "giờ làm việc chuẩn",
+    "thời gian làm việc thông thường",
+    "thời gian làm việc cơ bản"
+  ],
+  "giờ làm việc chuẩn": [
+    "thời giờ làm việc bình thường",
+    "thời gian làm việc thông thường",
+    "thời gian làm việc cơ bản"
+  ],
+  "thời gian làm việc thông thường": [
+    "thời giờ làm việc bình thường",
+    "giờ làm việc chuẩn",
+    "thời gian làm việc cơ bản"
+  ],
+  "thời gian làm việc cơ bản": [
+    "thời giờ làm việc bình thường",
+    "giờ làm việc chuẩn",
+    "thời gian làm việc thông thường"
+  ],
+  "thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt": [
+    "thời gian làm việc đặc thù",
+    "thời gian nghỉ ngơi đặc biệt",
+    "thời gian làm việc chuyên biệt"
+  ],
+  "thời gian làm việc đặc thù": [
+    "thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt",
+    "thời gian nghỉ ngơi đặc biệt",
+    "thời gian làm việc chuyên biệt"
+  ],
+  "thời gian nghỉ ngơi đặc biệt": [
+    "thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt",
+    "thời gian làm việc đặc thù",
+    "thời gian làm việc chuyên biệt"
+  ],
+  "thời gian làm việc chuyên biệt": [
+    "thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt",
+    "thời gian làm việc đặc thù",
+    "thời gian nghỉ ngơi đặc biệt"
+  ],
+  "thời giờ nghỉ ngơi": [
+    "thời gian nghỉ",
+    "thời gian thư giãn",
+    "nghỉ giữa giờ"
+  ],
+  "thời gian nghỉ": [
+    "thời giờ nghỉ ngơi",
+    "thời gian thư giãn",
+    "nghỉ giữa giờ",
+    "thời gian không làm",
+    "thời gian nghỉ ngơi",
+    "thời gian nghỉ phép",
+    "thời gian nghỉ hằng năm"
+  ],
+  "thời gian thư giãn": [
+    "thời giờ nghỉ ngơi",
+    "thời gian nghỉ",
+    "nghỉ giữa giờ"
+  ],
+  "thời hiệu xử lý kỷ luật lao động": [
+    "thời gian xử lý kỷ luật",
+    "thời hạn xử lý kỷ luật",
+    "thời hiệu kỷ luật"
+  ],
+  "thời gian xử lý kỷ luật": [
+    "thời hiệu xử lý kỷ luật lao động",
+    "thời hạn xử lý kỷ luật",
+    "thời hiệu kỷ luật"
+  ],
+  "thời hạn xử lý kỷ luật": [
+    "thời hiệu xử lý kỷ luật lao động",
+    "thời gian xử lý kỷ luật",
+    "thời hiệu kỷ luật"
+  ],
+  "thời hiệu kỷ luật": [
+    "thời hiệu xử lý kỷ luật lao động",
+    "thời gian xử lý kỷ luật",
+    "thời hạn xử lý kỷ luật",
+    "thời hiệu xử lý kỷ luật",
+    "thời hạn kỷ luật",
+    "thời gian xử lý"
+  ],
+  "thời hiệu yêu cầu": [
+    "thời gian yêu cầu",
+    "thời hạn yêu cầu",
+    "thời gian đòi hỏi"
+  ],
+  "thời gian yêu cầu": [
+    "thời hiệu yêu cầu",
+    "thời hạn yêu cầu",
+    "thời gian đòi hỏi"
+  ],
+  "thời hạn yêu cầu": [
+    "thời hiệu yêu cầu",
+    "thời gian yêu cầu",
+    "thời gian đòi hỏi"
+  ],
+  "thời gian đòi hỏi": [
+    "thời hiệu yêu cầu",
+    "thời gian yêu cầu",
+    "thời hạn yêu cầu"
+  ],
+  "thời hạn": [
+    "thời gian quy định",
+    "thời gian tối đa",
+    "thời gian giới hạn"
+  ],
+  "thời gian quy định": [
+    "thời hạn",
+    "thời gian tối đa",
+    "thời gian giới hạn"
+  ],
+  "thời gian tối đa": [
+    "thời hạn",
+    "thời gian quy định",
+    "thời gian giới hạn"
+  ],
+  "thời gian giới hạn": [
+    "thời hạn",
+    "thời gian quy định",
+    "thời gian tối đa"
+  ],
+  "thời hạn báo trước": [
+    "thời gian thông báo",
+    "thời gian báo trước",
+    "thời gian thông báo trước"
+  ],
+  "thời gian thông báo": [
+    "thời hạn báo trước",
+    "thời gian báo trước",
+    "thời gian thông báo trước"
+  ],
+  "thời gian báo trước": [
+    "thời hạn báo trước",
+    "thời gian thông báo",
+    "thời gian thông báo trước"
+  ],
+  "thời gian thông báo trước": [
+    "thời hạn báo trước",
+    "thời gian thông báo",
+    "thời gian báo trước"
+  ],
+  "thời hạn cam kết": [
+    "thời gian cam kết",
+    "thời gian đảm bảo",
+    "thời gian ràng buộc"
+  ],
+  "thời gian cam kết": [
+    "thời hạn cam kết",
+    "thời gian đảm bảo",
+    "thời gian ràng buộc"
+  ],
+  "thời gian đảm bảo": [
+    "thời hạn cam kết",
+    "thời gian cam kết",
+    "thời gian ràng buộc"
+  ],
+  "thời gian ràng buộc": [
+    "thời hạn cam kết",
+    "thời gian cam kết",
+    "thời gian đảm bảo"
+  ],
+  "thời hạn hợp đồng lao động": [
+    "thời gian hđ",
+    "thời hạn hđ",
+    "thời gian làm việc"
+  ],
+  "thời gian hđ": [
+    "thời hạn hợp đồng lao động",
+    "thời hạn hđ",
+    "thời gian làm việc"
+  ],
+  "thời hạn hđ": [
+    "thời hạn hợp đồng lao động",
+    "thời gian hđ",
+    "thời gian làm việc"
+  ],
+  "thời hạn tập nghề": [
+    "thời gian tập nghề",
+    "thời gian thử việc",
+    "thời gian đào tạo"
+  ],
+  "thời gian tập nghề": [
+    "thời hạn tập nghề",
+    "thời gian thử việc",
+    "thời gian đào tạo"
+  ],
+  "thủ tục cấp giấy phép lao động": [
+    "cấp phép lao động",
+    "giấy phép lao động",
+    "thủ tục lao động"
+  ],
+  "cấp phép lao động": [
+    "thủ tục cấp giấy phép lao động",
+    "giấy phép lao động",
+    "thủ tục lao động"
+  ],
+  "thủ tục lao động": [
+    "thủ tục cấp giấy phép lao động",
+    "cấp phép lao động",
+    "giấy phép lao động"
+  ],
+  "thủ tục hòa giải": [
+    "hòa giải tranh chấp",
+    "giải quyết tranh chấp",
+    "hòa giải",
+    "thủ tục hòa giải lao động",
+    "hòa giải lao động",
+    "giải quyết lao động"
+  ],
+  "thủ tục hòa giải lao động": [
+    "hòa giải lao động",
+    "giải quyết lao động",
+    "thủ tục hòa giải"
+  ],
+  "hòa giải lao động": [
+    "thủ tục hòa giải lao động",
+    "giải quyết lao động",
+    "thủ tục hòa giải",
+    "trình tự, thủ tục hòa giải tranh chấp lao động tập thể",
+    "quy trình hòa giải",
+    "thủ tục giải quyết tranh chấp",
+    "giải quyết tranh chấp lao động",
+    "tranh chấp",
+    "khiếu nại lao động"
+  ],
+  "giải quyết lao động": [
+    "thủ tục hòa giải lao động",
+    "hòa giải lao động",
+    "thủ tục hòa giải"
+  ],
+  "thủ tục đăng ký": [
+    "đăng ký lao động",
+    "đăng ký giấy tờ"
+  ],
+  "đăng ký lao động": [
+    "thủ tục đăng ký",
+    "đăng ký giấy tờ"
+  ],
+  "đăng ký giấy tờ": [
+    "thủ tục đăng ký",
+    "đăng ký lao động"
+  ],
+  "tiền lương": [
+    "lương",
+    "tiền công",
+    "thu nhập",
+    "thù lao"
+  ],
+  "lương": [
+    "tiền lương",
+    "tiền công",
+    "thu nhập",
+    "thù lao"
+  ],
+  "tiền công": [
+    "tiền lương",
+    "lương",
+    "thu nhập"
+  ],
+  "thu nhập": [
+    "tiền lương",
+    "lương",
+    "tiền công",
+    "thù lao"
+  ],
+  "tiền lương làm thêm giờ": [
+    "lương tăng ca",
+    "tiền làm thêm",
+    "lương ngoài giờ"
+  ],
+  "lương tăng ca": [
+    "tiền lương làm thêm giờ",
+    "tiền làm thêm",
+    "lương ngoài giờ"
+  ],
+  "tiền làm thêm": [
+    "tiền lương làm thêm giờ",
+    "lương tăng ca",
+    "lương ngoài giờ"
+  ],
+  "lương ngoài giờ": [
+    "tiền lương làm thêm giờ",
+    "lương tăng ca",
+    "tiền làm thêm"
+  ],
+  "tiền lương ngừng việc": [
+    "lương nghỉ việc",
+    "tiền ngừng việc",
+    "lương tạm ngừng"
+  ],
+  "lương nghỉ việc": [
+    "tiền lương ngừng việc",
+    "tiền ngừng việc",
+    "lương tạm ngừng"
+  ],
+  "tiền ngừng việc": [
+    "tiền lương ngừng việc",
+    "lương nghỉ việc",
+    "lương tạm ngừng"
+  ],
+  "lương tạm ngừng": [
+    "tiền lương ngừng việc",
+    "lương nghỉ việc",
+    "tiền ngừng việc"
+  ],
+  "tiền lương thử việc": [
+    "lương thử việc",
+    "tiền thử việc",
+    "lương tập sự"
+  ],
+  "lương thử việc": [
+    "tiền lương thử việc",
+    "tiền thử việc",
+    "lương tập sự"
+  ],
+  "tiền thử việc": [
+    "tiền lương thử việc",
+    "lương thử việc",
+    "lương tập sự"
+  ],
+  "lương tập sự": [
+    "tiền lương thử việc",
+    "lương thử việc",
+    "tiền thử việc"
+  ],
+  "tranh chấp lao động": [
+    "tranh chấp",
+    "xung đột lao động",
+    "tranh cãi lao động"
+  ],
+  "tranh chấp": [
+    "tranh chấp lao động",
+    "xung đột lao động",
+    "tranh cãi lao động",
+    "giải quyết tranh chấp lao động",
+    "khiếu nại lao động",
+    "hòa giải lao động"
+  ],
+  "xung đột lao động": [
+    "tranh chấp lao động",
+    "tranh chấp",
+    "tranh cãi lao động"
+  ],
+  "tranh cãi lao động": [
+    "tranh chấp lao động",
+    "tranh chấp",
+    "xung đột lao động"
+  ],
+  "tranh chấp lao động cá nhân": [
+    "tranh chấp cá nhân",
+    "xung đột cá nhân",
+    "tranh cãi cá nhân"
+  ],
+  "tranh chấp cá nhân": [
+    "tranh chấp lao động cá nhân",
+    "xung đột cá nhân",
+    "tranh cãi cá nhân"
+  ],
+  "xung đột cá nhân": [
+    "tranh chấp lao động cá nhân",
+    "tranh chấp cá nhân",
+    "tranh cãi cá nhân"
+  ],
+  "tranh cãi cá nhân": [
+    "tranh chấp lao động cá nhân",
+    "tranh chấp cá nhân",
+    "xung đột cá nhân"
+  ],
+  "tranh chấp lao động tập thể": [
+    "tranh chấp tập thể",
+    "xung đột tập thể",
+    "tranh cãi tập thể"
+  ],
+  "tranh chấp tập thể": [
+    "tranh chấp lao động tập thể",
+    "xung đột tập thể",
+    "tranh cãi tập thể"
+  ],
+  "xung đột tập thể": [
+    "tranh chấp lao động tập thể",
+    "tranh chấp tập thể",
+    "tranh cãi tập thể"
+  ],
+  "tranh cãi tập thể": [
+    "tranh chấp lao động tập thể",
+    "tranh chấp tập thể",
+    "xung đột tập thể"
+  ],
+  "tranh chấp lao động tập thể về lợi ích": [
+    "tranh chấp lợi ích",
+    "xung đột lợi ích",
+    "tranh cãi về lợi ích"
+  ],
+  "tranh chấp lợi ích": [
+    "tranh chấp lao động tập thể về lợi ích",
+    "xung đột lợi ích",
+    "tranh cãi về lợi ích"
+  ],
+  "xung đột lợi ích": [
+    "tranh chấp lao động tập thể về lợi ích",
+    "tranh chấp lợi ích",
+    "tranh cãi về lợi ích"
+  ],
+  "tranh cãi về lợi ích": [
+    "tranh chấp lao động tập thể về lợi ích",
+    "tranh chấp lợi ích",
+    "xung đột lợi ích"
+  ],
+  "tranh chấp lao động tập thể về quyền": [
+    "tranh chấp quyền",
+    "xung đột quyền",
+    "tranh cãi về quyền"
+  ],
+  "tranh chấp quyền": [
+    "tranh chấp lao động tập thể về quyền",
+    "xung đột quyền",
+    "tranh cãi về quyền"
+  ],
+  "xung đột quyền": [
+    "tranh chấp lao động tập thể về quyền",
+    "tranh chấp quyền",
+    "tranh cãi về quyền"
+  ],
+  "tranh cãi về quyền": [
+    "tranh chấp lao động tập thể về quyền",
+    "tranh chấp quyền",
+    "xung đột quyền"
+  ],
+  "truy cứu trách nhiệm hình sự": [
+    "truy tố",
+    "trách nhiệm hình sự",
+    "hình phạt"
+  ],
+  "truy tố": [
+    "truy cứu trách nhiệm hình sự",
+    "trách nhiệm hình sự",
+    "hình phạt"
+  ],
+  "trách nhiệm hình sự": [
+    "truy cứu trách nhiệm hình sự",
+    "truy tố",
+    "hình phạt"
+  ],
+  "hình phạt": [
+    "truy cứu trách nhiệm hình sự",
+    "truy tố",
+    "trách nhiệm hình sự"
+  ],
+  "trách nhiệm của người lao động": [
+    "nghĩa vụ lao động",
+    "trách nhiệm cá nhân",
+    "nghĩa vụ công việc"
+  ],
+  "nghĩa vụ lao động": [
+    "trách nhiệm của người lao động",
+    "trách nhiệm cá nhân",
+    "nghĩa vụ công việc"
+  ],
+  "trách nhiệm cá nhân": [
+    "trách nhiệm của người lao động",
+    "nghĩa vụ lao động",
+    "nghĩa vụ công việc"
+  ],
+  "nghĩa vụ công việc": [
+    "trách nhiệm của người lao động",
+    "nghĩa vụ lao động",
+    "trách nhiệm cá nhân"
+  ],
+  "trách nhiệm của người sử dụng lao động": [
+    "nghĩa vụ của chủ sử dụng",
+    "trách nhiệm doanh nghiệp",
+    "nghĩa vụ pháp lý"
+  ],
+  "nghĩa vụ của chủ sử dụng": [
+    "trách nhiệm của người sử dụng lao động",
+    "trách nhiệm doanh nghiệp",
+    "nghĩa vụ pháp lý"
+  ],
+  "trách nhiệm doanh nghiệp": [
+    "trách nhiệm của người sử dụng lao động",
+    "nghĩa vụ của chủ sử dụng",
+    "nghĩa vụ pháp lý"
+  ],
+  "nghĩa vụ pháp lý": [
+    "trách nhiệm của người sử dụng lao động",
+    "nghĩa vụ của chủ sử dụng",
+    "trách nhiệm doanh nghiệp"
+  ],
+  "trách nhiệm hoàn trả chi phí đào tạo": [
+    "hoàn trả đào tạo",
+    "chi phí đào tạo",
+    "trả lại chi phí"
+  ],
+  "hoàn trả đào tạo": [
+    "trách nhiệm hoàn trả chi phí đào tạo",
+    "chi phí đào tạo",
+    "trả lại chi phí"
+  ],
+  "trả lại chi phí": [
+    "trách nhiệm hoàn trả chi phí đào tạo",
+    "hoàn trả đào tạo",
+    "chi phí đào tạo"
+  ],
+  "trách nhiệm vật chất": [
+    "trách nhiệm tài chính",
+    "nghĩa vụ vật chất",
+    "trách nhiệm bồi thường"
+  ],
+  "trách nhiệm tài chính": [
+    "trách nhiệm vật chất",
+    "nghĩa vụ vật chất",
+    "trách nhiệm bồi thường"
+  ],
+  "nghĩa vụ vật chất": [
+    "trách nhiệm vật chất",
+    "trách nhiệm tài chính",
+    "trách nhiệm bồi thường"
+  ],
+  "trách nhiệm bồi thường": [
+    "trách nhiệm vật chất",
+    "trách nhiệm tài chính",
+    "nghĩa vụ vật chất"
+  ],
+  "trình tự đình công": [
+    "quy trình đình công",
+    "thủ tục đình công",
+    "cách thức đình công"
+  ],
+  "quy trình đình công": [
+    "trình tự đình công",
+    "thủ tục đình công",
+    "cách thức đình công"
+  ],
+  "thủ tục đình công": [
+    "trình tự đình công",
+    "quy trình đình công",
+    "cách thức đình công"
+  ],
+  "cách thức đình công": [
+    "trình tự đình công",
+    "quy trình đình công",
+    "thủ tục đình công"
+  ],
+  "trình tự, thủ tục hòa giải tranh chấp lao động tập thể": [
+    "quy trình hòa giải",
+    "thủ tục giải quyết tranh chấp",
+    "hòa giải lao động"
+  ],
+  "quy trình hòa giải": [
+    "trình tự, thủ tục hòa giải tranh chấp lao động tập thể",
+    "thủ tục giải quyết tranh chấp",
+    "hòa giải lao động"
+  ],
+  "thủ tục giải quyết tranh chấp": [
+    "trình tự, thủ tục hòa giải tranh chấp lao động tập thể",
+    "quy trình hòa giải",
+    "hòa giải lao động"
+  ],
+  "trình độ": [
+    "khả năng",
+    "trình độ học vấn",
+    "trình độ chuyên môn"
+  ],
+  "khả năng": [
+    "trình độ",
+    "trình độ học vấn",
+    "trình độ chuyên môn"
+  ],
+  "trình độ học vấn": [
+    "trình độ",
+    "khả năng",
+    "trình độ chuyên môn"
+  ],
+  "trình độ chuyên môn": [
+    "trình độ",
+    "khả năng",
+    "trình độ học vấn"
+  ],
+  "trình độ chuyên môn, kỹ thuật cao": [
+    "chuyên môn cao",
+    "kỹ thuật chuyên sâu",
+    "trình độ cao",
+    "high-level expertise"
+  ],
+  "chuyên môn cao": [
+    "trình độ chuyên môn, kỹ thuật cao",
+    "kỹ thuật chuyên sâu",
+    "trình độ cao",
+    "high-level expertise"
+  ],
+  "kỹ thuật chuyên sâu": [
+    "trình độ chuyên môn, kỹ thuật cao",
+    "chuyên môn cao",
+    "trình độ cao",
+    "high-level expertise"
+  ],
+  "trình độ cao": [
+    "trình độ chuyên môn, kỹ thuật cao",
+    "chuyên môn cao",
+    "kỹ thuật chuyên sâu",
+    "high-level expertise"
+  ],
+  "high-level expertise": [
+    "trình độ chuyên môn, kỹ thuật cao",
+    "chuyên môn cao",
+    "kỹ thuật chuyên sâu",
+    "trình độ cao"
+  ],
+  "trường hợp": [
+    "tình huống",
+    "trường hợp cụ thể",
+    "sự kiện",
+    "case"
+  ],
+  "tình huống": [
+    "trường hợp",
+    "trường hợp cụ thể",
+    "sự kiện",
+    "case"
+  ],
+  "trường hợp cụ thể": [
+    "trường hợp",
+    "tình huống",
+    "sự kiện",
+    "case"
+  ],
+  "sự kiện": [
+    "trường hợp",
+    "tình huống",
+    "trường hợp cụ thể",
+    "case"
+  ],
+  "case": [
+    "trường hợp",
+    "tình huống",
+    "trường hợp cụ thể",
+    "sự kiện"
+  ],
+  "trả thù người tham gia đình công": [
+    "trừng phạt đình công",
+    "trả thù lao động",
+    "báo thù"
+  ],
+  "trừng phạt đình công": [
+    "trả thù người tham gia đình công",
+    "trả thù lao động",
+    "báo thù"
+  ],
+  "trả thù lao động": [
+    "trả thù người tham gia đình công",
+    "trừng phạt đình công",
+    "báo thù"
+  ],
+  "báo thù": [
+    "trả thù người tham gia đình công",
+    "trừng phạt đình công",
+    "trả thù lao động"
+  ],
+  "trật tự tại nơi làm việc": [
+    "trật tự lao động",
+    "kỷ luật nơi làm việc",
+    "trật tự công sở"
+  ],
+  "trật tự lao động": [
+    "trật tự tại nơi làm việc",
+    "kỷ luật nơi làm việc",
+    "trật tự công sở"
+  ],
+  "kỷ luật nơi làm việc": [
+    "trật tự tại nơi làm việc",
+    "trật tự lao động",
+    "trật tự công sở"
+  ],
+  "trật tự công sở": [
+    "trật tự tại nơi làm việc",
+    "trật tự lao động",
+    "kỷ luật nơi làm việc"
+  ],
+  "trọng tài viên lao động": [
+    "trọng tài lao động",
+    "trọng tài viên",
+    "người giải quyết tranh chấp"
+  ],
+  "trọng tài viên": [
+    "trọng tài viên lao động",
+    "trọng tài lao động",
+    "người giải quyết tranh chấp"
+  ],
+  "người giải quyết tranh chấp": [
+    "trọng tài viên lao động",
+    "trọng tài lao động",
+    "trọng tài viên"
+  ],
+  "trợ cấp": [
+    "hỗ trợ tài chính",
+    "trợ cấp xã hội",
+    "phúc lợi"
+  ],
+  "hỗ trợ tài chính": [
+    "trợ cấp",
+    "trợ cấp xã hội",
+    "phúc lợi"
+  ],
+  "trợ cấp xã hội": [
+    "trợ cấp",
+    "hỗ trợ tài chính",
+    "phúc lợi"
+  ],
+  "phúc lợi": [
+    "trợ cấp",
+    "hỗ trợ tài chính",
+    "trợ cấp xã hội",
+    "phúc lợi lao động",
+    "phúc lợi xã hội",
+    "phúc lợi cho nlđ"
+  ],
+  "trợ cấp khi chấm dứt hợp đồng lao động": [
+    "trợ cấp thôi việc",
+    "hỗ trợ chấm dứt",
+    "trợ cấp nghỉ việc"
+  ],
+  "trợ cấp thôi việc": [
+    "trợ cấp khi chấm dứt hợp đồng lao động",
+    "hỗ trợ chấm dứt",
+    "trợ cấp nghỉ việc",
+    "tctv",
+    "trợ cấp chấm dứt hợp đồng",
+    "hỗ trợ thôi việc",
+    "tiền thôi việc",
+    "trợ cấp khi nghỉ việc"
+  ],
+  "hỗ trợ chấm dứt": [
+    "trợ cấp khi chấm dứt hợp đồng lao động",
+    "trợ cấp thôi việc",
+    "trợ cấp nghỉ việc"
+  ],
+  "trợ cấp nghỉ việc": [
+    "trợ cấp khi chấm dứt hợp đồng lao động",
+    "trợ cấp thôi việc",
+    "hỗ trợ chấm dứt"
+  ],
+  "trợ cấp mất việc làm": [
+    "tcmvl",
+    "trợ cấp thất nghiệp",
+    "hỗ trợ mất việc",
+    "tiền mất việc",
+    "trợ cấp mất việc"
+  ],
+  "tcmvl": [
+    "trợ cấp mất việc làm",
+    "trợ cấp thất nghiệp",
+    "hỗ trợ mất việc"
+  ],
+  "trợ cấp thất nghiệp": [
+    "trợ cấp mất việc làm",
+    "tcmvl",
+    "hỗ trợ mất việc"
+  ],
+  "hỗ trợ mất việc": [
+    "trợ cấp mất việc làm",
+    "tcmvl",
+    "trợ cấp thất nghiệp"
+  ],
+  "trợ cấp thai sản": [
+    "tcts",
+    "trợ cấp sinh con",
+    "hỗ trợ thai sản"
+  ],
+  "tcts": [
+    "trợ cấp thai sản",
+    "trợ cấp sinh con",
+    "hỗ trợ thai sản"
+  ],
+  "trợ cấp sinh con": [
+    "trợ cấp thai sản",
+    "tcts",
+    "hỗ trợ thai sản"
+  ],
+  "hỗ trợ thai sản": [
+    "trợ cấp thai sản",
+    "tcts",
+    "trợ cấp sinh con"
+  ],
+  "tctv": [
+    "trợ cấp thôi việc",
+    "trợ cấp chấm dứt hợp đồng",
+    "hỗ trợ thôi việc"
+  ],
+  "trợ cấp chấm dứt hợp đồng": [
+    "trợ cấp thôi việc",
+    "tctv",
+    "hỗ trợ thôi việc"
+  ],
+  "hỗ trợ thôi việc": [
+    "trợ cấp thôi việc",
+    "tctv",
+    "trợ cấp chấm dứt hợp đồng"
+  ],
+  "tuổi nghỉ hưu": [
+    "tuổi về hưu",
+    "độ tuổi nghỉ hưu",
+    "tuổi nghỉ việc"
+  ],
+  "tuổi về hưu": [
+    "tuổi nghỉ hưu",
+    "độ tuổi nghỉ hưu",
+    "tuổi nghỉ việc"
+  ],
+  "độ tuổi nghỉ hưu": [
+    "tuổi nghỉ hưu",
+    "tuổi về hưu",
+    "tuổi nghỉ việc"
+  ],
+  "tuổi nghỉ việc": [
+    "tuổi nghỉ hưu",
+    "tuổi về hưu",
+    "độ tuổi nghỉ hưu"
+  ],
+  "tòa án nhân dân": [
+    "tand"
+  ],
+  "tand": [
+    "tòa án nhân dân"
+  ],
+  "tạm hoãn thực hiện hợp đồng lao động": [
+    "tạm ngừng hđlđ",
+    "hoãn hợp đồng",
+    "tạm dừng lao động"
+  ],
+  "tạm ngừng hđlđ": [
+    "tạm hoãn thực hiện hợp đồng lao động",
+    "hoãn hợp đồng",
+    "tạm dừng lao động"
+  ],
+  "hoãn hợp đồng": [
+    "tạm hoãn thực hiện hợp đồng lao động",
+    "tạm ngừng hđlđ",
+    "tạm dừng lao động"
+  ],
+  "tạm dừng lao động": [
+    "tạm hoãn thực hiện hợp đồng lao động",
+    "tạm ngừng hđlđ",
+    "hoãn hợp đồng"
+  ],
+  "tạm đình chỉ công việc": [
+    "tạm ngừng công việc",
+    "đình chỉ làm việc",
+    "tạm dừng việc"
+  ],
+  "tạm ngừng công việc": [
+    "tạm đình chỉ công việc",
+    "đình chỉ làm việc",
+    "tạm dừng việc"
+  ],
+  "đình chỉ làm việc": [
+    "tạm đình chỉ công việc",
+    "tạm ngừng công việc",
+    "tạm dừng việc"
+  ],
+  "tạm dừng việc": [
+    "tạm đình chỉ công việc",
+    "tạm ngừng công việc",
+    "đình chỉ làm việc"
+  ],
+  "tạm ứng tiền lương": [
+    "tạm ứng lương",
+    "ứng lương",
+    "tiền lương tạm ứng"
+  ],
+  "tạm ứng lương": [
+    "tạm ứng tiền lương",
+    "ứng lương",
+    "tiền lương tạm ứng"
+  ],
+  "ứng lương": [
+    "tạm ứng tiền lương",
+    "tạm ứng lương",
+    "tiền lương tạm ứng"
+  ],
+  "tiền lương tạm ứng": [
+    "tạm ứng tiền lương",
+    "tạm ứng lương",
+    "ứng lương"
+  ],
+  "tố cáo": [
+    "báo cáo sai phạm",
+    "khiếu nại",
+    "tố giác"
+  ],
+  "báo cáo sai phạm": [
+    "tố cáo",
+    "khiếu nại",
+    "tố giác"
+  ],
+  "tố giác": [
+    "tố cáo",
+    "báo cáo sai phạm",
+    "khiếu nại"
+  ],
+  "tổ chức của người lao động tại doanh nghiệp": [
+    "công đoàn",
+    "tổ chức lao động",
+    "hiệp hội lao động"
+  ],
+  "công đoàn": [
+    "tổ chức của người lao động tại doanh nghiệp",
+    "tổ chức lao động",
+    "hiệp hội lao động"
+  ],
+  "tổ chức lao động": [
+    "tổ chức của người lao động tại doanh nghiệp",
+    "công đoàn",
+    "hiệp hội lao động"
+  ],
+  "hiệp hội lao động": [
+    "tổ chức của người lao động tại doanh nghiệp",
+    "công đoàn",
+    "tổ chức lao động"
+  ],
+  "tổ chức dịch vụ việc làm": [
+    "dịch vụ việc làm",
+    "công ty môi giới việc làm",
+    "tổ chức tuyển dụng"
+  ],
+  "dịch vụ việc làm": [
+    "tổ chức dịch vụ việc làm",
+    "công ty môi giới việc làm",
+    "tổ chức tuyển dụng"
+  ],
+  "công ty môi giới việc làm": [
+    "tổ chức dịch vụ việc làm",
+    "dịch vụ việc làm",
+    "tổ chức tuyển dụng"
+  ],
+  "tổ chức tuyển dụng": [
+    "tổ chức dịch vụ việc làm",
+    "dịch vụ việc làm",
+    "công ty môi giới việc làm"
+  ],
+  "tổ chức xã hội": [
+    "hiệp hội xã hội",
+    "tổ chức cộng đồng",
+    "tổ chức phi lợi nhuận"
+  ],
+  "hiệp hội xã hội": [
+    "tổ chức xã hội",
+    "tổ chức cộng đồng",
+    "tổ chức phi lợi nhuận"
+  ],
+  "tổ chức cộng đồng": [
+    "tổ chức xã hội",
+    "hiệp hội xã hội",
+    "tổ chức phi lợi nhuận"
+  ],
+  "tổ chức phi lợi nhuận": [
+    "tổ chức xã hội",
+    "hiệp hội xã hội",
+    "tổ chức cộng đồng"
+  ],
+  "tổ chức đưa người lao động đi làm việc ở nước ngoài": [
+    "công ty xuất khẩu lao động",
+    "tổ chức xuất khẩu lao động",
+    "đơn vị đưa người lao động"
+  ],
+  "công ty xuất khẩu lao động": [
+    "tổ chức đưa người lao động đi làm việc ở nước ngoài",
+    "tổ chức xuất khẩu lao động",
+    "đơn vị đưa người lao động"
+  ],
+  "tổ chức xuất khẩu lao động": [
+    "tổ chức đưa người lao động đi làm việc ở nước ngoài",
+    "công ty xuất khẩu lao động",
+    "đơn vị đưa người lao động"
+  ],
+  "đơn vị đưa người lao động": [
+    "tổ chức đưa người lao động đi làm việc ở nước ngoài",
+    "công ty xuất khẩu lao động",
+    "tổ chức xuất khẩu lao động"
+  ],
+  "tổ chức đại diện người lao động": [
+    "đại diện lao động",
+    "tổ chức bảo vệ lao động",
+    "tổ chức đại diện"
+  ],
+  "đại diện lao động": [
+    "tổ chức đại diện người lao động",
+    "tổ chức bảo vệ lao động",
+    "tổ chức đại diện",
+    "nhóm đại diện đối thoại",
+    "nhóm đối thoại",
+    "đại diện công nhân"
+  ],
+  "tổ chức bảo vệ lao động": [
+    "tổ chức đại diện người lao động",
+    "đại diện lao động",
+    "tổ chức đại diện"
+  ],
+  "tổ chức đại diện": [
+    "tổ chức đại diện người lao động",
+    "đại diện lao động",
+    "tổ chức bảo vệ lao động"
+  ],
+  "tổ chức đại diện người lao động tại cơ sở": [
+    "công đoàn cơ sở",
+    "tổ chức lao động cơ sở",
+    "đại diện tại cơ sở"
+  ],
+  "tổ chức lao động cơ sở": [
+    "tổ chức đại diện người lao động tại cơ sở",
+    "công đoàn cơ sở",
+    "đại diện tại cơ sở"
+  ],
+  "đại diện tại cơ sở": [
+    "tổ chức đại diện người lao động tại cơ sở",
+    "công đoàn cơ sở",
+    "tổ chức lao động cơ sở"
+  ],
+  "tổ chức đại diện người sử dụng lao động": [
+    "đại diện nsdlđ",
+    "tổ chức đại diện doanh nghiệp",
+    "hiệp hội doanh nghiệp"
+  ],
+  "đại diện nsdlđ": [
+    "tổ chức đại diện người sử dụng lao động",
+    "tổ chức đại diện doanh nghiệp",
+    "hiệp hội doanh nghiệp"
+  ],
+  "tổ chức đại diện doanh nghiệp": [
+    "tổ chức đại diện người sử dụng lao động",
+    "đại diện nsdlđ",
+    "hiệp hội doanh nghiệp"
+  ],
+  "hiệp hội doanh nghiệp": [
+    "tổ chức đại diện người sử dụng lao động",
+    "đại diện nsdlđ",
+    "tổ chức đại diện doanh nghiệp"
+  ],
+  "vi phạm pháp luật": [
+    "pháp luật",
+    "hành vi trái luật"
+  ],
+  "pháp luật": [
+    "vi phạm pháp luật",
+    "hành vi trái luật"
+  ],
+  "hành vi trái luật": [
+    "vi phạm pháp luật",
+    "pháp luật"
+  ],
+  "vi phạm quy tắc": [
+    "vi phạm quy định",
+    "không tuân thủ",
+    "vi phạm nội quy"
+  ],
+  "không tuân thủ": [
+    "vi phạm quy định",
+    "vi phạm quy tắc",
+    "vi phạm nội quy"
+  ],
+  "vi phạm nội quy": [
+    "vi phạm quy định",
+    "vi phạm quy tắc",
+    "không tuân thủ"
+  ],
+  "viên chức": [
+    "cán bộ",
+    "nhân viên nhà nước",
+    "viên chức nhà nước"
+  ],
+  "cán bộ": [
+    "viên chức",
+    "nhân viên nhà nước",
+    "viên chức nhà nước"
+  ],
+  "nhân viên nhà nước": [
+    "viên chức",
+    "cán bộ",
+    "viên chức nhà nước"
+  ],
+  "viên chức nhà nước": [
+    "viên chức",
+    "cán bộ",
+    "nhân viên nhà nước"
+  ],
+  "việc làm": [
+    "công việc",
+    "nghề nghiệp",
+    "việc làm thêm"
+  ],
+  "công việc": [
+    "việc làm",
+    "nghề nghiệp",
+    "việc làm thêm",
+    "nhiệm vụ",
+    "công tác",
+    "công việc được giao"
+  ],
+  "nghề nghiệp": [
+    "việc làm",
+    "công việc",
+    "việc làm thêm"
+  ],
+  "việc làm thêm": [
+    "việc làm",
+    "công việc",
+    "nghề nghiệp"
+  ],
+  "vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn": [
+    "vùng khó khăn",
+    "khu vực khó khăn",
+    "vùng đặc biệt"
+  ],
+  "vùng khó khăn": [
+    "vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+    "khu vực khó khăn",
+    "vùng đặc biệt"
+  ],
+  "khu vực khó khăn": [
+    "vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+    "vùng khó khăn",
+    "vùng đặc biệt"
+  ],
+  "vùng đặc biệt": [
+    "vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+    "vùng khó khăn",
+    "khu vực khó khăn"
+  ],
+  "văn bản quy phạm pháp luật về lao động": [
+    "quy định lao động",
+    "văn bản lao động"
+  ],
+  "văn bản lao động": [
+    "văn bản quy phạm pháp luật về lao động",
+    "quy định lao động"
+  ],
+  "xã viên hợp tác xã": [
+    "thành viên htx",
+    "xã viên",
+    "người lao động htx"
+  ],
+  "thành viên htx": [
+    "xã viên hợp tác xã",
+    "xã viên",
+    "người lao động htx"
+  ],
+  "xã viên": [
+    "xã viên hợp tác xã",
+    "thành viên htx",
+    "người lao động htx"
+  ],
+  "người lao động htx": [
+    "xã viên hợp tác xã",
+    "thành viên htx",
+    "xã viên"
+  ],
+  "xóa kỷ luật": [
+    "hủy kỷ luật",
+    "gỡ kỷ luật",
+    "xóa án kỷ luật"
+  ],
+  "hủy kỷ luật": [
+    "xóa kỷ luật",
+    "gỡ kỷ luật",
+    "xóa án kỷ luật"
+  ],
+  "gỡ kỷ luật": [
+    "xóa kỷ luật",
+    "hủy kỷ luật",
+    "xóa án kỷ luật"
+  ],
+  "xóa án kỷ luật": [
+    "xóa kỷ luật",
+    "hủy kỷ luật",
+    "gỡ kỷ luật"
+  ],
+  "xử lý bồi thường thiệt hại": [
+    "bồi thường",
+    "xử lý thiệt hại",
+    "bồi hoàn"
+  ],
+  "xử lý thiệt hại": [
+    "xử lý bồi thường thiệt hại",
+    "bồi thường",
+    "bồi hoàn"
+  ],
+  "bồi hoàn": [
+    "xử lý bồi thường thiệt hại",
+    "bồi thường",
+    "xử lý thiệt hại"
+  ],
+  "xử lý cuộc đình công không đúng trình tự, thủ tục": [
+    "đình công trái phép",
+    "xử lý đình công",
+    "đình công không hợp lệ"
+  ],
+  "đình công trái phép": [
+    "xử lý cuộc đình công không đúng trình tự, thủ tục",
+    "xử lý đình công",
+    "đình công không hợp lệ"
+  ],
+  "xử lý đình công": [
+    "xử lý cuộc đình công không đúng trình tự, thủ tục",
+    "đình công trái phép",
+    "đình công không hợp lệ"
+  ],
+  "đình công không hợp lệ": [
+    "xử lý cuộc đình công không đúng trình tự, thủ tục",
+    "đình công trái phép",
+    "xử lý đình công"
+  ],
+  "xử lý kỷ luật": [
+    "kỷ luật",
+    "xử lý vi phạm",
+    "biện pháp kỷ luật",
+    "kỷ luật lao động"
+  ],
+  "kỷ luật": [
+    "xử lý kỷ luật",
+    "xử lý vi phạm",
+    "biện pháp kỷ luật",
+    "xử lý kỷ luật lao động",
+    "sa thải",
+    "cảnh cáo",
+    "khiển trách",
+    "kỷ luật lao động"
+  ],
+  "xử lý vi phạm": [
+    "xử lý kỷ luật",
+    "kỷ luật",
+    "biện pháp kỷ luật"
+  ],
+  "xử phạt vi phạm hành chính": [
+    "xử phạt",
+    "phạt hành chính",
+    "xử lý hành chính"
+  ],
+  "xử phạt": [
+    "xử phạt vi phạm hành chính",
+    "phạt hành chính",
+    "xử lý hành chính"
+  ],
+  "phạt hành chính": [
+    "xử phạt vi phạm hành chính",
+    "xử phạt",
+    "xử lý hành chính"
+  ],
+  "xử lý hành chính": [
+    "xử phạt vi phạm hành chính",
+    "xử phạt",
+    "phạt hành chính"
+  ],
+  "điều kiện hưởng lương hưu": [
+    "điều kiện hưu trí",
+    "hưởng lương hưu",
+    "điều kiện nhận lương hưu"
+  ],
+  "điều kiện hưu trí": [
+    "điều kiện hưởng lương hưu",
+    "hưởng lương hưu",
+    "điều kiện nhận lương hưu"
+  ],
+  "hưởng lương hưu": [
+    "điều kiện hưởng lương hưu",
+    "điều kiện hưu trí",
+    "điều kiện nhận lương hưu"
+  ],
+  "điều kiện nhận lương hưu": [
+    "điều kiện hưởng lương hưu",
+    "điều kiện hưu trí",
+    "hưởng lương hưu"
+  ],
+  "điều kiện lao động bình thường": [
+    "điều kiện làm việc",
+    "lao động bình thường",
+    "môi trường làm việc"
+  ],
+  "điều kiện làm việc": [
+    "điều kiện lao động bình thường",
+    "lao động bình thường",
+    "môi trường làm việc",
+    "yếu tố làm việc",
+    "tiêu chuẩn làm việc",
+    "điều kiện lao động",
+    "cơ sở làm việc"
+  ],
+  "lao động bình thường": [
+    "điều kiện lao động bình thường",
+    "điều kiện làm việc",
+    "môi trường làm việc"
+  ],
+  "môi trường làm việc": [
+    "điều kiện lao động bình thường",
+    "điều kiện làm việc",
+    "lao động bình thường",
+    "yếu tố làm việc",
+    "tiêu chuẩn làm việc",
+    "điều kiện lao động",
+    "cơ sở làm việc"
+  ],
+  "yếu tố làm việc": [
+    "điều kiện làm việc",
+    "môi trường làm việc",
+    "tiêu chuẩn làm việc"
+  ],
+  "tiêu chuẩn làm việc": [
+    "điều kiện làm việc",
+    "môi trường làm việc",
+    "yếu tố làm việc"
+  ],
+  "điều kiện tuyển dụng": [
+    "tiêu chí tuyển dụng",
+    "yêu cầu tuyển dụng",
+    "điều kiện ứng tuyển",
+    "điều kiện nhận việc",
+    "điều kiện lao động"
+  ],
+  "tiêu chí tuyển dụng": [
+    "điều kiện tuyển dụng",
+    "yêu cầu tuyển dụng",
+    "điều kiện ứng tuyển",
+    "điều kiện nhận việc",
+    "điều kiện lao động"
+  ],
+  "yêu cầu tuyển dụng": [
+    "điều kiện tuyển dụng",
+    "tiêu chí tuyển dụng",
+    "điều kiện ứng tuyển"
+  ],
+  "điều kiện ứng tuyển": [
+    "điều kiện tuyển dụng",
+    "tiêu chí tuyển dụng",
+    "yêu cầu tuyển dụng"
+  ],
+  "điều lệ tổ chức của người lao động tại doanh nghiệp": [
+    "quy chế lao động",
+    "nội quy tổ chức",
+    "quy định lao động"
+  ],
+  "quy chế lao động": [
+    "điều lệ tổ chức của người lao động tại doanh nghiệp",
+    "nội quy tổ chức",
+    "quy định lao động"
+  ],
+  "nội quy tổ chức": [
+    "điều lệ tổ chức của người lao động tại doanh nghiệp",
+    "quy chế lao động",
+    "quy định lao động"
+  ],
+  "đình công": [
+    "nghỉ việc tập thể",
+    "biểu tình lao động",
+    "đấu tranh lao động"
+  ],
+  "nghỉ việc tập thể": [
+    "đình công",
+    "biểu tình lao động",
+    "đấu tranh lao động"
+  ],
+  "biểu tình lao động": [
+    "đình công",
+    "nghỉ việc tập thể",
+    "đấu tranh lao động"
+  ],
+  "đấu tranh lao động": [
+    "đình công",
+    "nghỉ việc tập thể",
+    "biểu tình lao động"
+  ],
+  "đăng ký nội quy lao động": [
+    "nộp nội quy",
+    "đăng ký quy định",
+    "thủ tục nội quy"
+  ],
+  "nộp nội quy": [
+    "đăng ký nội quy lao động",
+    "đăng ký quy định",
+    "thủ tục nội quy"
+  ],
+  "đăng ký quy định": [
+    "đăng ký nội quy lao động",
+    "nộp nội quy",
+    "thủ tục nội quy"
+  ],
+  "thủ tục nội quy": [
+    "đăng ký nội quy lao động",
+    "nộp nội quy",
+    "đăng ký quy định"
+  ],
+  "đơn phương chấm dứt hợp đồng lao động": [
+    "chấm dứt hợp đồng",
+    "ngừng hợp đồng",
+    "đơn phương nghỉ việc"
+  ],
+  "ngừng hợp đồng": [
+    "đơn phương chấm dứt hợp đồng lao động",
+    "chấm dứt hợp đồng",
+    "đơn phương nghỉ việc"
+  ],
+  "đơn phương nghỉ việc": [
+    "đơn phương chấm dứt hợp đồng lao động",
+    "chấm dứt hợp đồng",
+    "ngừng hợp đồng"
+  ],
+  "địa điểm đào tạo": [
+    "nơi đào tạo",
+    "địa chỉ đào tạo",
+    "trung tâm đào tạo"
+  ],
+  "nơi đào tạo": [
+    "địa điểm đào tạo",
+    "địa chỉ đào tạo",
+    "trung tâm đào tạo"
+  ],
+  "địa chỉ đào tạo": [
+    "địa điểm đào tạo",
+    "nơi đào tạo",
+    "trung tâm đào tạo"
+  ],
+  "trung tâm đào tạo": [
+    "địa điểm đào tạo",
+    "nơi đào tạo",
+    "địa chỉ đào tạo"
+  ],
+  "định mức lao động": [
+    "tiêu chuẩn lao động",
+    "mức lao động",
+    "định mức sản xuất"
+  ],
+  "định mức sản xuất": [
+    "định mức lao động",
+    "tiêu chuẩn lao động",
+    "mức lao động"
+  ],
+  "đối thoại tại nơi làm việc": [
+    "đối thoại lao động",
+    "thảo luận công việc",
+    "trao đổi tại nơi làm việc",
+    "đối thoại",
+    "trao đổi"
+  ],
+  "đối thoại lao động": [
+    "đối thoại tại nơi làm việc",
+    "thảo luận công việc",
+    "trao đổi tại nơi làm việc",
+    "đối thoại",
+    "trao đổi"
+  ],
+  "thảo luận công việc": [
+    "đối thoại tại nơi làm việc",
+    "đối thoại lao động",
+    "trao đổi tại nơi làm việc"
+  ],
+  "trao đổi tại nơi làm việc": [
+    "đối thoại tại nơi làm việc",
+    "đối thoại lao động",
+    "thảo luận công việc"
+  ],
+  "ủy ban nhân dân": [
+    "ubnd"
+  ],
+  "ubnd": [
+    "ủy ban nhân dân",
+    "ủy ban nhân dân cấp tỉnh"
+  ],
+  "ủy ban nhân dân cấp tỉnh": [
+    "ubnd"
+  ],
+  "công ty cho thuê": [
+    "doanh nghiệp cho thuê lại",
+    "doanh nghiệp cho thuê lao động",
+    "công ty dịch vụ nhân sự"
+  ],
+  "doanh nghiệp cho thuê lao động": [
+    "doanh nghiệp cho thuê lại",
+    "công ty cho thuê",
+    "công ty dịch vụ nhân sự"
+  ],
+  "công ty dịch vụ nhân sự": [
+    "doanh nghiệp cho thuê lại",
+    "công ty cho thuê",
+    "doanh nghiệp cho thuê lao động"
+  ],
+  "bên thuê lại lao động": [
+    "bên thuê",
+    "công ty thuê lao động",
+    "doanh nghiệp sử dụng lao động"
+  ],
+  "bên thuê": [
+    "bên thuê lại lao động",
+    "công ty thuê lao động",
+    "doanh nghiệp sử dụng lao động"
+  ],
+  "công ty thuê lao động": [
+    "bên thuê lại lao động",
+    "bên thuê",
+    "doanh nghiệp sử dụng lao động"
+  ],
+  "doanh nghiệp sử dụng lao động": [
+    "bên thuê lại lao động",
+    "bên thuê",
+    "công ty thuê lao động"
+  ],
+  "ký quỹ": [
+    "đặt cọc",
+    "quỹ bảo đảm",
+    "ký quỹ lao động"
+  ],
+  "đặt cọc": [
+    "ký quỹ",
+    "quỹ bảo đảm",
+    "ký quỹ lao động"
+  ],
+  "quỹ bảo đảm": [
+    "ký quỹ",
+    "đặt cọc",
+    "ký quỹ lao động"
+  ],
+  "ký quỹ lao động": [
+    "ký quỹ",
+    "đặt cọc",
+    "quỹ bảo đảm"
+  ],
+  "giấy phép cho thuê lại": [
+    "giấy phép lao động",
+    "giấy phép cho thuê",
+    "giấy chứng nhận cho thuê"
+  ],
+  "giấy chứng nhận cho thuê": [
+    "giấy phép cho thuê lại",
+    "giấy phép lao động",
+    "giấy phép cho thuê"
+  ],
+  "lương tối thiểu vùng": [
+    "mức lương tối thiểu",
+    "lương tối thiểu theo vùng",
+    "lương tối thiểu khu vực"
+  ],
+  "lương tối thiểu theo vùng": [
+    "lương tối thiểu vùng",
+    "mức lương tối thiểu",
+    "lương tối thiểu khu vực"
+  ],
+  "lương tối thiểu khu vực": [
+    "lương tối thiểu vùng",
+    "mức lương tối thiểu",
+    "lương tối thiểu theo vùng"
+  ],
+  "tiền lương ban đêm": [
+    "lương ca đêm",
+    "tiền lương đêm",
+    "lương làm đêm"
+  ],
+  "lương ca đêm": [
+    "tiền lương ban đêm",
+    "tiền lương đêm",
+    "lương làm đêm"
+  ],
+  "tiền lương đêm": [
+    "tiền lương ban đêm",
+    "lương ca đêm",
+    "lương làm đêm"
+  ],
+  "lương làm đêm": [
+    "tiền lương ban đêm",
+    "lương ca đêm",
+    "tiền lương đêm"
+  ],
+  "ca làm việc": [
+    "ca",
+    "thời gian làm",
+    "ca trực"
+  ],
+  "ca": [
+    "ca làm việc",
+    "thời gian làm",
+    "ca trực"
+  ],
+  "thời gian làm": [
+    "ca làm việc",
+    "ca",
+    "ca trực"
+  ],
+  "ca trực": [
+    "ca làm việc",
+    "ca",
+    "thời gian làm"
+  ],
+  "quy chế dân chủ ở cơ sở": [
+    "quy định dân chủ",
+    "quy chế cơ sở",
+    "quy tắc dân chủ"
+  ],
+  "quy định dân chủ": [
+    "quy chế dân chủ ở cơ sở",
+    "quy chế cơ sở",
+    "quy tắc dân chủ"
+  ],
+  "quy chế cơ sở": [
+    "quy chế dân chủ ở cơ sở",
+    "quy định dân chủ",
+    "quy tắc dân chủ"
+  ],
+  "quy tắc dân chủ": [
+    "quy chế dân chủ ở cơ sở",
+    "quy định dân chủ",
+    "quy chế cơ sở"
+  ],
+  "hội nghị người lao động": [
+    "hội thảo lao động",
+    "cuộc họp lao động",
+    "hội nghị công nhân"
+  ],
+  "hội thảo lao động": [
+    "hội nghị người lao động",
+    "cuộc họp lao động",
+    "hội nghị công nhân"
+  ],
+  "cuộc họp lao động": [
+    "hội nghị người lao động",
+    "hội thảo lao động",
+    "hội nghị công nhân"
+  ],
+  "hội nghị công nhân": [
+    "hội nghị người lao động",
+    "hội thảo lao động",
+    "cuộc họp lao động"
+  ],
+  "quấy rối": [
+    "quấy rối tình dục",
+    "xâm hại tình dục"
+  ],
+  "xâm hại tình dục": [
+    "quấy rối tình dục",
+    "quấy rối"
+  ],
+  "phòng vắt, trữ sữa mẹ": [
+    "phòng trữ sữa",
+    "phòng vắt sữa",
+    "phòng nuôi con"
+  ],
+  "phòng trữ sữa": [
+    "phòng vắt, trữ sữa mẹ",
+    "phòng vắt sữa",
+    "phòng nuôi con"
+  ],
+  "phòng vắt sữa": [
+    "phòng vắt, trữ sữa mẹ",
+    "phòng trữ sữa",
+    "phòng nuôi con"
+  ],
+  "phòng nuôi con": [
+    "phòng vắt, trữ sữa mẹ",
+    "phòng trữ sữa",
+    "phòng vắt sữa"
+  ],
+  "nhóm đại diện đối thoại": [
+    "đại diện lao động",
+    "nhóm đối thoại",
+    "đại diện công nhân"
+  ],
+  "nhóm đối thoại": [
+    "nhóm đại diện đối thoại",
+    "đại diện lao động",
+    "đại diện công nhân"
+  ],
+  "đại diện công nhân": [
+    "nhóm đại diện đối thoại",
+    "đại diện lao động",
+    "nhóm đối thoại"
+  ],
+  "tiền lương theo thời gian": [
+    "lương theo giờ",
+    "lương theo tháng",
+    "tiền công thời gian"
+  ],
+  "lương theo giờ": [
+    "tiền lương theo thời gian",
+    "lương theo tháng",
+    "tiền công thời gian"
+  ],
+  "lương theo tháng": [
+    "tiền lương theo thời gian",
+    "lương theo giờ",
+    "tiền công thời gian"
+  ],
+  "tiền công thời gian": [
+    "tiền lương theo thời gian",
+    "lương theo giờ",
+    "lương theo tháng"
+  ],
+  "tiền lương theo sản phẩm": [
+    "lương sản phẩm",
+    "tiền công sản phẩm",
+    "lương theo đơn vị"
+  ],
+  "lương sản phẩm": [
+    "tiền lương theo sản phẩm",
+    "tiền công sản phẩm",
+    "lương theo đơn vị"
+  ],
+  "tiền công sản phẩm": [
+    "tiền lương theo sản phẩm",
+    "lương sản phẩm",
+    "lương theo đơn vị"
+  ],
+  "lương theo đơn vị": [
+    "tiền lương theo sản phẩm",
+    "lương sản phẩm",
+    "tiền công sản phẩm"
+  ],
+  "tiền lương khoán": [
+    "lương khoán",
+    "tiền công khoán",
+    "lương theo hợp đồng"
+  ],
+  "lương khoán": [
+    "tiền lương khoán",
+    "tiền công khoán",
+    "lương theo hợp đồng"
+  ],
+  "tiền công khoán": [
+    "tiền lương khoán",
+    "lương khoán",
+    "lương theo hợp đồng"
+  ],
+  "lương theo hợp đồng": [
+    "tiền lương khoán",
+    "lương khoán",
+    "tiền công khoán"
+  ],
+  "thời hiệu xử lý kỷ luật": [
+    "thời hạn kỷ luật",
+    "thời gian xử lý",
+    "thời hiệu kỷ luật"
+  ],
+  "thời hạn kỷ luật": [
+    "thời hiệu xử lý kỷ luật",
+    "thời gian xử lý",
+    "thời hiệu kỷ luật"
+  ],
+  "thời gian xử lý": [
+    "thời hiệu xử lý kỷ luật",
+    "thời hạn kỷ luật",
+    "thời hiệu kỷ luật"
+  ],
+  "biên bản vi phạm": [
+    "biên bản vi phạm luật",
+    "biên bản vi phạm quy định",
+    "tài liệu vi phạm"
+  ],
+  "biên bản vi phạm luật": [
+    "biên bản vi phạm",
+    "biên bản vi phạm quy định",
+    "tài liệu vi phạm"
+  ],
+  "biên bản vi phạm quy định": [
+    "biên bản vi phạm",
+    "biên bản vi phạm luật",
+    "tài liệu vi phạm"
+  ],
+  "tài liệu vi phạm": [
+    "biên bản vi phạm",
+    "biên bản vi phạm luật",
+    "biên bản vi phạm quy định"
+  ],
+  "chăm sóc sức khỏe sinh sản": [
+    "sức khỏe lao động nữ",
+    "kinh nguyệt",
+    "hành kinh",
+    "khám phụ sản"
+  ],
+  "sức khỏe lao động nữ": [
+    "chăm sóc sức khỏe sinh sản",
+    "kinh nguyệt",
+    "hành kinh",
+    "khám phụ sản"
+  ],
+  "kinh nguyệt": [
+    "chăm sóc sức khỏe sinh sản",
+    "sức khỏe lao động nữ",
+    "hành kinh",
+    "khám phụ sản"
+  ],
+  "hành kinh": [
+    "chăm sóc sức khỏe sinh sản",
+    "sức khỏe lao động nữ",
+    "kinh nguyệt",
+    "khám phụ sản"
+  ],
+  "khám phụ sản": [
+    "chăm sóc sức khỏe sinh sản",
+    "sức khỏe lao động nữ",
+    "kinh nguyệt",
+    "hành kinh"
+  ],
+  "hỗ trợ chi phí gửi trẻ": [
+    "gửi con",
+    "nhà trẻ",
+    "mẫu giáo",
+    "chi phí trông con"
+  ],
+  "gửi con": [
+    "hỗ trợ chi phí gửi trẻ",
+    "nhà trẻ",
+    "mẫu giáo",
+    "chi phí trông con"
+  ],
+  "chi phí trông con": [
+    "hỗ trợ chi phí gửi trẻ",
+    "gửi con",
+    "nhà trẻ",
+    "mẫu giáo"
+  ],
+  "bảo hiểm xã hội trong thử việc": [
+    "đóng bhxh thử việc",
+    "bhxh khi thử việc",
+    "bảo hiểm thử việc"
+  ],
+  "đóng bhxh thử việc": [
+    "bảo hiểm xã hội trong thử việc",
+    "bhxh khi thử việc",
+    "bảo hiểm thử việc"
+  ],
+  "bhxh khi thử việc": [
+    "bảo hiểm xã hội trong thử việc",
+    "đóng bhxh thử việc",
+    "bảo hiểm thử việc"
+  ],
+  "bảo hiểm thử việc": [
+    "bảo hiểm xã hội trong thử việc",
+    "đóng bhxh thử việc",
+    "bhxh khi thử việc"
+  ],
+  "nơi làm việc": [
+    "địa điểm làm việc",
+    "chỗ làm việc",
+    "vị trí làm việc"
+  ],
+  "địa điểm làm việc": [
+    "nơi làm việc",
+    "chỗ làm việc",
+    "vị trí làm việc"
+  ],
+  "chỗ làm việc": [
+    "nơi làm việc",
+    "địa điểm làm việc",
+    "vị trí làm việc"
+  ],
+  "vị trí làm việc": [
+    "nơi làm việc",
+    "địa điểm làm việc",
+    "chỗ làm việc"
+  ],
+  "tăng ca": [
+    "làm thêm giờ",
+    "thêm giờ",
+    "ngoài giờ",
+    "làm thêm",
+    "làm ngoài giờ"
+  ],
+  "thêm giờ": [
+    "làm thêm giờ",
+    "tăng ca",
+    "ngoài giờ"
+  ],
+  "ngoài giờ": [
+    "làm thêm giờ",
+    "tăng ca",
+    "thêm giờ"
+  ],
+  "tiền thôi việc": [
+    "trợ cấp thôi việc",
+    "trợ cấp khi nghỉ việc"
+  ],
+  "trợ cấp khi nghỉ việc": [
+    "trợ cấp thôi việc",
+    "tiền thôi việc"
+  ],
+  "tiền mất việc": [
+    "trợ cấp mất việc làm",
+    "trợ cấp mất việc"
+  ],
+  "trợ cấp mất việc": [
+    "trợ cấp mất việc làm",
+    "tiền mất việc"
+  ],
+  "hồ sơ giả mạo": [
+    "mượn hồ sơ",
+    "giả mạo giấy tờ",
+    "bằng giả"
+  ],
+  "mượn hồ sơ": [
+    "hồ sơ giả mạo",
+    "giả mạo giấy tờ",
+    "bằng giả"
+  ],
+  "giả mạo giấy tờ": [
+    "hồ sơ giả mạo",
+    "mượn hồ sơ",
+    "bằng giả"
+  ],
+  "bằng giả": [
+    "hồ sơ giả mạo",
+    "mượn hồ sơ",
+    "giả mạo giấy tờ"
+  ],
+  "đối thoại": [
+    "đối thoại tại nơi làm việc",
+    "trao đổi",
+    "đối thoại lao động"
+  ],
+  "trao đổi": [
+    "đối thoại tại nơi làm việc",
+    "đối thoại",
+    "đối thoại lao động"
+  ],
+  "giải quyết tranh chấp lao động": [
+    "tranh chấp",
+    "khiếu nại lao động",
+    "hòa giải lao động"
+  ],
+  "khiếu nại lao động": [
+    "giải quyết tranh chấp lao động",
+    "tranh chấp",
+    "hòa giải lao động"
+  ],
+  "thuê lại lao động": [
+    "cho thuê lại lao động",
+    "cung ứng lao động",
+    "phái cử lao động"
+  ],
+  "cung ứng lao động": [
+    "cho thuê lại lao động",
+    "thuê lại lao động",
+    "phái cử lao động"
+  ],
+  "phái cử lao động": [
+    "cho thuê lại lao động",
+    "thuê lại lao động",
+    "cung ứng lao động"
+  ],
+  "nghỉ phép năm": [
+    "nghỉ hằng năm",
+    "ngày phép",
+    "phép năm",
+    "nghỉ phép"
+  ],
+  "xử lý kỷ luật lao động": [
+    "kỷ luật",
+    "sa thải",
+    "cảnh cáo",
+    "khiển trách"
+  ],
+  "sa thải": [
+    "xử lý kỷ luật lao động",
+    "kỷ luật",
+    "cảnh cáo",
+    "khiển trách",
+    "đuổi việc",
+    "buộc thôi việc",
+    "cho nghỉ việc"
+  ],
+  "cảnh cáo": [
+    "xử lý kỷ luật lao động",
+    "kỷ luật",
+    "sa thải",
+    "khiển trách"
+  ],
+  "khiển trách": [
+    "xử lý kỷ luật lao động",
+    "kỷ luật",
+    "sa thải",
+    "cảnh cáo"
+  ],
+  "sổ quản lý lao động": [
+    "sổ lao động",
+    "quản lý lao động"
+  ],
+  "sổ lao động": [
+    "sổ quản lý lao động",
+    "quản lý lao động"
+  ],
+  "quản lý lao động": [
+    "sổ quản lý lao động",
+    "sổ lao động"
+  ],
+  "thời gian nghỉ giữa ca": [
+    "nghỉ giữa ca",
+    "nghỉ giải lao",
+    "giữa giờ",
+    "thời gian nghỉ ngắn",
+    "thời gian nghỉ tạm"
+  ],
+  "giữa giờ": [
+    "thời gian nghỉ giữa ca",
+    "nghỉ giữa ca",
+    "nghỉ giải lao"
+  ],
+  "tuân thủ": [
+    "chấp hành",
+    "thi hành",
+    "thực hiện"
+  ],
+  "chấp hành": [
+    "tuân thủ",
+    "thi hành",
+    "thực hiện"
+  ],
+  "thi hành": [
+    "tuân thủ",
+    "chấp hành",
+    "thực hiện"
+  ],
+  "thực hiện": [
+    "tuân thủ",
+    "chấp hành",
+    "thi hành"
+  ],
+  "đuổi việc": [
+    "sa thải",
+    "buộc thôi việc",
+    "cho nghỉ việc"
+  ],
+  "buộc thôi việc": [
+    "sa thải",
+    "đuổi việc",
+    "cho nghỉ việc"
+  ],
+  "cho nghỉ việc": [
+    "sa thải",
+    "đuổi việc",
+    "buộc thôi việc"
+  ],
+  "thù lao": [
+    "tiền lương",
+    "lương",
+    "thu nhập"
+  ],
+  "công nhân": [
+    "người lao động",
+    "nlđ",
+    "nhân viên"
+  ],
+  "nhân viên": [
+    "người lao động",
+    "nlđ",
+    "công nhân"
+  ],
+  "hợp đồng": [
+    "hợp đồng lao động",
+    "hđlđ",
+    "giao kết"
+  ],
+  "giao kết": [
+    "hợp đồng lao động",
+    "hđlđ",
+    "hợp đồng"
+  ],
+  "nghỉ việc": [
+    "thôi việc",
+    "nghỉ hưu",
+    "nghỉ không lương"
+  ],
+  "thôi việc": [
+    "nghỉ việc",
+    "nghỉ hưu",
+    "nghỉ không lương"
+  ],
+  "nghỉ hưu": [
+    "nghỉ việc",
+    "thôi việc",
+    "nghỉ không lương",
+    "nghỉ hưu trí",
+    "nghỉ hưu theo chế độ",
+    "nghỉ hưu hợp pháp"
+  ],
+  "bảo hiểm": [
+    "bảo hiểm xã hội",
+    "bhxh",
+    "quỹ bảo hiểm"
+  ],
+  "quỹ bảo hiểm": [
+    "bảo hiểm xã hội",
+    "bhxh",
+    "bảo hiểm"
+  ],
+  "bảo hiểm sức khỏe": [
+    "bảo hiểm y tế",
+    "bhyt",
+    "quỹ y tế"
+  ],
+  "quỹ y tế": [
+    "bảo hiểm y tế",
+    "bhyt",
+    "bảo hiểm sức khỏe"
+  ],
+  "hđ thử việc": [
+    "hợp đồng thử việc",
+    "hợp đồng thử",
+    "giao kết thử việc"
+  ],
+  "hợp đồng thử": [
+    "hợp đồng thử việc",
+    "hđ thử việc",
+    "giao kết thử việc"
+  ],
+  "giao kết thử việc": [
+    "hợp đồng thử việc",
+    "hđ thử việc",
+    "hợp đồng thử"
+  ],
+  "nghỉ ốm": [
+    "nghỉ bệnh",
+    "nghỉ vì lý do sức khỏe",
+    "nghỉ do ốm"
+  ],
+  "nghỉ bệnh": [
+    "nghỉ ốm",
+    "nghỉ vì lý do sức khỏe",
+    "nghỉ do ốm"
+  ],
+  "nghỉ vì lý do sức khỏe": [
+    "nghỉ ốm",
+    "nghỉ bệnh",
+    "nghỉ do ốm"
+  ],
+  "nghỉ do ốm": [
+    "nghỉ ốm",
+    "nghỉ bệnh",
+    "nghỉ vì lý do sức khỏe"
+  ],
+  "thời gian không làm": [
+    "thời gian nghỉ",
+    "thời gian nghỉ ngơi",
+    "thời gian nghỉ phép"
+  ],
+  "thời gian nghỉ ngơi": [
+    "thời gian nghỉ",
+    "thời gian không làm",
+    "thời gian nghỉ phép",
+    "thời gian nghỉ hằng năm"
+  ],
+  "thời gian nghỉ phép": [
+    "thời gian nghỉ",
+    "thời gian không làm",
+    "thời gian nghỉ ngơi",
+    "thời gian nghỉ hằng năm"
+  ],
+  "tiền thưởng": [
+    "thưởng",
+    "tiền thưởng thêm",
+    "thưởng khuyến khích"
+  ],
+  "thưởng": [
+    "tiền thưởng",
+    "tiền thưởng thêm",
+    "thưởng khuyến khích"
+  ],
+  "tiền thưởng thêm": [
+    "tiền thưởng",
+    "thưởng",
+    "thưởng khuyến khích"
+  ],
+  "thưởng khuyến khích": [
+    "tiền thưởng",
+    "thưởng",
+    "tiền thưởng thêm"
+  ],
+  "nghỉ sinh": [
+    "nghỉ thai sản",
+    "nghỉ chăm sóc con",
+    "nghỉ nuôi con"
+  ],
+  "nghỉ chăm sóc con": [
+    "nghỉ thai sản",
+    "nghỉ sinh",
+    "nghỉ nuôi con"
+  ],
+  "nghỉ nuôi con": [
+    "nghỉ thai sản",
+    "nghỉ sinh",
+    "nghỉ chăm sóc con"
+  ],
+  "điều kiện lao động": [
+    "điều kiện làm việc",
+    "môi trường làm việc",
+    "cơ sở làm việc",
+    "điều kiện tuyển dụng",
+    "điều kiện nhận việc",
+    "tiêu chí tuyển dụng"
+  ],
+  "cơ sở làm việc": [
+    "điều kiện làm việc",
+    "môi trường làm việc",
+    "điều kiện lao động"
+  ],
+  "hđlđ có thời hạn": [
+    "hợp đồng lao động xác định thời hạn",
+    "hợp đồng thời hạn",
+    "hợp đồng có thời gian"
+  ],
+  "hợp đồng thời hạn": [
+    "hợp đồng lao động xác định thời hạn",
+    "hđlđ có thời hạn",
+    "hợp đồng có thời gian"
+  ],
+  "hợp đồng có thời gian": [
+    "hợp đồng lao động xác định thời hạn",
+    "hđlđ có thời hạn",
+    "hợp đồng thời hạn"
+  ],
+  "hợp đồng lâu dài": [
+    "hợp đồng lao động không xác định thời hạn",
+    "hđlđ không thời hạn",
+    "hợp đồng vô thời hạn"
+  ],
+  "thời gian thử": [
+    "thời gian thử việc",
+    "thời gian đánh giá",
+    "thời gian làm thử"
+  ],
+  "thời gian làm thử": [
+    "thời gian thử việc",
+    "thời gian thử",
+    "thời gian đánh giá"
+  ],
+  "quyền lợi": [
+    "quyền lợi lao động",
+    "quyền lợi của nlđ",
+    "quyền lợi hợp pháp"
+  ],
+  "quyền lợi của nlđ": [
+    "quyền lợi",
+    "quyền lợi lao động",
+    "quyền lợi hợp pháp"
+  ],
+  "nghỉ bù": [
+    "nghỉ bù giờ",
+    "nghỉ bù công",
+    "nghỉ bù thời gian"
+  ],
+  "nghỉ bù giờ": [
+    "nghỉ bù",
+    "nghỉ bù công",
+    "nghỉ bù thời gian"
+  ],
+  "nghỉ bù công": [
+    "nghỉ bù",
+    "nghỉ bù giờ",
+    "nghỉ bù thời gian"
+  ],
+  "nghỉ bù thời gian": [
+    "nghỉ bù",
+    "nghỉ bù giờ",
+    "nghỉ bù công"
+  ],
+  "điều khoản": [
+    "điều khoản hợp đồng",
+    "điều khoản lao động",
+    "điều khoản quy định"
+  ],
+  "điều khoản hợp đồng": [
+    "điều khoản",
+    "điều khoản lao động",
+    "điều khoản quy định"
+  ],
+  "điều khoản lao động": [
+    "điều khoản",
+    "điều khoản hợp đồng",
+    "điều khoản quy định"
+  ],
+  "điều khoản quy định": [
+    "điều khoản",
+    "điều khoản hợp đồng",
+    "điều khoản lao động"
+  ],
+  "thỏa ước": [
+    "thỏa ước lao động tập thể",
+    "thỏa thuận lao động",
+    "thỏa ước tập thể"
+  ],
+  "thỏa thuận lao động": [
+    "thỏa ước lao động tập thể",
+    "thỏa ước",
+    "thỏa ước tập thể"
+  ],
+  "thỏa ước tập thể": [
+    "thỏa ước lao động tập thể",
+    "thỏa ước",
+    "thỏa thuận lao động"
+  ],
+  "nghỉ không có lương": [
+    "nghỉ không lương",
+    "nghỉ không trả lương",
+    "nghỉ không hưởng lương"
+  ],
+  "người chủ": [
+    "người sử dụng lao động",
+    "nsdlđ",
+    "doanh nghiệp"
+  ],
+  "doanh nghiệp": [
+    "người sử dụng lao động",
+    "nsdlđ",
+    "người chủ"
+  ],
+  "hợp đồng lao động điện tử": [
+    "hđlđ online",
+    "hợp đồng điện tử",
+    "hợp đồng số"
+  ],
+  "hđlđ online": [
+    "hợp đồng lao động điện tử",
+    "hợp đồng điện tử",
+    "hợp đồng số"
+  ],
+  "hợp đồng điện tử": [
+    "hợp đồng lao động điện tử",
+    "hđlđ online",
+    "hợp đồng số"
+  ],
+  "hợp đồng số": [
+    "hợp đồng lao động điện tử",
+    "hđlđ online",
+    "hợp đồng điện tử"
+  ],
+  "phúc lợi xã hội": [
+    "phúc lợi",
+    "phúc lợi lao động",
+    "phúc lợi cho nlđ"
+  ],
+  "phúc lợi cho nlđ": [
+    "phúc lợi",
+    "phúc lợi lao động",
+    "phúc lợi xã hội"
+  ],
+  "điều chỉnh thu nhập": [
+    "điều chỉnh lương",
+    "tăng lương",
+    "cải thiện lương"
+  ],
+  "cải thiện lương": [
+    "điều chỉnh lương",
+    "tăng lương",
+    "điều chỉnh thu nhập"
+  ],
+  "thời gian làm thêm": [
+    "giờ làm thêm",
+    "thời gian tăng ca",
+    "thời gian làm thêm giờ"
+  ],
+  "giờ làm thêm": [
+    "thời gian làm thêm",
+    "thời gian tăng ca",
+    "thời gian làm thêm giờ"
+  ],
+  "thời gian tăng ca": [
+    "thời gian làm thêm",
+    "giờ làm thêm",
+    "thời gian làm thêm giờ"
+  ],
+  "thời gian làm thêm giờ": [
+    "thời gian làm thêm",
+    "giờ làm thêm",
+    "thời gian tăng ca"
+  ],
+  "nghỉ lễ": [
+    "ngày lễ",
+    "ngày nghỉ lễ",
+    "ngày nghỉ chính thức"
+  ],
+  "ngày nghỉ lễ": [
+    "nghỉ lễ",
+    "ngày lễ",
+    "ngày nghỉ chính thức"
+  ],
+  "ngày nghỉ chính thức": [
+    "nghỉ lễ",
+    "ngày lễ",
+    "ngày nghỉ lễ"
+  ],
+  "thời gian nghỉ ngắn": [
+    "thời gian nghỉ giữa ca",
+    "nghỉ giữa ca",
+    "thời gian nghỉ tạm"
+  ],
+  "thời gian nghỉ tạm": [
+    "thời gian nghỉ giữa ca",
+    "nghỉ giữa ca",
+    "thời gian nghỉ ngắn"
+  ],
+  "nhiệm vụ": [
+    "công việc",
+    "công tác",
+    "công việc được giao"
+  ],
+  "công tác": [
+    "công việc",
+    "nhiệm vụ",
+    "công việc được giao"
+  ],
+  "công việc được giao": [
+    "công việc",
+    "nhiệm vụ",
+    "công tác"
+  ],
+  "nghỉ hưu trí": [
+    "nghỉ hưu",
+    "nghỉ hưu theo chế độ",
+    "nghỉ hưu hợp pháp"
+  ],
+  "nghỉ hưu theo chế độ": [
+    "nghỉ hưu",
+    "nghỉ hưu trí",
+    "nghỉ hưu hợp pháp"
+  ],
+  "nghỉ hưu hợp pháp": [
+    "nghỉ hưu",
+    "nghỉ hưu trí",
+    "nghỉ hưu theo chế độ"
+  ],
+  "quy định pháp luật": [
+    "quy định",
+    "quy định lao động",
+    "quy định nội bộ"
+  ],
+  "quy định nội bộ": [
+    "quy định",
+    "quy định pháp luật",
+    "quy định lao động"
+  ],
+  "hồ sơ lao động": [
+    "hồ sơ nlđ",
+    "hồ sơ nhân sự",
+    "hồ sơ công việc"
+  ],
+  "hồ sơ nlđ": [
+    "hồ sơ lao động",
+    "hồ sơ nhân sự",
+    "hồ sơ công việc"
+  ],
+  "hồ sơ nhân sự": [
+    "hồ sơ lao động",
+    "hồ sơ nlđ",
+    "hồ sơ công việc"
+  ],
+  "hồ sơ công việc": [
+    "hồ sơ lao động",
+    "hồ sơ nlđ",
+    "hồ sơ nhân sự"
+  ],
+  "nghỉ phép không trả lương": [
+    "nghỉ phép không lương",
+    "nghỉ phép không có lương",
+    "nghỉ phép không hưởng lương"
+  ],
+  "nghỉ phép không có lương": [
+    "nghỉ phép không lương",
+    "nghỉ phép không trả lương",
+    "nghỉ phép không hưởng lương"
+  ],
+  "nghỉ phép không hưởng lương": [
+    "nghỉ phép không lương",
+    "nghỉ phép không trả lương",
+    "nghỉ phép không có lương"
+  ],
+  "thời gian nghỉ hằng năm": [
+    "thời gian nghỉ phép",
+    "thời gian nghỉ",
+    "thời gian nghỉ ngơi"
+  ],
+  "điều kiện nhận việc": [
+    "điều kiện tuyển dụng",
+    "tiêu chí tuyển dụng",
+    "điều kiện lao động"
+  ],
+  "người lao động nữ": [
+    "nlđ nữ",
+    "công nhân nữ",
+    "nhân viên nữ"
+  ],
+  "công nhân nữ": [
+    "người lao động nữ",
+    "nlđ nữ",
+    "nhân viên nữ"
+  ],
+  "nhân viên nữ": [
+    "người lao động nữ",
+    "nlđ nữ",
+    "công nhân nữ"
+  ],
+  "người lao động nam": [
+    "nlđ nam",
+    "công nhân nam",
+    "nhân viên nam"
+  ],
+  "công nhân nam": [
+    "người lao động nam",
+    "nlđ nam",
+    "nhân viên nam"
+  ],
+  "nhân viên nam": [
+    "người lao động nam",
+    "nlđ nam",
+    "công nhân nam"
+  ],
+  "thời gian làm việc linh hoạt": [
+    "thời gian làm việc tự do",
+    "thời gian làm việc không cố định"
+  ],
+  "thời gian làm việc không cố định": [
+    "thời gian làm việc linh hoạt",
+    "thời gian làm việc tự do"
+  ],
+  "quyền lợi bảo hiểm": [
+    "quyền lợi bhxh",
+    "quyền lợi bảo hiểm xã hội",
+    "quyền lợi bảo hiểm y tế"
+  ],
+  "quyền lợi bhxh": [
+    "quyền lợi bảo hiểm",
+    "quyền lợi bảo hiểm xã hội",
+    "quyền lợi bảo hiểm y tế"
+  ],
+  "quyền lợi bảo hiểm xã hội": [
+    "quyền lợi bảo hiểm",
+    "quyền lợi bhxh",
+    "quyền lợi bảo hiểm y tế"
+  ],
+  "quyền lợi bảo hiểm y tế": [
+    "quyền lợi bảo hiểm",
+    "quyền lợi bhxh",
+    "quyền lợi bảo hiểm xã hội"
+  ],
+  "hợp đồng lao động mẫu": [
+    "hợp đồng mẫu",
+    "mẫu hđlđ",
+    "hợp đồng tham khảo"
+  ],
+  "hợp đồng mẫu": [
+    "hợp đồng lao động mẫu",
+    "mẫu hđlđ",
+    "hợp đồng tham khảo"
+  ],
+  "mẫu hđlđ": [
+    "hợp đồng lao động mẫu",
+    "hợp đồng mẫu",
+    "hợp đồng tham khảo"
+  ],
+  "hợp đồng tham khảo": [
+    "hợp đồng lao động mẫu",
+    "hợp đồng mẫu",
+    "mẫu hđlđ"
+  ],
+  "nghỉ phép theo quy định": [
+    "nghỉ phép hợp pháp",
+    "nghỉ phép theo luật",
+    "nghỉ phép theo chế độ"
+  ],
+  "nghỉ phép hợp pháp": [
+    "nghỉ phép theo quy định",
+    "nghỉ phép theo luật",
+    "nghỉ phép theo chế độ"
+  ],
+  "nghỉ phép theo luật": [
+    "nghỉ phép theo quy định",
+    "nghỉ phép hợp pháp",
+    "nghỉ phép theo chế độ"
+  ],
+  "nghỉ phép theo chế độ": [
+    "nghỉ phép theo quy định",
+    "nghỉ phép hợp pháp",
+    "nghỉ phép theo luật"
+  ],
+  "thời gian nghỉ phép tối thiểu": [
+    "thời gian nghỉ tối thiểu",
+    "thời gian nghỉ phép bắt buộc"
+  ],
+  "thời gian nghỉ tối thiểu": [
+    "thời gian nghỉ phép tối thiểu",
+    "thời gian nghỉ phép bắt buộc"
+  ],
+  "thời gian nghỉ phép bắt buộc": [
+    "thời gian nghỉ phép tối thiểu",
+    "thời gian nghỉ tối thiểu"
+  ],
+  "nghỉ phép có lương": [
+    "nghỉ phép hưởng lương",
+    "nghỉ phép có trả lương",
+    "nghỉ phép có tiền"
+  ],
+  "nghỉ phép hưởng lương": [
+    "nghỉ phép có lương",
+    "nghỉ phép có trả lương",
+    "nghỉ phép có tiền"
+  ],
+  "nghỉ phép có trả lương": [
+    "nghỉ phép có lương",
+    "nghỉ phép hưởng lương",
+    "nghỉ phép có tiền"
+  ],
+  "nghỉ phép có tiền": [
+    "nghỉ phép có lương",
+    "nghỉ phép hưởng lương",
+    "nghỉ phép có trả lương"
+  ],
+  "thời gian thử việc tối đa": [
+    "thời gian thử việc dài nhất",
+    "thời gian thử việc lớn nhất"
+  ],
+  "thời gian thử việc dài nhất": [
+    "thời gian thử việc tối đa",
+    "thời gian thử việc lớn nhất"
+  ],
+  "thời gian thử việc lớn nhất": [
+    "thời gian thử việc tối đa",
+    "thời gian thử việc dài nhất"
+  ],
+  "nghỉ phép dài ngày": [
+    "nghỉ phép kéo dài",
+    "nghỉ phép dài hạn",
+    "nghỉ phép nhiều ngày"
+  ],
+  "nghỉ phép kéo dài": [
+    "nghỉ phép dài ngày",
+    "nghỉ phép dài hạn",
+    "nghỉ phép nhiều ngày"
+  ],
+  "nghỉ phép dài hạn": [
+    "nghỉ phép dài ngày",
+    "nghỉ phép kéo dài",
+    "nghỉ phép nhiều ngày"
+  ],
+  "nghỉ phép nhiều ngày": [
+    "nghỉ phép dài ngày",
+    "nghỉ phép kéo dài",
+    "nghỉ phép dài hạn"
+  ],
+  "nghỉ phép ngắn ngày": [
+    "nghỉ phép ngắn hạn",
+    "nghỉ phép ít ngày",
+    "nghỉ phép ít thời gian"
+  ],
+  "nghỉ phép ngắn hạn": [
+    "nghỉ phép ngắn ngày",
+    "nghỉ phép ít ngày",
+    "nghỉ phép ít thời gian"
+  ],
+  "nghỉ phép ít ngày": [
+    "nghỉ phép ngắn ngày",
+    "nghỉ phép ngắn hạn",
+    "nghỉ phép ít thời gian"
+  ],
+  "nghỉ phép ít thời gian": [
+    "nghỉ phép ngắn ngày",
+    "nghỉ phép ngắn hạn",
+    "nghỉ phép ít ngày"
+  ],
+  "hợp đồng lao động viết tay": [
+    "hđlđ tay",
+    "hợp đồng viết tay",
+    "hợp đồng không chính thức"
+  ],
+  "hđlđ tay": [
+    "hợp đồng lao động viết tay",
+    "hợp đồng viết tay",
+    "hợp đồng không chính thức"
+  ],
+  "hợp đồng viết tay": [
+    "hợp đồng lao động viết tay",
+    "hđlđ tay",
+    "hợp đồng không chính thức"
+  ],
+  "hợp đồng không chính thức": [
+    "hợp đồng lao động viết tay",
+    "hđlđ tay",
+    "hợp đồng viết tay",
+    "hợp đồng lao động miệng",
+    "hợp đồng miệng",
+    "hợp đồng không bằng văn bản"
+  ],
+  "hợp đồng lao động miệng": [
+    "hợp đồng miệng",
+    "hợp đồng không chính thức",
+    "hợp đồng không bằng văn bản"
+  ],
+  "hợp đồng miệng": [
+    "hợp đồng lao động miệng",
+    "hợp đồng không chính thức",
+    "hợp đồng không bằng văn bản"
+  ],
+  "hợp đồng không bằng văn bản": [
+    "hợp đồng lao động miệng",
+    "hợp đồng miệng",
+    "hợp đồng không chính thức"
+  ],
+  "thời gian làm việc tối thiểu": [
+    "thời gian làm việc bắt buộc",
+    "thời gian làm việc tối thiểu theo luật"
+  ],
+  "thời gian làm việc bắt buộc": [
+    "thời gian làm việc tối thiểu",
+    "thời gian làm việc tối thiểu theo luật"
+  ],
+  "thời gian làm việc tối thiểu theo luật": [
+    "thời gian làm việc tối thiểu",
+    "thời gian làm việc bắt buộc"
+  ],
+  "nlđ nữ mang thai": [
+    "người lao động nữ mang thai",
+    "phụ nữ mang thai",
+    "phụ nữ có thai",
+    "lao động nữ có thai",
+    "nlđ nữ"
+  ],
+  "người lao động nữ mang thai": [
+    "nlđ nữ mang thai",
+    "phụ nữ mang thai",
+    "phụ nữ có thai",
+    "lao động nữ có thai",
+    "nlđ nữ"
+  ],
+  "phụ nữ mang thai": [
+    "nlđ nữ mang thai",
+    "người lao động nữ mang thai",
+    "phụ nữ có thai",
+    "lao động nữ có thai",
+    "nlđ nữ"
+  ],
+  "phụ nữ có thai": [
+    "nlđ nữ mang thai",
+    "người lao động nữ mang thai",
+    "phụ nữ mang thai",
+    "lao động nữ có thai",
+    "nlđ nữ"
+  ],
+  "lao động nữ có thai": [
+    "nlđ nữ mang thai",
+    "người lao động nữ mang thai",
+    "phụ nữ mang thai",
+    "phụ nữ có thai",
+    "nlđ nữ"
+  ],
+  "cam kết không cạnh tranh": [
+    "thỏa thuận không cạnh tranh",
+    "điều khoản không cạnh tranh",
+    "bảo vệ bí mật kinh doanh",
+    "bí mật kinh doanh",
+    "bí mật công nghệ"
+  ],
+  "thỏa thuận không cạnh tranh": [
+    "cam kết không cạnh tranh",
+    "điều khoản không cạnh tranh",
+    "bảo vệ bí mật kinh doanh",
+    "bí mật kinh doanh",
+    "bí mật công nghệ"
+  ],
+  "điều khoản không cạnh tranh": [
+    "cam kết không cạnh tranh",
+    "thỏa thuận không cạnh tranh",
+    "bảo vệ bí mật kinh doanh",
+    "bí mật kinh doanh",
+    "bí mật công nghệ"
+  ],
+  "bảo vệ bí mật kinh doanh": [
+    "cam kết không cạnh tranh",
+    "thỏa thuận không cạnh tranh",
+    "điều khoản không cạnh tranh",
+    "bí mật kinh doanh",
+    "bí mật công nghệ"
+  ],
+  "bí mật kinh doanh": [
+    "cam kết không cạnh tranh",
+    "thỏa thuận không cạnh tranh",
+    "điều khoản không cạnh tranh",
+    "bảo vệ bí mật kinh doanh",
+    "bí mật công nghệ"
+  ],
+  "bí mật công nghệ": [
+    "cam kết không cạnh tranh",
+    "thỏa thuận không cạnh tranh",
+    "điều khoản không cạnh tranh",
+    "bảo vệ bí mật kinh doanh",
+    "bí mật kinh doanh"
+  ],
+  "nghỉ phép hưởng nguyên lương": [
+    "nghỉ lễ, tết",
+    "ngày nghỉ lễ",
+    "ngày lễ",
+    "nghỉ lễ tết",
+    "ngày nghỉ hưởng nguyên lương"
+  ],
+  "ngày nghỉ hưởng nguyên lương": [
+    "nghỉ phép hưởng nguyên lương",
+    "nghỉ lễ, tết",
+    "ngày nghỉ lễ",
+    "ngày lễ",
+    "nghỉ lễ tết"
+  ],
+  "thay đổi cơ cấu": [
+    "thay đổi cơ cấu, công nghệ",
+    "tái cơ cấu",
+    "cơ cấu lại",
+    "thay đổi tổ chức",
+    "tái cấu trúc"
+  ],
+  "thay đổi cơ cấu, công nghệ": [
+    "thay đổi cơ cấu",
+    "tái cơ cấu",
+    "cơ cấu lại",
+    "thay đổi tổ chức",
+    "tái cấu trúc"
+  ],
+  "tái cơ cấu": [
+    "thay đổi cơ cấu",
+    "thay đổi cơ cấu, công nghệ",
+    "cơ cấu lại",
+    "thay đổi tổ chức",
+    "tái cấu trúc"
+  ],
+  "cơ cấu lại": [
+    "thay đổi cơ cấu",
+    "thay đổi cơ cấu, công nghệ",
+    "tái cơ cấu",
+    "thay đổi tổ chức",
+    "tái cấu trúc"
+  ],
+  "thay đổi tổ chức": [
+    "thay đổi cơ cấu",
+    "thay đổi cơ cấu, công nghệ",
+    "tái cơ cấu",
+    "cơ cấu lại",
+    "tái cấu trúc"
+  ],
+  "tái cấu trúc": [
+    "thay đổi cơ cấu",
+    "thay đổi cơ cấu, công nghệ",
+    "tái cơ cấu",
+    "cơ cấu lại",
+    "thay đổi tổ chức"
+  ],
+  "trả lương bằng hiện vật": [
+    "hiện vật",
+    "lương bằng hiện vật",
+    "hình thức trả lương",
+    "trả công bằng hiện vật"
+  ],
+  "hiện vật": [
+    "trả lương bằng hiện vật",
+    "lương bằng hiện vật",
+    "hình thức trả lương",
+    "trả công bằng hiện vật"
+  ],
+  "lương bằng hiện vật": [
+    "trả lương bằng hiện vật",
+    "hiện vật",
+    "hình thức trả lương",
+    "trả công bằng hiện vật"
+  ],
+  "trả công bằng hiện vật": [
+    "trả lương bằng hiện vật",
+    "hiện vật",
+    "lương bằng hiện vật",
+    "hình thức trả lương"
+  ],
+  "tiền phép năm": [
+    "phép năm chưa nghỉ",
+    "thanh toán phép năm",
+    "tiền nghỉ phép năm",
+    "nghỉ hằng năm chưa nghỉ"
+  ],
+  "phép năm chưa nghỉ": [
+    "tiền phép năm",
+    "thanh toán phép năm",
+    "tiền nghỉ phép năm",
+    "nghỉ hằng năm chưa nghỉ"
+  ],
+  "thanh toán phép năm": [
+    "tiền phép năm",
+    "phép năm chưa nghỉ",
+    "tiền nghỉ phép năm",
+    "nghỉ hằng năm chưa nghỉ"
+  ],
+  "tiền nghỉ phép năm": [
+    "tiền phép năm",
+    "phép năm chưa nghỉ",
+    "thanh toán phép năm",
+    "nghỉ hằng năm chưa nghỉ"
+  ],
+  "nghỉ hằng năm chưa nghỉ": [
+    "tiền phép năm",
+    "phép năm chưa nghỉ",
+    "thanh toán phép năm",
+    "tiền nghỉ phép năm"
+  ],
+  "thử việc lại": [
+    "kéo dài thời gian thử việc",
+    "gia hạn thử việc",
+    "thử việc lần hai",
+    "thử việc nhiều lần"
+  ],
+  "kéo dài thời gian thử việc": [
+    "thử việc lại",
+    "gia hạn thử việc",
+    "thử việc lần hai",
+    "thử việc nhiều lần"
+  ],
+  "gia hạn thử việc": [
+    "thử việc lại",
+    "kéo dài thời gian thử việc",
+    "thử việc lần hai",
+    "thử việc nhiều lần"
+  ],
+  "thử việc lần hai": [
+    "thử việc lại",
+    "kéo dài thời gian thử việc",
+    "gia hạn thử việc",
+    "thử việc nhiều lần"
+  ],
+  "thử việc nhiều lần": [
+    "thử việc lại",
+    "kéo dài thời gian thử việc",
+    "gia hạn thử việc",
+    "thử việc lần hai"
+  ],
+  "nghề nặng nhọc, độc hại, nguy hiểm": [
+    "nghề nặng nhọc",
+    "công việc nặng nhọc",
+    "công việc độc hại",
+    "nghề độc hại nguy hiểm",
+    "điều kiện lao động nặng nhọc"
+  ],
+  "nghề nặng nhọc": [
+    "nghề nặng nhọc, độc hại, nguy hiểm",
+    "công việc nặng nhọc",
+    "công việc độc hại",
+    "nghề độc hại nguy hiểm",
+    "điều kiện lao động nặng nhọc"
+  ],
+  "nghề độc hại nguy hiểm": [
+    "nghề nặng nhọc, độc hại, nguy hiểm",
+    "nghề nặng nhọc",
+    "công việc nặng nhọc",
+    "công việc độc hại",
+    "điều kiện lao động nặng nhọc"
+  ],
+  "điều kiện lao động nặng nhọc": [
+    "nghề nặng nhọc, độc hại, nguy hiểm",
+    "nghề nặng nhọc",
+    "công việc nặng nhọc",
+    "công việc độc hại",
+    "nghề độc hại nguy hiểm"
+  ]
+}

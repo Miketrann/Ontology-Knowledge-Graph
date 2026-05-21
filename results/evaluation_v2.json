@@ -1,0 +1,794 @@
+{
+  "version": "V2-pure-algo2",
+  "top_k": 20,
+  "total": 28,
+  "accuracy_top5": 35.7,
+  "accuracy_top10": 46.4,
+  "accuracy_top20": 75.0,
+  "details": [
+    {
+      "idx": 1,
+      "question": "Thời giờ làm việc bình thường của người lao động tối đa là b",
+      "expected": [
+        "Điều 105"
+      ],
+      "retrieved": [
+        "Điều 93",
+        "Điều 105",
+        "Điều 155",
+        "Điều 46",
+        "Điều 111",
+        "Điều 146",
+        "Điều 166",
+        "Điều 98",
+        "Điều 109",
+        "Điều 128"
+      ],
+      "hit": true,
+      "time": 4.8,
+      "keyphrases": [
+        "người lao động",
+        "thời giờ làm việc"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 2,
+      "question": "Người lao động làm việc từ bao nhiêu giờ trở lên trong một n",
+      "expected": [
+        "Điều 109"
+      ],
+      "retrieved": [
+        "Điều 110",
+        "Điều 166",
+        "Điều 109",
+        "Điều 20",
+        "Điều 111",
+        "Điều 155",
+        "Điều 31",
+        "Điều 113",
+        "Điều 46",
+        "Điều 105"
+      ],
+      "hit": true,
+      "time": 2.58,
+      "keyphrases": [
+        "người lao động",
+        "nghỉ giữa ca"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 3,
+      "question": "Người sử dụng lao động có quyền sắp xếp ngày nghỉ hằng tuần ",
+      "expected": [
+        "Điều 111"
+      ],
+      "retrieved": [
+        "Điều 111",
+        "Điều 121",
+        "Điều 46",
+        "Điều 114",
+        "Điều 12",
+        "Điều 20",
+        "Điều 35",
+        "Điều 155",
+        "Điều 93",
+        "Điều 157"
+      ],
+      "hit": true,
+      "time": 3.31,
+      "keyphrases": [
+        "NSDLĐ",
+        "NLĐ",
+        "ngày nghỉ hằng tuần",
+        "quy định tối thiểu"
+      ],
+      "num_stars": 4
+    },
+    {
+      "idx": 4,
+      "question": "Kỳ hạn trả lương cho người lao động hưởng lương theo sản phẩ",
+      "expected": [
+        "Điều 97"
+      ],
+      "retrieved": [
+        "Điều 90",
+        "Điều 95",
+        "Điều 26",
+        "Điều 94",
+        "Điều 93",
+        "Điều 20",
+        "Điều 101",
+        "Điều 46",
+        "Điều 102",
+        "Điều 97"
+      ],
+      "hit": true,
+      "time": 2.84,
+      "keyphrases": [
+        "người lao động",
+        "tiền lương",
+        "thời hạn"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 5,
+      "question": "Người sử dụng lao động được sử dụng người lao động làm thêm ",
+      "expected": [
+        "Điều 107"
+      ],
+      "retrieved": [
+        "Điều 6",
+        "Điều 108",
+        "Điều 107",
+        "Điều 160",
+        "Điều 46",
+        "Điều 136",
+        "Điều 114",
+        "Điều 36",
+        "Điều 12",
+        "Điều 40"
+      ],
+      "hit": true,
+      "time": 4.15,
+      "keyphrases": [
+        "NSDLĐ",
+        "NLĐ",
+        "làm thêm giờ"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 6,
+      "question": "Cách tính ngày nghỉ hằng năm tăng thêm theo thâm niên làm vi",
+      "expected": [
+        "Điều 113",
+        "Điều 114"
+      ],
+      "retrieved": [
+        "Điều 114",
+        "Điều 113",
+        "Điều 135",
+        "Điều 110",
+        "Điều 93",
+        "Điều 46",
+        "Điều 53",
+        "Điều 98",
+        "Điều 146",
+        "Điều 111"
+      ],
+      "hit": true,
+      "time": 2.47,
+      "keyphrases": [
+        "nghỉ hằng năm",
+        "thâm niên làm việc",
+        "người lao động"
+      ],
+      "num_stars": 4
+    },
+    {
+      "idx": 7,
+      "question": "Công ty TNHH có 12 người lao động thì có phải xây dựng và đă",
+      "expected": [
+        "Điều 118",
+        "Điều 119"
+      ],
+      "retrieved": [
+        "Điều 136",
+        "Điều 119",
+        "Điều 56",
+        "Điều 121",
+        "Điều 172",
+        "Điều 79",
+        "Điều 7",
+        "Điều 46",
+        "Điều 120",
+        "Điều 143"
+      ],
+      "hit": true,
+      "time": 2.84,
+      "keyphrases": [
+        "nội quy lao động",
+        "người lao động",
+        "doanh nghiệp"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 8,
+      "question": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng",
+      "expected": [
+        "Điều 36"
+      ],
+      "retrieved": [
+        "Điều 36",
+        "Điều 35",
+        "Điều 8",
+        "Điều 46",
+        "Điều 165",
+        "Điều 40",
+        "Điều 138",
+        "Điều 45",
+        "Điều 38",
+        "Điều 13"
+      ],
+      "hit": true,
+      "time": 2.6,
+      "keyphrases": [
+        "NSDLĐ",
+        "NLĐ",
+        "chấm dứt HĐLĐ",
+        "bỏ việc"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 9,
+      "question": "Khi người lao động đồng thời có nhiều hành vi vi phạm kỷ luậ",
+      "expected": [
+        "Điều 122"
+      ],
+      "retrieved": [
+        "Điều 126",
+        "Điều 34",
+        "Điều 127",
+        "Điều 217",
+        "Điều 117",
+        "Điều 122",
+        "Điều 118",
+        "Điều 131",
+        "Điều 8",
+        "Điều 179"
+      ],
+      "hit": true,
+      "time": 3.47,
+      "keyphrases": [
+        "người lao động",
+        "kỷ luật lao động",
+        "hình thức kỷ luật"
+      ],
+      "num_stars": 2
+    },
+    {
+      "idx": 10,
+      "question": "Những trường hợp nào được coi là thay đổi cơ cấu, công nghệ ",
+      "expected": [
+        "Điều 42",
+        "Điều 44",
+        "Điều 47"
+      ],
+      "retrieved": [
+        "Điều 1",
+        "Điều 8",
+        "Điều 22",
+        "Điều 42",
+        "Điều 53",
+        "Điều 44",
+        "Điều 4",
+        "Điều 46",
+        "Điều 118",
+        "Điều 34"
+      ],
+      "hit": false,
+      "time": 5.27,
+      "keyphrases": [
+        "thay đổi cơ cấu",
+        "công nghệ",
+        "người lao động"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 11,
+      "question": "Thời giờ làm việc đối với lao động nữ mang thai làm nghề nặn",
+      "expected": [
+        "Điều 137"
+      ],
+      "retrieved": [
+        "Điều 137",
+        "Điều 135",
+        "Điều 151",
+        "Điều 136",
+        "Điều 142",
+        "Điều 105",
+        "Điều 138",
+        "Điều 116",
+        "Điều 139",
+        "Điều 146"
+      ],
+      "hit": true,
+      "time": 2.93,
+      "keyphrases": [
+        "lao động nữ",
+        "thời giờ làm việc",
+        "nghề nặng nhọc"
+      ],
+      "num_stars": 4
+    },
+    {
+      "idx": 12,
+      "question": "Khi Chính phủ điều chỉnh mức lương tối thiểu vùng mới thì do",
+      "expected": [
+        "Điều 93"
+      ],
+      "retrieved": [
+        "Điều 91",
+        "Điều 46",
+        "Điều 41",
+        "Điều 26",
+        "Điều 1",
+        "Điều 68",
+        "Điều 94",
+        "Điều 90",
+        "Điều 114",
+        "Điều 140"
+      ],
+      "hit": true,
+      "time": 4.11,
+      "keyphrases": [
+        "doanh nghiệp",
+        "mức lương tối thiểu",
+        "Chính phủ"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 13,
+      "question": "Một người lao động ký hợp đồng xác định thời hạn 30 tháng vớ",
+      "expected": [
+        "Điều 20",
+        "Điều 24",
+        "Điều 25",
+        "Điều 27"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 126",
+        "Điều 34",
+        "Điều 31",
+        "Điều 30",
+        "Điều 38",
+        "Điều 24",
+        "Điều 155",
+        "Điều 177",
+        "Điều 53"
+      ],
+      "hit": false,
+      "time": 6.26,
+      "keyphrases": [
+        "người lao động",
+        "HĐLĐ",
+        "thử việc",
+        "sa thải"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 14,
+      "question": "Công ty Y thuê lại lao động từ doanh nghiệp X cho thuê lao đ",
+      "expected": [
+        "Điều 46",
+        "Điều 52",
+        "Điều 57"
+      ],
+      "retrieved": [
+        "Điều 46",
+        "Điều 53",
+        "Điều 217",
+        "Điều 57",
+        "Điều 52",
+        "Điều 36",
+        "Điều 20",
+        "Điều 35",
+        "Điều 79",
+        "Điều 56"
+      ],
+      "hit": true,
+      "time": 3.61,
+      "keyphrases": [
+        "người lao động",
+        "trợ cấp",
+        "doanh nghiệp",
+        "công ty"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 15,
+      "question": "Trong hợp đồng lao động, hai bên thỏa thuận: \"30% tiền lương",
+      "expected": [
+        "Điều 95",
+        "Điều 96"
+      ],
+      "retrieved": [
+        "Điều 90",
+        "Điều 95",
+        "Điều 26",
+        "Điều 20",
+        "Điều 23",
+        "Điều 94",
+        "Điều 22",
+        "Điều 13",
+        "Điều 103",
+        "Điều 46"
+      ],
+      "hit": true,
+      "time": 5.34,
+      "keyphrases": [
+        "HĐLĐ",
+        "tiền lương",
+        "người lao động"
+      ],
+      "num_stars": 4
+    },
+    {
+      "idx": 16,
+      "question": "Người lao động làm việc 10 tháng thì bị sa thải vì vi phạm k",
+      "expected": [
+        "Điều 113",
+        "Điều 46"
+      ],
+      "retrieved": [
+        "Điều 127",
+        "Điều 126",
+        "Điều 8",
+        "Điều 34",
+        "Điều 217",
+        "Điều 131",
+        "Điều 46",
+        "Điều 124",
+        "Điều 125",
+        "Điều 122"
+      ],
+      "hit": false,
+      "time": 3.4,
+      "keyphrases": [
+        "người lao động",
+        "sa thải",
+        "trợ cấp",
+        "tiền phép"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 17,
+      "question": "Một người lao động ký đồng thời 2 hợp đồng lao động: 1 hợp đ",
+      "expected": [
+        "Điều 19",
+        "Điều 46"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 22",
+        "Điều 23",
+        "Điều 18",
+        "Điều 46",
+        "Điều 151",
+        "Điều 13",
+        "Điều 30",
+        "Điều 19",
+        "Điều 31"
+      ],
+      "hit": true,
+      "time": 4.07,
+      "keyphrases": [
+        "người lao động",
+        "HĐLĐ",
+        "trợ cấp"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 18,
+      "question": "Người lao động đang mang thai 6 tháng, hợp đồng xác định thờ",
+      "expected": [
+        "Điều 137"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 126",
+        "Điều 34",
+        "Điều 124",
+        "Điều 13",
+        "Điều 36",
+        "Điều 18",
+        "Điều 38",
+        "Điều 31",
+        "Điều 46"
+      ],
+      "hit": true,
+      "time": 5.97,
+      "keyphrases": [
+        "người lao động",
+        "HĐLĐ",
+        "sa thải",
+        "người sử dụng lao động"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 19,
+      "question": "Tôi là người Công giáo và trong hợp đồng lao động ký với côn",
+      "expected": [
+        "Điều 112"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 22",
+        "Điều 15",
+        "Điều 110",
+        "Điều 111",
+        "Điều 13",
+        "Điều 28",
+        "Điều 101",
+        "Điều 14",
+        "Điều 46"
+      ],
+      "hit": true,
+      "time": 2.54,
+      "keyphrases": [
+        "người lao động",
+        "nghỉ lễ",
+        "HĐLĐ"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 20,
+      "question": "Người lao động bị sa thải vì tiết lộ bí mật kinh doanh. Đồng",
+      "expected": [
+        "Điều 46",
+        "Điều 95",
+        "Điều 98"
+      ],
+      "retrieved": [
+        "Điều 95",
+        "Điều 90",
+        "Điều 26",
+        "Điều 93",
+        "Điều 94",
+        "Điều 46",
+        "Điều 126",
+        "Điều 217",
+        "Điều 41",
+        "Điều 102"
+      ],
+      "hit": true,
+      "time": 3.89,
+      "keyphrases": [
+        "người lao động",
+        "sa thải",
+        "khiếu nại",
+        "tiền lương",
+        "làm thêm giờ",
+        "trợ cấp"
+      ],
+      "num_stars": 6
+    },
+    {
+      "idx": 21,
+      "question": "Người lao động ký hợp đồng xác định thời hạn 12 tháng. Sau 3",
+      "expected": [
+        "Điều 24",
+        "Điều 25"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 23",
+        "Điều 22",
+        "Điều 26",
+        "Điều 24",
+        "Điều 18",
+        "Điều 151",
+        "Điều 27",
+        "Điều 155",
+        "Điều 31"
+      ],
+      "hit": false,
+      "time": 3.21,
+      "keyphrases": [
+        "người lao động",
+        "hợp đồng",
+        "thời gian thử việc"
+      ],
+      "num_stars": 3
+    },
+    {
+      "idx": 22,
+      "question": "Công ty quy định trong nội quy: \"Người lao động đi trễ 3 lần",
+      "expected": [
+        "Điều 127"
+      ],
+      "retrieved": [
+        "Điều 90",
+        "Điều 95",
+        "Điều 26",
+        "Điều 102",
+        "Điều 94",
+        "Điều 101",
+        "Điều 93",
+        "Điều 46",
+        "Điều 41",
+        "Điều 140"
+      ],
+      "hit": false,
+      "time": 4.32,
+      "keyphrases": [
+        "người lao động",
+        "tiền lương",
+        "quy định"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 23,
+      "question": "Công ty yêu cầu người lao động ký cam kết \"không được làm vi",
+      "expected": [
+        "Điều 21"
+      ],
+      "retrieved": [
+        "Điều 129",
+        "Điều 217",
+        "Điều 155",
+        "Điều 140",
+        "Điều 20",
+        "Điều 125",
+        "Điều 40",
+        "Điều 41",
+        "Điều 53",
+        "Điều 31"
+      ],
+      "hit": false,
+      "time": 5.95,
+      "keyphrases": [
+        "người lao động",
+        "cam kết",
+        "bồi thường"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 24,
+      "question": "Công ty giao kết hợp đồng lao động với người 17 tuổi làm côn",
+      "expected": [
+        "Điều 18"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 15",
+        "Điều 23",
+        "Điều 22",
+        "Điều 18",
+        "Điều 143",
+        "Điều 13",
+        "Điều 16",
+        "Điều 30",
+        "Điều 28"
+      ],
+      "hit": true,
+      "time": 5.7,
+      "keyphrases": [
+        "HĐLĐ",
+        "người lao động",
+        "tuổi lao động"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 25,
+      "question": "Người lao động ký HĐLĐ xác định thời hạn 12 tháng. Đến tháng",
+      "expected": [
+        "Điều 36"
+      ],
+      "retrieved": [
+        "Điều 20",
+        "Điều 220",
+        "Điều 126",
+        "Điều 34",
+        "Điều 41",
+        "Điều 177",
+        "Điều 38",
+        "Điều 35",
+        "Điều 46",
+        "Điều 31"
+      ],
+      "hit": true,
+      "time": 4.81,
+      "keyphrases": [
+        "người lao động",
+        "HĐLĐ",
+        "sa thải",
+        "NSDLĐ",
+        "nội quy"
+      ],
+      "num_stars": 6
+    },
+    {
+      "idx": 26,
+      "question": "Công ty ký HĐLĐ với người lao động, nhưng trong hợp đồng ghi",
+      "expected": [
+        "Điều 107",
+        "Điều 95",
+        "Điều 98"
+      ],
+      "retrieved": [
+        "Điều 95",
+        "Điều 90",
+        "Điều 26",
+        "Điều 41",
+        "Điều 20",
+        "Điều 94",
+        "Điều 93",
+        "Điều 13",
+        "Điều 23",
+        "Điều 22"
+      ],
+      "hit": false,
+      "time": 5.74,
+      "keyphrases": [
+        "HĐLĐ",
+        "người lao động",
+        "tiền lương",
+        "làm thêm giờ"
+      ],
+      "num_stars": 5
+    },
+    {
+      "idx": 27,
+      "question": "Công ty có 1 lao động nữ đang nuôi con dưới 12 tháng tuổi. D",
+      "expected": [
+        "Điều 137"
+      ],
+      "retrieved": [
+        "Điều 117",
+        "Điều 126",
+        "Điều 34",
+        "Điều 118",
+        "Điều 148",
+        "Điều 143",
+        "Điều 122",
+        "Điều 108",
+        "Điều 107",
+        "Điều 20"
+      ],
+      "hit": true,
+      "time": 6.6,
+      "keyphrases": [
+        "người lao động",
+        "làm thêm giờ",
+        "kỷ luật",
+        "quy định"
+      ],
+      "num_stars": 4
+    },
+    {
+      "idx": 28,
+      "question": "Người lao động nữ đang mang thai 8 tháng, tự nguyện đề nghị ",
+      "expected": [
+        "Điều 137"
+      ],
+      "retrieved": [
+        "Điều 137",
+        "Điều 78",
+        "Điều 13",
+        "Điều 26",
+        "Điều 138",
+        "Điều 46",
+        "Điều 53",
+        "Điều 68",
+        "Điều 95",
+        "Điều 93"
+      ],
+      "hit": true,
+      "time": 3.04,
+      "keyphrases": [
+        "NLĐ nữ",
+        "làm việc đêm",
+        "thỏa thuận"
+      ],
+      "num_stars": 3
+    }
+  ]
+}

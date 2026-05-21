@@ -1,0 +1,72 @@
+[
+  {
+    "id": "RULE001",
+    "type": "transitivity",
+    "rule": "IF A thuộc_loại B AND B có_quyền X THEN A có_quyền X",
+    "description": "Thừa kế quyền qua phân loại (is-a inheritance)",
+    "example": "Lao động nữ thuộc_loại NLĐ, NLĐ có_quyền nghỉ phép → LĐ nữ có_quyền nghỉ phép"
+  },
+  {
+    "id": "RULE002",
+    "type": "transitivity",
+    "rule": "IF A thuộc_loại B AND B có_nghĩa_vụ X THEN A có_nghĩa_vụ X",
+    "description": "Thừa kế nghĩa vụ qua phân loại",
+    "example": "NSDLĐ cá nhân thuộc_loại NSDLĐ → có_nghĩa_vụ trả lương đúng hạn"
+  },
+  {
+    "id": "RULE003",
+    "type": "exception_override",
+    "rule": "IF A ngoại_trừ B THEN general_rule(A) NOT_APPLY_TO B",
+    "description": "Ngoại lệ vô hiệu hóa quy tắc chung",
+    "example": "Trợ cấp thôi việc ngoại_trừ NLĐ bị sa thải → sa thải không được trợ cấp"
+  },
+  {
+    "id": "RULE004",
+    "type": "condition_check",
+    "rule": "IF action(X) có_điều_kiện Y THEN X VALID ONLY IF Y SATISFIED",
+    "description": "Hành động chỉ hợp lệ khi điều kiện thỏa mãn",
+    "example": "Làm thêm giờ có_điều_kiện đồng ý NLĐ → NSDLĐ không thể ép làm thêm"
+  },
+  {
+    "id": "RULE005",
+    "type": "numeric_constraint",
+    "rule": "IF X bằng_mức V THEN value(X) >= V OR value(X) <= V",
+    "description": "Ràng buộc số liệu (tối thiểu, tối đa)",
+    "example": "Lương thử việc bằng_mức 85% → check lương_thử_việc >= 0.85 * lương_chính"
+  },
+  {
+    "id": "RULE006",
+    "type": "sequence",
+    "rule": "IF A trước_khi B THEN must_do(A) BEFORE can_do(B)",
+    "description": "Ràng buộc trình tự thủ tục",
+    "example": "Hòa giải trước_khi khởi kiện → phải hòa giải trước"
+  },
+  {
+    "id": "RULE007",
+    "type": "scope",
+    "rule": "IF X áp_dụng_cho Y THEN X APPLIES ONLY TO instances_of(Y)",
+    "description": "Giới hạn phạm vi áp dụng",
+    "example": "Chế độ thai sản áp_dụng_cho lao động nữ → chỉ lao động nữ"
+  },
+  {
+    "id": "RULE008",
+    "type": "causation",
+    "rule": "IF X dẫn_đến Y THEN occurrence(X) IMPLIES Y",
+    "description": "Hành vi dẫn đến hệ quả pháp lý",
+    "example": "Chấm dứt HĐLĐ trái luật dẫn_đến bồi thường → phải bồi thường"
+  },
+  {
+    "id": "RULE009",
+    "type": "synonym",
+    "rule": "IF A tương_đương B THEN can_substitute(A, B) in queries",
+    "description": "Khái niệm đồng nghĩa, thay thế trong tìm kiếm",
+    "example": "NLĐ tương_đương Người lao động → search(NLĐ) = search(Người lao động)"
+  },
+  {
+    "id": "RULE010",
+    "type": "penalty_escalation",
+    "rule": "IF X xử_lý_bằng [Y1, Y2, Y3] THEN severity(Y1) < severity(Y2) < severity(Y3)",
+    "description": "Mức kỷ luật tăng dần",
+    "example": "Khiển trách < Kéo dài nâng lương < Cách chức < Sa thải"
+  }
+]

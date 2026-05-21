@@ -1,0 +1,7099 @@
+[
+  {
+    "name": "An toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là các biện pháp và điều kiện cần thiết nhằm bảo vệ sức khỏe, tính mạng của người lao động trong quá trình làm việc, bao gồm cả việc đảm bảo môi trường làm việc sạch sẽ và an toàn.",
+    "source": "Điều 6 khoản 2d; Điều 118 khoản 2c; Điều 188",
+    "category": "khác",
+    "id": "C001",
+    "parent": null,
+    "keyphrases": [
+      "an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "ban lãnh đạo",
+    "aliases": [
+      "BGĐ",
+      "điều hành"
+    ],
+    "definition": "Là tập thể những người có trách nhiệm quản lý, điều hành hoạt động của doanh nghiệp, bao gồm Giám đốc và các cấp quản lý khác.",
+    "source": "Điều 76 khoản 2",
+    "category": "chủ_thể",
+    "id": "C002",
+    "parent": null,
+    "keyphrases": [
+      "ban lãnh đạo",
+      "bgđ",
+      "điều hành"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 76,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Ban trọng tài lao động",
+    "aliases": [],
+    "definition": "Ban được thành lập để giải quyết tranh chấp lao động theo yêu cầu.",
+    "source": "Điều 185 khoản 4; Điều 197 khoản 2",
+    "category": "cơ_quan",
+    "id": "C003",
+    "parent": null,
+    "keyphrases": [
+      "ban trọng tài lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 185,
+        "khoan": 4,
+        "diem": null
+      },
+      {
+        "dieu": 197,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Biên bản hòa giải thành",
+    "aliases": [],
+    "definition": "Là văn bản ghi nhận kết quả hòa giải giữa các bên tranh chấp lao động, trong đó các bên đã thống nhất được các nội dung giải quyết tranh chấp.",
+    "source": "Điều 196 khoản 2",
+    "category": "khác",
+    "id": "C004",
+    "parent": null,
+    "keyphrases": [
+      "biên bản hòa giải thành"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 196,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "buồng tắm",
+    "aliases": [],
+    "definition": "Là không gian được bố trí trong nơi làm việc, đảm bảo điều kiện vệ sinh cho người lao động tắm rửa sau khi làm việc, đặc biệt trong các ngành nghề có yêu cầu vệ sinh cao.",
+    "source": "Điều 136 khoản 3",
+    "category": "khác",
+    "id": "C005",
+    "parent": null,
+    "keyphrases": [
+      "buồng tắm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 136,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "buồng vệ sinh",
+    "aliases": [],
+    "definition": "Là khu vực được thiết kế để người lao động thực hiện nhu cầu vệ sinh cá nhân, đảm bảo sự riêng tư và vệ sinh trong môi trường làm việc.",
+    "source": "Điều 136 khoản 3",
+    "category": "khác",
+    "id": "C006",
+    "parent": null,
+    "keyphrases": [
+      "buồng vệ sinh"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 136,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bình đẳng giới",
+    "aliases": [],
+    "definition": "Là nguyên tắc đảm bảo quyền lợi và cơ hội bình đẳng cho nam và nữ trong lao động, không phân biệt giới tính trong các điều kiện làm việc và đãi ngộ.",
+    "source": "Điều 67 khoản 7; Điều 136 khoản 1",
+    "category": "khác",
+    "id": "C007",
+    "parent": null,
+    "keyphrases": [
+      "bình đẳng giới"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 7,
+        "diem": null
+      },
+      {
+        "dieu": 136,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảng lương",
+    "aliases": [],
+    "definition": "Cơ sở để tuyển dụng, sử dụng lao động, thỏa thuận mức lương theo công việc hoặc chức danh ghi trong hợp đồng lao động.",
+    "source": "Điều 93 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C008",
+    "parent": null,
+    "keyphrases": [
+      "bảng lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 93,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo hiểm tai nạn lao động",
+    "aliases": [],
+    "definition": "Là loại hình bảo hiểm nhằm bồi thường cho người lao động bị tai nạn trong quá trình làm việc, giúp họ phục hồi sức khỏe và ổn định cuộc sống.",
+    "source": "Điều 188; Điều 32",
+    "category": "bảo_hiểm",
+    "id": "C009",
+    "parent": null,
+    "keyphrases": [
+      "bảo hiểm tai nạn lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo hiểm thất nghiệp",
+    "aliases": [],
+    "definition": "Là hình thức bảo hiểm nhằm hỗ trợ tài chính cho người lao động khi mất việc làm, giúp họ tìm kiếm việc làm mới trong thời gian thất nghiệp.",
+    "source": "Điều 6 khoản 2d; Điều 21 khoản 1 i; Điều 41 khoản 1; Điều 47; Điều 62 khoản 3; Điều 168 khoản 1; Điều 188; Điều 32",
+    "category": "bảo_hiểm",
+    "id": "C010",
+    "parent": null,
+    "keyphrases": [
+      "bảo hiểm thất nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 21,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 41,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 62,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo hiểm xã hội",
+    "aliases": [],
+    "definition": "Chế độ bảo hiểm nhằm đảm bảo an sinh cho người lao động.",
+    "source": "Điều 6 khoản 2d; Điều 21 khoản 1 i; Điều 41 khoản 1; Điều 62 khoản 3; Điều 163; Điều 168 khoản 1; Điều 188; Điều 32",
+    "category": "bảo_hiểm",
+    "id": "C011",
+    "parent": null,
+    "keyphrases": [
+      "bảo hiểm xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 21,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 41,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 62,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 163,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo hiểm y tế",
+    "aliases": [],
+    "definition": "Chế độ bảo hiểm nhằm đảm bảo chăm sóc sức khỏe cho người lao động.",
+    "source": "Điều 6 khoản 2d; Điều 21 khoản 1 i; Điều 41 khoản 1; Điều 62 khoản 3; Điều 163; Điều 168 khoản 1; Điều 188; Điều 32",
+    "category": "bảo_hiểm",
+    "id": "C012",
+    "parent": null,
+    "keyphrases": [
+      "bảo hiểm y tế"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 21,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 41,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 62,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 163,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo vệ thai sản",
+    "aliases": [
+      "bảo vệ mẹ bầu"
+    ],
+    "definition": "Là các quyền lợi và chế độ được đảm bảo cho lao động nữ trong thời gian mang thai, sinh con và nuôi con nhỏ, nhằm bảo vệ sức khỏe và quyền lợi của họ.",
+    "source": "Điều 67 khoản 7",
+    "category": "khác",
+    "id": "C013",
+    "parent": null,
+    "keyphrases": [
+      "bảo vệ thai sản",
+      "bảo vệ mẹ bầu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 7,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo đảm an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là trách nhiệm của người sử dụng lao động trong việc tạo ra và duy trì môi trường làm việc an toàn, vệ sinh cho người lao động.",
+    "source": "Điều 67 khoản 4",
+    "category": "khác",
+    "id": "C014",
+    "parent": null,
+    "keyphrases": [
+      "bảo đảm an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bảo đảm việc làm",
+    "aliases": [
+      "bảo đảm ổn định"
+    ],
+    "definition": "Là nghĩa vụ của người sử dụng lao động trong việc duy trì công việc cho người lao động, đảm bảo họ có thu nhập ổn định.",
+    "source": "Điều 67 khoản 3",
+    "category": "lương_phúc_lợi",
+    "id": "C015",
+    "parent": null,
+    "keyphrases": [
+      "bảo đảm việc làm",
+      "bảo đảm ổn định"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bệnh nghề nghiệp",
+    "aliases": [],
+    "definition": "Là các bệnh tật phát sinh do điều kiện làm việc hoặc môi trường làm việc, ảnh hưởng đến sức khỏe của người lao động.",
+    "source": "Điều 188; Điều 32",
+    "category": "bảo_hiểm",
+    "id": "C016",
+    "parent": null,
+    "keyphrases": [
+      "bệnh nghề nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bồi thường thiệt hại",
+    "aliases": [
+      "bồi thường",
+      "đền bù thiệt hại"
+    ],
+    "definition": "Là nghĩa vụ của tổ chức, cá nhân gây ra thiệt hại cho người lao động phải bồi thường cho họ về những tổn thất vật chất và tinh thần đã xảy ra.",
+    "source": "Điều 129; Điều 188; Điều 217",
+    "category": "trách_nhiệm",
+    "id": "C017",
+    "parent": null,
+    "keyphrases": [
+      "bồi thường thiệt hại",
+      "bồi thường",
+      "đền bù thiệt hại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 129,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bộ Lao động - Thương binh và Xã hội",
+    "aliases": [],
+    "definition": "Tổ chức việc tập huấn, nâng cao năng lực chuyên môn của hòa giải viên lao động, trọng tài viên lao động trong giải quyết tranh chấp lao động.",
+    "source": "Điều 142 khoản 1; Điều 181 khoản 2; Điều 213 khoản 2",
+    "category": "cơ_quan",
+    "id": "C018",
+    "parent": null,
+    "keyphrases": [
+      "bộ lao động - thương binh và xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 142,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 181,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 213,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bữa ăn",
+    "aliases": [],
+    "definition": "Là bữa ăn được cung cấp cho người lao động trong quá trình làm việc, nhằm đảm bảo sức khỏe và năng suất lao động.",
+    "source": "Điều 67 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C019",
+    "parent": null,
+    "keyphrases": [
+      "bữa ăn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chi phí thương lượng, ký kết",
+    "aliases": [],
+    "definition": "Là các khoản chi phí phát sinh trong quá trình thương lượng và ký kết hợp đồng lao động hoặc thỏa ước lao động tập thể giữa các bên liên quan.",
+    "source": "Điều 89",
+    "category": "khác",
+    "id": "C020",
+    "parent": null,
+    "keyphrases": [
+      "chi phí thương lượng, ký kết"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 89,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chi phí tuyển dụng lao động",
+    "aliases": [],
+    "definition": "Chi phí tuyển dụng lao động là các khoản chi phí mà người sử dụng lao động phải chi trả để tìm kiếm, lựa chọn và tuyển dụng người lao động vào làm việc.",
+    "source": "Điều 11 khoản 2",
+    "category": "khác",
+    "id": "C021",
+    "parent": null,
+    "keyphrases": [
+      "chi phí tuyển dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 11,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chi phí đào tạo",
+    "aliases": [],
+    "definition": "Chi phí đào tạo là các khoản chi phí mà người sử dụng lao động phải chi trả để nâng cao trình độ, kỹ năng nghề nghiệp cho người lao động.",
+    "source": "Điều 62 khoản 3",
+    "category": "lương_phúc_lợi",
+    "id": "C022",
+    "parent": null,
+    "keyphrases": [
+      "chi phí đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Cho thuê lại lao động là việc một doanh nghiệp cho phép một doanh nghiệp khác sử dụng lao động của mình để thực hiện công việc theo thỏa thuận.",
+    "source": "Điều 52",
+    "category": "hợp_đồng",
+    "id": "C023",
+    "parent": null,
+    "keyphrases": [
+      "cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 52,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chuyển người lao động làm công việc khác",
+    "aliases": [],
+    "definition": "Chuyển người lao động làm công việc khác là việc người sử dụng lao động điều chuyển người lao động từ công việc này sang công việc khác trong cùng một đơn vị hoặc giữa các đơn vị khác nhau.",
+    "source": "Điều 29",
+    "category": "hợp_đồng",
+    "id": "C024",
+    "parent": null,
+    "keyphrases": [
+      "chuyển người lao động làm công việc khác"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 29,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chính phủ",
+    "aliases": [
+      "nhà nước"
+    ],
+    "definition": "Chính phủ là cơ quan hành chính nhà nước cao nhất, có trách nhiệm thực hiện quyền lực nhà nước và quản lý các vấn đề của đất nước theo quy định của pháp luật.",
+    "source": "Điều 12 khoản 3; Điều 169 khoản 5; Điều 213 khoản 1",
+    "category": "cơ_quan",
+    "id": "C025",
+    "parent": null,
+    "keyphrases": [
+      "chính phủ",
+      "nhà nước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 169,
+        "khoan": 5,
+        "diem": null
+      },
+      {
+        "dieu": 213,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chính sách giảm thuế",
+    "aliases": [
+      "ưu đãi thuế"
+    ],
+    "definition": "",
+    "source": "Điều 135 khoản 4",
+    "category": "khác",
+    "id": "C026",
+    "parent": null,
+    "keyphrases": [
+      "chính sách giảm thuế",
+      "ưu đãi thuế"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chính sách tiền lương",
+    "aliases": [
+      "chế độ lương"
+    ],
+    "definition": "",
+    "source": "Điều 212 khoản 2",
+    "category": "lương_phúc_lợi",
+    "id": "C027",
+    "parent": null,
+    "keyphrases": [
+      "chính sách tiền lương",
+      "chế độ lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chính sách, pháp luật của Nhà nước",
+    "aliases": [],
+    "definition": "Chính sách, pháp luật của Nhà nước là hệ thống các quy định, hướng dẫn và chỉ đạo của Nhà nước nhằm điều chỉnh các quan hệ lao động và bảo vệ quyền lợi của người lao động.",
+    "source": "Điều 42 khoản 2",
+    "category": "khác",
+    "id": "C028",
+    "parent": null,
+    "keyphrases": [
+      "chính sách, pháp luật của nhà nước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 42,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chương trình an toàn, vệ sinh lao động của địa phương",
+    "aliases": [
+      "chương trình địa phương"
+    ],
+    "definition": "Chương trình an toàn, vệ sinh lao động của địa phương là các hoạt động được tổ chức tại địa phương nhằm nâng cao nhận thức và thực hiện các biện pháp bảo đảm an toàn, vệ sinh lao động.",
+    "source": "Điều 133",
+    "category": "khác",
+    "id": "C029",
+    "parent": null,
+    "keyphrases": [
+      "chương trình an toàn, vệ sinh lao động của địa phương",
+      "chương trình địa phương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 133,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chương trình quốc gia về an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Chương trình quốc gia về an toàn, vệ sinh lao động là kế hoạch tổng thể của Nhà nước nhằm cải thiện điều kiện làm việc và bảo vệ sức khỏe người lao động trên toàn quốc.",
+    "source": "Điều 133",
+    "category": "khác",
+    "id": "C030",
+    "parent": null,
+    "keyphrases": [
+      "chương trình quốc gia về an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 133,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chấm dứt hợp đồng lao động",
+    "aliases": [
+      "kết thúc HĐLĐ"
+    ],
+    "definition": "Chấm dứt hợp đồng lao động là việc kết thúc quan hệ lao động giữa người sử dụng lao động và người lao động theo quy định của pháp luật.",
+    "source": "Điều 34",
+    "category": "hợp_đồng",
+    "id": "C031",
+    "parent": null,
+    "keyphrases": [
+      "chấm dứt hợp đồng lao động",
+      "kết thúc hđlđ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 34,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ bảo hiểm thất nghiệp",
+    "aliases": [],
+    "definition": "Chế độ bảo hiểm thất nghiệp là hệ thống các quyền lợi mà người lao động được hưởng khi mất việc làm và đáp ứng các điều kiện theo quy định của pháp luật.",
+    "source": "Điều 168 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C032",
+    "parent": null,
+    "keyphrases": [
+      "chế độ bảo hiểm thất nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ bảo hiểm xã hội",
+    "aliases": [
+      "chế độ xã hội"
+    ],
+    "definition": "Chế độ bảo hiểm xã hội là hệ thống các quyền lợi mà người lao động được hưởng khi gặp rủi ro trong cuộc sống như ốm đau, thai sản, tai nạn lao động, và hưu trí.",
+    "source": "Điều 168 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C033",
+    "parent": null,
+    "keyphrases": [
+      "chế độ bảo hiểm xã hội",
+      "chế độ xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ bảo hiểm y tế",
+    "aliases": [
+      "chế độ y tế"
+    ],
+    "definition": "Chế độ bảo hiểm y tế là hệ thống các quyền lợi mà người lao động được hưởng khi cần khám chữa bệnh và chăm sóc sức khỏe theo quy định của pháp luật.",
+    "source": "Điều 168 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C034",
+    "parent": null,
+    "keyphrases": [
+      "chế độ bảo hiểm y tế",
+      "chế độ y tế"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ khác",
+    "aliases": [
+      "chế độ phụ trợ",
+      "các chế độ khác"
+    ],
+    "definition": "Chế độ khác là các quyền lợi bổ sung ngoài tiền lương và các chế độ bảo hiểm mà người lao động có thể được hưởng theo thỏa thuận hoặc quy định của pháp luật.",
+    "source": "Điều 67 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C035",
+    "parent": null,
+    "keyphrases": [
+      "chế độ khác",
+      "chế độ phụ trợ",
+      "các chế độ khác"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ lao động",
+    "aliases": [
+      "chế độ làm việc",
+      "chế độ nhân sự"
+    ],
+    "definition": "Chế độ lao động là hệ thống các quy định về thời gian làm việc, thời gian nghỉ ngơi và các điều kiện làm việc của người lao động theo quy định của pháp luật.",
+    "source": "Điều 220",
+    "category": "khác",
+    "id": "C036",
+    "parent": null,
+    "keyphrases": [
+      "chế độ lao động",
+      "chế độ làm việc",
+      "chế độ nhân sự"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chế độ làm việc theo thời gian biểu linh hoạt",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 135 khoản 2",
+    "category": "hợp_đồng",
+    "id": "C037",
+    "parent": null,
+    "keyphrases": [
+      "chế độ làm việc theo thời gian biểu linh hoạt"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+    "aliases": [
+      "trợ cấp lương"
+    ],
+    "definition": "Chế độ được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động.",
+    "source": "Điều 103",
+    "category": "lương_phúc_lợi",
+    "id": "C038",
+    "parent": null,
+    "keyphrases": [
+      "chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+      "trợ cấp lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 103,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chế độ thai sản",
+    "aliases": [
+      "chế độ mẹ"
+    ],
+    "definition": "",
+    "source": "Điều 139 khoản 2",
+    "category": "lương_phúc_lợi",
+    "id": "C039",
+    "parent": null,
+    "keyphrases": [
+      "chế độ thai sản",
+      "chế độ mẹ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 139,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cán bộ, công chức",
+    "aliases": [
+      "cán bộ nhà nước"
+    ],
+    "definition": "Cán bộ, công chức là những người làm việc trong cơ quan nhà nước, có chức vụ, chức danh và được hưởng lương từ ngân sách nhà nước.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C040",
+    "parent": null,
+    "keyphrases": [
+      "cán bộ, công chức",
+      "cán bộ nhà nước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Công an nhân dân",
+    "aliases": [],
+    "definition": "Công an nhân dân là lực lượng vũ trang nhân dân, có nhiệm vụ bảo vệ an ninh quốc gia, trật tự an toàn xã hội và thực hiện các nhiệm vụ khác theo quy định của pháp luật.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C041",
+    "parent": null,
+    "keyphrases": [
+      "công an nhân dân"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Công việc cấm",
+    "aliases": [],
+    "definition": "Các công việc mà người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi không được làm.",
+    "source": "Điều 147",
+    "category": "vi_phạm",
+    "id": "C042",
+    "parent": null,
+    "keyphrases": [
+      "công việc cấm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 147,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Công việc theo hợp đồng lao động",
+    "aliases": [],
+    "definition": "Công việc theo hợp đồng lao động là công việc mà người lao động thực hiện cho người sử dụng lao động theo thỏa thuận trong hợp đồng lao động.",
+    "source": "Điều 28",
+    "category": "hợp_đồng",
+    "id": "C043",
+    "parent": null,
+    "keyphrases": [
+      "công việc theo hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 28,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Công đoàn cơ sở",
+    "aliases": [
+      "công đoàn địa phương",
+      "công đoàn cơ sở"
+    ],
+    "definition": "Công đoàn cơ sở là tổ chức đại diện cho người lao động tại cơ sở sản xuất, kinh doanh, có nhiệm vụ bảo vệ quyền và lợi ích hợp pháp của người lao động.",
+    "source": "Điều 171 khoản 1",
+    "category": "chủ_thể",
+    "id": "C044",
+    "parent": "C241",
+    "keyphrases": [
+      "công đoàn cơ sở",
+      "công đoàn địa phương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 171,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động",
+    "aliases": [],
+    "definition": "Cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động là các quy định và quy trình nhằm ngăn chặn và xử lý các tranh chấp phát sinh trong quan hệ lao động.",
+    "source": "Điều 67 khoản 6",
+    "category": "tranh_chấp",
+    "id": "C045",
+    "parent": null,
+    "keyphrases": [
+      "cơ chế, phương thức phòng ngừa, giải quyết tranh chấp lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 6,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ quan bảo hiểm xã hội",
+    "aliases": [],
+    "definition": "Cơ quan bảo hiểm xã hội là cơ quan nhà nước có trách nhiệm thực hiện chính sách bảo hiểm xã hội, bảo đảm quyền lợi cho người lao động trong các lĩnh vực bảo hiểm xã hội.",
+    "source": "Điều 12 khoản 2",
+    "category": "cơ_quan",
+    "id": "C046",
+    "parent": null,
+    "keyphrases": [
+      "cơ quan bảo hiểm xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ quan chuyên môn về lao động",
+    "aliases": [],
+    "definition": "Cơ quan chuyên môn về lao động là cơ quan nhà nước có chức năng tham mưu, giúp việc cho chính phủ trong việc quản lý nhà nước về lao động và việc làm.",
+    "source": "Điều 12 khoản 2; Điều 76 khoản 5",
+    "category": "cơ_quan",
+    "id": "C047",
+    "parent": null,
+    "keyphrases": [
+      "cơ quan chuyên môn về lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 76,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ quan nhà nước có thẩm quyền",
+    "aliases": [],
+    "definition": "Cơ quan nhà nước có thẩm quyền là cơ quan được pháp luật quy định có quyền quyết định, thực hiện các nhiệm vụ liên quan đến quản lý nhà nước trong lĩnh vực lao động.",
+    "source": "Điều 7 khoản 2; Điều 12 khoản 1; Điều 36 khoản 1; Điều 172 khoản 1",
+    "category": "cơ_quan",
+    "id": "C048",
+    "parent": null,
+    "keyphrases": [
+      "cơ quan nhà nước có thẩm quyền"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 7,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 12,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 36,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 172,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ quan quản lý nhà nước về lao động",
+    "aliases": [],
+    "definition": "Cơ quan có trách nhiệm phối hợp với tổ chức đại diện người lao động, tổ chức đại diện người sử dụng lao động hướng dẫn, hỗ trợ và giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+    "source": "Điều 181 khoản 1",
+    "category": "cơ_quan",
+    "id": "C049",
+    "parent": null,
+    "keyphrases": [
+      "cơ quan quản lý nhà nước về lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 181,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ quan, tổ chức, cá nhân có liên quan đến lao động",
+    "aliases": [],
+    "definition": "Cơ quan, tổ chức, cá nhân có liên quan đến lao động là các chủ thể tham gia vào quan hệ lao động, bao gồm người sử dụng lao động, người lao động và các tổ chức đại diện.",
+    "source": "Điều 132",
+    "category": "chủ_thể",
+    "id": "C050",
+    "parent": null,
+    "keyphrases": [
+      "cơ quan, tổ chức, cá nhân có liên quan đến lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 132,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cơ sở giáo dục nghề nghiệp",
+    "aliases": [
+      "cơ sở đào tạo"
+    ],
+    "definition": "Cơ sở giáo dục nghề nghiệp là tổ chức giáo dục đào tạo nhằm cung cấp kiến thức và kỹ năng nghề nghiệp cho người lao động.",
+    "source": "Điều 59 khoản 2a",
+    "category": "khác",
+    "id": "C051",
+    "parent": null,
+    "keyphrases": [
+      "cơ sở giáo dục nghề nghiệp",
+      "cơ sở đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 59,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cưỡng bức lao động",
+    "aliases": [],
+    "definition": "Việc dùng vũ lực, đe dọa dùng vũ lực hoặc các thủ đoạn khác để ép buộc người lao động phải làm việc trái ý muốn của họ.",
+    "source": "Điều 3 khoản 7",
+    "category": "vi phạm",
+    "id": "C052",
+    "parent": null,
+    "keyphrases": [
+      "cưỡng bức lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 7,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Cấm hành động đơn phương",
+    "aliases": [
+      "cấm đơn phương",
+      "cấm hành động tự ý",
+      "cấm quyết định đơn phương"
+    ],
+    "definition": "Cấm bên nào hành động đơn phương chống lại bên kia khi tranh chấp lao động đang được giải quyết.",
+    "source": "Điều 186",
+    "category": "vi_phạm",
+    "id": "C053",
+    "parent": null,
+    "keyphrases": [
+      "cấm hành động đơn phương",
+      "cấm đơn phương",
+      "cấm hành động tự ý",
+      "cấm quyết định đơn phương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 186,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "danh mục nghề",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 2",
+    "category": "khác",
+    "id": "C054",
+    "parent": null,
+    "keyphrases": [
+      "danh mục nghề"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "doanh nghiệp",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 76 khoản 1; Điều 188",
+    "category": "chủ_thể",
+    "id": "C055",
+    "parent": null,
+    "keyphrases": [
+      "doanh nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 76,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Doanh nghiệp cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Là doanh nghiệp được thành lập và hoạt động nhằm cung cấp lao động cho doanh nghiệp khác theo hợp đồng cho thuê lại lao động.",
+    "source": "Điều 54",
+    "category": "chủ_thể",
+    "id": "C056",
+    "parent": null,
+    "keyphrases": [
+      "doanh nghiệp cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Doanh nghiệp hoạt động cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Là doanh nghiệp thực hiện hoạt động cho thuê lại lao động theo quy định của pháp luật, bao gồm việc tuyển dụng, đào tạo và cung cấp lao động cho bên thuê.",
+    "source": "Điều 11 khoản 1",
+    "category": "khác",
+    "id": "C057",
+    "parent": null,
+    "keyphrases": [
+      "doanh nghiệp hoạt động cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 11,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "giáo dục nghề nghiệp",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 2",
+    "category": "khác",
+    "id": "C058",
+    "parent": null,
+    "keyphrases": [
+      "giáo dục nghề nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giải pháp bảo đảm an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là các biện pháp, quy định được áp dụng nhằm bảo vệ sức khỏe, an toàn cho người lao động trong quá trình làm việc.",
+    "source": "Điều 134",
+    "category": "khác",
+    "id": "C059",
+    "parent": null,
+    "keyphrases": [
+      "giải pháp bảo đảm an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 134,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giấy khám sức khỏe",
+    "aliases": [],
+    "definition": "Giấy xác nhận sức khỏe của người lao động.",
+    "source": "Điều 145 khoản 1c",
+    "category": "khác",
+    "id": "C060",
+    "parent": null,
+    "keyphrases": [
+      "giấy khám sức khỏe"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 145,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giấy phép hoạt động cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Là văn bản do cơ quan nhà nước có thẩm quyền cấp cho doanh nghiệp cho phép thực hiện hoạt động cho thuê lại lao động.",
+    "source": "Điều 54",
+    "category": "khác",
+    "id": "C061",
+    "parent": null,
+    "keyphrases": [
+      "giấy phép hoạt động cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giấy phép lao động",
+    "aliases": [],
+    "definition": "Giấy chứng nhận cho phép người lao động nước ngoài làm việc tại Việt Nam.",
+    "source": "Điều 151 khoản 1d; Điều 155",
+    "category": "khác",
+    "id": "C062",
+    "parent": null,
+    "keyphrases": [
+      "giấy phép lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 151,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 155,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giờ làm việc ban đêm",
+    "aliases": [
+      "ca đêm",
+      "làm việc đêm",
+      "giờ làm đêm"
+    ],
+    "definition": "Giờ làm việc được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau.",
+    "source": "Điều 106",
+    "category": "thời_giờ",
+    "id": "C063",
+    "parent": null,
+    "keyphrases": [
+      "giờ làm việc ban đêm",
+      "ca đêm",
+      "làm việc đêm",
+      "giờ làm đêm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 106,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hiệu lực của hợp đồng lao động",
+    "aliases": [
+      "hiệu lực HĐLĐ"
+    ],
+    "definition": "Hợp đồng lao động có hiệu lực kể từ ngày hai bên giao kết.",
+    "source": "Điều 23",
+    "category": "khác",
+    "id": "C064",
+    "parent": null,
+    "keyphrases": [
+      "hiệu lực của hợp đồng lao động",
+      "hiệu lực hđlđ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 23,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hiệu lực của nội quy lao động",
+    "aliases": [],
+    "definition": "Là thời điểm mà nội quy lao động bắt đầu có hiệu lực thi hành sau khi được thông qua và công bố theo quy định của pháp luật.",
+    "source": "Điều 121",
+    "category": "khác",
+    "id": "C065",
+    "parent": null,
+    "keyphrases": [
+      "hiệu lực của nội quy lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 121,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "hành vi bị nghiêm cấm",
+    "aliases": [],
+    "definition": "Các hành vi không được phép thực hiện theo quy định pháp luật.",
+    "source": "Điều 160; Điều 208",
+    "category": "kỷ_luật",
+    "id": "C066",
+    "parent": null,
+    "keyphrases": [
+      "hành vi bị nghiêm cấm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 160,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 208,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hành vi vi phạm",
+    "aliases": [],
+    "definition": "Là hành động hoặc không hành động của người lao động hoặc người sử dụng lao động vi phạm quy định của pháp luật lao động hoặc nội quy lao động.",
+    "source": "Điều 217",
+    "category": "kỷ_luật",
+    "id": "C067",
+    "parent": null,
+    "keyphrases": [
+      "hành vi vi phạm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hình thức xử lý kỷ luật lao động",
+    "aliases": [],
+    "definition": "Là các biện pháp kỷ luật mà người sử dụng lao động có quyền áp dụng đối với người lao động khi có hành vi vi phạm quy định của pháp luật lao động.",
+    "source": "Điều 124",
+    "category": "kỷ_luật",
+    "id": "C068",
+    "parent": null,
+    "keyphrases": [
+      "hình thức xử lý kỷ luật lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 124,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hòa giải",
+    "aliases": [],
+    "definition": "Giải quyết tranh chấp lao động thông qua hòa giải, trọng tài trên cơ sở tôn trọng quyền và lợi ích của hai bên tranh chấp.",
+    "source": "Điều 180 khoản 2",
+    "category": "thủ_tục",
+    "id": "C069",
+    "parent": null,
+    "keyphrases": [
+      "hòa giải"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 180,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hòa giải viên lao động",
+    "aliases": [],
+    "definition": "Người do Chủ tịch Ủy ban nhân dân cấp tỉnh bổ nhiệm để hòa giải tranh chấp lao động.",
+    "source": "Điều 184 khoản 1; Điều 187; Điều 195 khoản 1a",
+    "category": "chủ_thể",
+    "id": "C070",
+    "parent": null,
+    "keyphrases": [
+      "hòa giải viên lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 184,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 187,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 195,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động",
+    "aliases": [],
+    "definition": "Là tập hợp các tiêu chuẩn và quy chuẩn kỹ thuật quy định về điều kiện làm việc, bảo đảm an toàn và vệ sinh lao động.",
+    "source": "Điều 214",
+    "category": "khác",
+    "id": "C071",
+    "parent": null,
+    "keyphrases": [
+      "hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 214,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hồ sơ đăng ký nội quy lao động",
+    "aliases": [],
+    "definition": "Là tập hợp các tài liệu cần thiết mà người sử dụng lao động phải chuẩn bị và nộp cho cơ quan nhà nước có thẩm quyền để đăng ký nội quy lao động.",
+    "source": "Điều 120",
+    "category": "thủ_tục",
+    "id": "C072",
+    "parent": null,
+    "keyphrases": [
+      "hồ sơ đăng ký nội quy lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 120,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hồ sơ, tài liệu",
+    "aliases": [
+      "hồ sơ"
+    ],
+    "definition": "Là các giấy tờ, tài liệu liên quan đến quan hệ lao động, bao gồm hợp đồng lao động, bảng lương, và các tài liệu khác theo quy định của pháp luật.",
+    "source": "Điều 192",
+    "category": "khác",
+    "id": "C073",
+    "parent": null,
+    "keyphrases": [
+      "hồ sơ, tài liệu",
+      "hồ sơ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 192,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hội đồng thương lượng tập thể",
+    "aliases": [],
+    "definition": "Là cơ quan đại diện cho người lao động và người sử dụng lao động trong việc thương lượng, ký kết thỏa ước lao động tập thể.",
+    "source": "Điều 76 khoản 4",
+    "category": "cơ_quan",
+    "id": "C074",
+    "parent": null,
+    "keyphrases": [
+      "hội đồng thương lượng tập thể"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 76,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hội đồng tiền lương quốc gia",
+    "aliases": [],
+    "definition": "Cơ quan tư vấn cho Chính phủ về mức lương tối thiểu và chính sách tiền lương đối với người lao động.",
+    "source": "Điều 92 khoản 1",
+    "category": "cơ_quan",
+    "id": "C075",
+    "parent": null,
+    "keyphrases": [
+      "hội đồng tiền lương quốc gia"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 92,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hội đồng trọng tài lao động",
+    "aliases": [],
+    "definition": "Cơ quan do Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định thành lập để giải quyết tranh chấp lao động.",
+    "source": "Điều 185 khoản 1; Điều 187; Điều 195 khoản 1b; Điều 32",
+    "category": "cơ_quan",
+    "id": "C076",
+    "parent": null,
+    "keyphrases": [
+      "hội đồng trọng tài lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 185,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 187,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 195,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Là hợp đồng giữa doanh nghiệp cho thuê lại lao động và doanh nghiệp thuê lao động, quy định quyền và nghĩa vụ của các bên liên quan đến việc cung cấp lao động.",
+    "source": "Điều 55",
+    "category": "hợp_đồng",
+    "id": "C077",
+    "parent": null,
+    "keyphrases": [
+      "hợp đồng cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 55,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng lao động",
+    "aliases": [
+      "HĐLĐ"
+    ],
+    "definition": "Sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.",
+    "source": "Điều 5 khoản 2a; Điều 13 khoản 1; Điều 36 khoản 1; Điều 49; Điều 61 khoản 6; Điều 137 khoản 3; Điều 145 khoản 1a; Điều 156; Điều 175 khoản 3; Điều 220",
+    "category": "hợp_đồng",
+    "id": "C078",
+    "parent": null,
+    "keyphrases": [
+      "hợp đồng lao động",
+      "hđlđ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 5,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 13,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 36,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 49,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 61,
+        "khoan": 6,
+        "diem": null
+      },
+      {
+        "dieu": 137,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 145,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 156,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 175,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C079",
+      "C081"
+    ]
+  },
+  {
+    "name": "Hợp đồng lao động không xác định thời hạn",
+    "aliases": [
+      "hợp đồng dài hạn",
+      "hợp đồng vô thời hạn"
+    ],
+    "definition": "Hợp đồng mà trong đó hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng.",
+    "source": "Điều 20 khoản 1 điểm a; Điều 36 khoản 2",
+    "category": "hợp_đồng",
+    "id": "C079",
+    "parent": "C078",
+    "keyphrases": [
+      "hợp đồng lao động không xác định thời hạn",
+      "hợp đồng dài hạn",
+      "hợp đồng vô thời hạn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 20,
+        "khoan": 1,
+        "diem": "a"
+      },
+      {
+        "dieu": 36,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng lao động vô hiệu",
+    "aliases": [],
+    "definition": "Là hợp đồng lao động không có giá trị pháp lý do vi phạm quy định của pháp luật lao động hoặc các điều kiện cần thiết để hợp đồng có hiệu lực.",
+    "source": "Điều 49",
+    "category": "hợp_đồng",
+    "id": "C080",
+    "parent": null,
+    "keyphrases": [
+      "hợp đồng lao động vô hiệu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 49,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng lao động xác định thời hạn",
+    "aliases": [
+      "HĐLĐ xác định thời hạn",
+      "hợp đồng có thời hạn"
+    ],
+    "definition": "Hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng.",
+    "source": "Điều 20 khoản 1 điểm b; Điều 36 khoản 2",
+    "category": "hợp_đồng",
+    "id": "C081",
+    "parent": "C078",
+    "keyphrases": [
+      "hợp đồng lao động xác định thời hạn",
+      "hđlđ xác định thời hạn",
+      "hợp đồng có thời hạn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 20,
+        "khoan": 1,
+        "diem": "b"
+      },
+      {
+        "dieu": 36,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng thử việc",
+    "aliases": [],
+    "definition": "Là hợp đồng lao động được ký kết giữa người sử dụng lao động và người lao động nhằm xác định thời gian thử việc và các điều kiện làm việc trong thời gian thử việc.",
+    "source": "Điều 24 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C082",
+    "parent": null,
+    "keyphrases": [
+      "hợp đồng thử việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 24,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hợp đồng đào tạo nghề",
+    "aliases": [
+      "hợp đồng đào tạo",
+      "hợp đồng đào tạo lao động"
+    ],
+    "definition": "Là thỏa thuận giữa bên sử dụng lao động và bên học viên về việc đào tạo nghề nhằm nâng cao kỹ năng nghề cho người lao động.",
+    "source": "Điều 62 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C083",
+    "parent": null,
+    "keyphrases": [
+      "hợp đồng đào tạo nghề",
+      "hợp đồng đào tạo",
+      "hợp đồng đào tạo lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "khiếu nại",
+    "aliases": [
+      "đơn khiếu nại"
+    ],
+    "definition": "Là yêu cầu của cá nhân hoặc tổ chức đối với cơ quan, tổ chức có thẩm quyền về việc giải quyết quyền lợi hợp pháp của mình trong lĩnh vực lao động.",
+    "source": "Điều 212 khoản 5",
+    "category": "khác",
+    "id": "C084",
+    "parent": null,
+    "keyphrases": [
+      "khiếu nại",
+      "đơn khiếu nại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Khiếu nại về kỷ luật lao động",
+    "aliases": [
+      "phản đối kỷ luật"
+    ],
+    "definition": "Là yêu cầu của người lao động hoặc người sử dụng lao động đối với quyết định xử lý kỷ luật lao động mà họ cho là không đúng hoặc không hợp pháp.",
+    "source": "Điều 131",
+    "category": "tranh_chấp",
+    "id": "C085",
+    "parent": null,
+    "keyphrases": [
+      "khiếu nại về kỷ luật lao động",
+      "phản đối kỷ luật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 131,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Khiếu nại, tố cáo về lao động",
+    "aliases": [
+      "đơn tố cáo"
+    ],
+    "definition": "Là hành vi thông báo hoặc yêu cầu cơ quan có thẩm quyền xem xét, giải quyết các hành vi vi phạm pháp luật lao động.",
+    "source": "Điều 214",
+    "category": "khác",
+    "id": "C086",
+    "parent": null,
+    "keyphrases": [
+      "khiếu nại, tố cáo về lao động",
+      "đơn tố cáo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 214,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "khung trình độ kỹ năng nghề quốc gia",
+    "aliases": [],
+    "definition": "Là hệ thống phân loại và tiêu chuẩn hóa các trình độ kỹ năng nghề nhằm phục vụ cho việc đào tạo, đánh giá và cấp chứng chỉ cho người lao động.",
+    "source": "Điều 212 khoản 2",
+    "category": "khác",
+    "id": "C087",
+    "parent": null,
+    "keyphrases": [
+      "khung trình độ kỹ năng nghề quốc gia"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "khung trình độ quốc gia Việt Nam",
+    "aliases": [],
+    "definition": "Là hệ thống phân loại các trình độ đào tạo, giáo dục nhằm đảm bảo chất lượng và phù hợp với nhu cầu phát triển kinh tế - xã hội.",
+    "source": "Điều 212 khoản 2",
+    "category": "khác",
+    "id": "C088",
+    "parent": null,
+    "keyphrases": [
+      "khung trình độ quốc gia việt nam"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Khả năng lao động",
+    "aliases": [],
+    "definition": "Là năng lực của người lao động trong việc thực hiện công việc, bao gồm sức khỏe, kỹ năng, trình độ học vấn và kinh nghiệm làm việc.",
+    "source": "Điều 169 khoản 3",
+    "category": "khác",
+    "id": "C089",
+    "parent": null,
+    "keyphrases": [
+      "khả năng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Khấu trừ tiền lương",
+    "aliases": [
+      "trừ lương",
+      "giảm lương"
+    ],
+    "definition": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại.",
+    "source": "Điều 102 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C090",
+    "parent": null,
+    "keyphrases": [
+      "khấu trừ tiền lương",
+      "trừ lương",
+      "giảm lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 102,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Khủng hoảng hoặc suy thoái kinh tế",
+    "aliases": [],
+    "definition": "Là tình trạng giảm sút nghiêm trọng trong hoạt động kinh tế, dẫn đến thất nghiệp tăng cao và ảnh hưởng đến quyền lợi của người lao động.",
+    "source": "Điều 42 khoản 2",
+    "category": "khác",
+    "id": "C091",
+    "parent": null,
+    "keyphrases": [
+      "khủng hoảng hoặc suy thoái kinh tế"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 42,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là những hiểu biết và khả năng cần thiết để thực hiện các biện pháp bảo đảm an toàn và vệ sinh trong môi trường làm việc.",
+    "source": "Điều 134",
+    "category": "khác",
+    "id": "C092",
+    "parent": null,
+    "keyphrases": [
+      "kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 134,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Kết thúc thời gian thử việc",
+    "aliases": [],
+    "definition": "Là thời điểm mà người lao động hoàn thành thời gian thử việc theo thỏa thuận trong hợp đồng lao động.",
+    "source": "Điều 27",
+    "category": "hợp_đồng",
+    "id": "C093",
+    "parent": null,
+    "keyphrases": [
+      "kết thúc thời gian thử việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 27,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Kỷ luật lao động",
+    "aliases": [],
+    "definition": "Những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.",
+    "source": "Điều 6 khoản 1a; Điều 57; Điều 117; Điều 188; Điều 32",
+    "category": "kỷ_luật",
+    "id": "C094",
+    "parent": null,
+    "keyphrases": [
+      "kỷ luật lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 57,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 117,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C166"
+    ]
+  },
+  {
+    "name": "Kỹ năng nghề",
+    "aliases": [],
+    "definition": "Là khả năng thực hiện các công việc cụ thể trong nghề nghiệp, bao gồm cả kỹ năng chuyên môn và kỹ năng mềm cần thiết cho công việc.",
+    "source": "Chương IV; Điều 59 khoản 1",
+    "category": "khác",
+    "id": "C095",
+    "parent": null,
+    "keyphrases": [
+      "kỹ năng nghề"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 59,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Lao động chưa thành niên",
+    "aliases": [],
+    "definition": "Người lao động chưa đủ 18 tuổi.",
+    "source": "Điều 143 khoản 1",
+    "category": "chủ_thể",
+    "id": "C096",
+    "parent": "C130",
+    "keyphrases": [
+      "lao động chưa thành niên"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 143,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "lao động nam",
+    "aliases": [],
+    "definition": "Là người lao động là nam giới, tham gia vào các hoạt động lao động theo quy định của pháp luật.",
+    "source": "Điều 135 khoản 1",
+    "category": "chủ_thể",
+    "id": "C097",
+    "parent": null,
+    "keyphrases": [
+      "lao động nam"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "lao động nữ",
+    "aliases": [
+      "NLĐ nữ"
+    ],
+    "definition": "Là người lao động là nữ giới, tham gia vào các hoạt động lao động theo quy định của pháp luật.",
+    "source": "Điều 135 khoản 1",
+    "category": "chủ_thể",
+    "id": "C098",
+    "parent": "C130",
+    "keyphrases": [
+      "lao động nữ",
+      "nlđ nữ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C301"
+    ]
+  },
+  {
+    "name": "Liên minh Hợp tác xã Việt Nam",
+    "aliases": [],
+    "definition": "Là tổ chức đại diện cho các hợp tác xã, có nhiệm vụ bảo vệ quyền lợi hợp pháp của các hợp tác xã và hỗ trợ phát triển kinh tế tập thể.",
+    "source": "Điều 7 khoản 4",
+    "category": "cơ_quan",
+    "id": "C099",
+    "parent": null,
+    "keyphrases": [
+      "liên minh hợp tác xã việt nam"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 7,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Luật Bảo hiểm xã hội",
+    "aliases": [],
+    "definition": "Là hệ thống quy định pháp luật nhằm đảm bảo quyền lợi về bảo hiểm xã hội cho người lao động, bao gồm bảo hiểm hưu trí, bảo hiểm thất nghiệp và bảo hiểm y tế.",
+    "source": "Điều 219",
+    "category": "khác",
+    "id": "C100",
+    "parent": null,
+    "keyphrases": [
+      "luật bảo hiểm xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 219,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Làm thêm giờ",
+    "aliases": [],
+    "definition": "Khoảng thời gian làm việc ngoài thời giờ làm việc bình thường.",
+    "source": "Điều 67 khoản 2; Điều 107 khoản 1",
+    "category": "khác",
+    "id": "C101",
+    "parent": null,
+    "keyphrases": [
+      "làm thêm giờ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 107,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Làm việc không trọn thời gian",
+    "aliases": [],
+    "definition": "Làm việc không trọn thời gian là hình thức làm việc mà người lao động thực hiện công việc trong thời gian ngắn hơn so với thời gian làm việc chuẩn theo quy định của pháp luật lao động.",
+    "source": "Điều 32",
+    "category": "thời_giờ",
+    "id": "C102",
+    "parent": null,
+    "keyphrases": [
+      "làm việc không trọn thời gian"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Lương hưu",
+    "aliases": [],
+    "definition": "Lương hưu là khoản tiền mà người lao động được nhận khi nghỉ hưu, được tính dựa trên mức đóng bảo hiểm xã hội trong suốt thời gian làm việc.",
+    "source": "Điều 219",
+    "category": "lương_phúc_lợi",
+    "id": "C103",
+    "parent": null,
+    "keyphrases": [
+      "lương hưu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 219,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "lớp mẫu giáo",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 135 khoản 5",
+    "category": "khác",
+    "id": "C104",
+    "parent": null,
+    "keyphrases": [
+      "lớp mẫu giáo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Lực lượng Quân đội nhân dân",
+    "aliases": [
+      "Quân đội"
+    ],
+    "definition": "Lực lượng Quân đội nhân dân là tổ chức quân sự của Nhà nước Việt Nam, có nhiệm vụ bảo vệ Tổ quốc và thực hiện các nhiệm vụ quốc phòng, an ninh.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C105",
+    "parent": null,
+    "keyphrases": [
+      "lực lượng quân đội nhân dân",
+      "quân đội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Mất trật tự, an toàn công cộng",
+    "aliases": [],
+    "definition": "Mất trật tự, an toàn công cộng là tình trạng xảy ra các hành vi vi phạm pháp luật gây ảnh hưởng đến sự ổn định và an toàn trong xã hội, có thể tác động đến môi trường làm việc.",
+    "source": "Điều 217",
+    "category": "khác",
+    "id": "C106",
+    "parent": null,
+    "keyphrases": [
+      "mất trật tự, an toàn công cộng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động",
+    "aliases": [],
+    "definition": "Mối quan hệ này là sự tương tác giữa người sử dụng lao động và tổ chức đại diện người lao động nhằm bảo vệ quyền và lợi ích hợp pháp của người lao động.",
+    "source": "Điều 67 khoản 5",
+    "category": "khác",
+    "id": "C107",
+    "parent": null,
+    "keyphrases": [
+      "mối quan hệ giữa người sử dụng lao động và tổ chức đại diện người lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Mức lao động",
+    "aliases": [
+      "cường độ lao động"
+    ],
+    "definition": "Mức lao động là tiêu chuẩn hoặc yêu cầu về sản lượng, chất lượng công việc mà người lao động cần đạt được trong quá trình làm việc.",
+    "source": "Điều 67 khoản 2",
+    "category": "khác",
+    "id": "C108",
+    "parent": null,
+    "keyphrases": [
+      "mức lao động",
+      "cường độ lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Mức lương tối thiểu",
+    "aliases": [
+      "lương cơ bản"
+    ],
+    "definition": "Mức lương thấp nhất được trả cho người lao động làm công việc giản đơn nhất trong điều kiện lao động bình thường.",
+    "source": "Điều 91 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C109",
+    "parent": null,
+    "keyphrases": [
+      "mức lương tối thiểu",
+      "lương cơ bản"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 91,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghĩa vụ cung cấp tài liệu",
+    "aliases": [],
+    "definition": "Nghĩa vụ của các bên trong giải quyết tranh chấp lao động để chứng minh cho yêu cầu của mình.",
+    "source": "Điều 182 khoản 2a",
+    "category": "nghĩa_vụ",
+    "id": "C110",
+    "parent": null,
+    "keyphrases": [
+      "nghĩa vụ cung cấp tài liệu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 182,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghĩa vụ của người sử dụng lao động",
+    "aliases": [],
+    "definition": "Nghĩa vụ của người sử dụng lao động là trách nhiệm của họ trong việc đảm bảo quyền lợi, điều kiện làm việc và an toàn cho người lao động.",
+    "source": "Điều 177 khoản 1",
+    "category": "khác",
+    "id": "C111",
+    "parent": null,
+    "keyphrases": [
+      "nghĩa vụ của người sử dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 177,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghề đào tạo",
+    "aliases": [],
+    "definition": "Nghề đào tạo là lĩnh vực hoặc ngành nghề mà người lao động được đào tạo để có kiến thức và kỹ năng phục vụ cho công việc trong tương lai.",
+    "source": "Điều 62 khoản 2a",
+    "category": "khác",
+    "id": "C112",
+    "parent": null,
+    "keyphrases": [
+      "nghề đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+    "aliases": [
+      "nghề độc hại"
+    ],
+    "definition": "",
+    "source": "Điều 142 khoản 1",
+    "category": "khác",
+    "id": "C113",
+    "parent": null,
+    "keyphrases": [
+      "nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+      "nghề độc hại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 142,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm",
+    "aliases": [],
+    "definition": "Nghề, công việc này là những loại hình lao động có điều kiện làm việc khắc nghiệt, có thể gây tổn hại nghiêm trọng đến sức khỏe và tính mạng của người lao động.",
+    "source": "Điều 169 khoản 3",
+    "category": "khác",
+    "id": "C114",
+    "parent": null,
+    "keyphrases": [
+      "nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ chuyển ca",
+    "aliases": [],
+    "definition": "Thời gian nghỉ trước khi chuyển sang ca làm việc khác.",
+    "source": "Điều 110",
+    "category": "thời_giờ",
+    "id": "C115",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ chuyển ca"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 110,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ giữa ca",
+    "aliases": [],
+    "definition": "Nghỉ giữa ca là thời gian nghỉ ngơi trong quá trình làm việc, nhằm giúp người lao động phục hồi sức khỏe và tăng cường hiệu suất làm việc.",
+    "source": "Điều 67 khoản 2",
+    "category": "khác",
+    "id": "C116",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ giữa ca"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ hằng năm",
+    "aliases": [],
+    "definition": "Thời gian nghỉ hưởng nguyên lương theo hợp đồng lao động.",
+    "source": "Điều 67 khoản 7; Điều 113",
+    "category": "khác",
+    "id": "C117",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ hằng năm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 7,
+        "diem": null
+      },
+      {
+        "dieu": 113,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ hằng tuần",
+    "aliases": [],
+    "definition": "Thời gian nghỉ ít nhất 24 giờ liên tục mỗi tuần.",
+    "source": "Điều 111 khoản 1",
+    "category": "thời_giờ",
+    "id": "C118",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ hằng tuần"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 111,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ không hưởng lương",
+    "aliases": [],
+    "definition": "Thời gian nghỉ việc mà không hưởng lương trong một số trường hợp.",
+    "source": "Điều 115 khoản 2",
+    "category": "thời_giờ",
+    "id": "C119",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ không hưởng lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 115,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ lễ, tết",
+    "aliases": [],
+    "definition": "Thời gian nghỉ làm việc, hưởng nguyên lương trong những ngày lễ, tết.",
+    "source": "Điều 112",
+    "category": "thời_giờ",
+    "id": "C120",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ lễ, tết"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 112,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ trong giờ làm việc",
+    "aliases": [],
+    "definition": "Thời gian nghỉ giữa giờ cho người lao động làm việc từ 06 giờ trở lên trong một ngày.",
+    "source": "Điều 109",
+    "category": "thời_giờ",
+    "id": "C121",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ trong giờ làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 109,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghỉ việc riêng",
+    "aliases": [],
+    "definition": "Thời gian nghỉ việc mà vẫn hưởng nguyên lương trong một số trường hợp.",
+    "source": "Điều 115 khoản 1",
+    "category": "thời_giờ",
+    "id": "C122",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ việc riêng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 115,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nguyên tắc giao kết hợp đồng lao động",
+    "aliases": [],
+    "definition": "Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực.",
+    "source": "Điều 15 khoản 1",
+    "category": "khác",
+    "id": "C123",
+    "parent": null,
+    "keyphrases": [
+      "nguyên tắc giao kết hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 15,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nguyên tắc trả lương",
+    "aliases": [],
+    "definition": "Người sử dụng lao động phải trả lương trực tiếp, đầy đủ, đúng hạn cho người lao động.",
+    "source": "Điều 94 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C124",
+    "parent": null,
+    "keyphrases": [
+      "nguyên tắc trả lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 94,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "nguồn nhân lực",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 2",
+    "category": "khác",
+    "id": "C125",
+    "parent": null,
+    "keyphrases": [
+      "nguồn nhân lực"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "ngày có hiệu lực",
+    "aliases": [
+      "ngày bắt đầu"
+    ],
+    "definition": "",
+    "source": "Điều 78 khoản 1",
+    "category": "thời_giờ",
+    "id": "C126",
+    "parent": null,
+    "keyphrases": [
+      "ngày có hiệu lực",
+      "ngày bắt đầu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 78,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người có thẩm quyền xử lý kỷ luật lao động",
+    "aliases": [
+      "người xử lý kỷ luật",
+      "người có quyền xử lý"
+    ],
+    "definition": "Người có thẩm quyền xử lý kỷ luật lao động là cá nhân hoặc tổ chức được pháp luật quy định có quyền quyết định các biện pháp kỷ luật đối với người lao động vi phạm nội quy, quy chế của đơn vị.",
+    "source": "Điều 118 khoản 2i",
+    "category": "khác",
+    "id": "C127",
+    "parent": null,
+    "keyphrases": [
+      "người có thẩm quyền xử lý kỷ luật lao động",
+      "người xử lý kỷ luật",
+      "người có quyền xử lý"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "người giúp việc gia đình",
+    "aliases": [],
+    "definition": "Người lao động làm công việc trong gia đình của một hoặc nhiều hộ gia đình.",
+    "source": "Điều 161; Điều 188",
+    "category": "chủ_thể",
+    "id": "C128",
+    "parent": null,
+    "keyphrases": [
+      "người giúp việc gia đình"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 161,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "người khuyết tật",
+    "aliases": [
+      "người tàn tật"
+    ],
+    "definition": "Người có khuyết tật ảnh hưởng đến khả năng lao động.",
+    "source": "Điều 158",
+    "category": "chủ_thể",
+    "id": "C129",
+    "parent": null,
+    "keyphrases": [
+      "người khuyết tật",
+      "người tàn tật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 158,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người lao động",
+    "aliases": [
+      "NLĐ"
+    ],
+    "definition": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.",
+    "source": "Điều 3 khoản 1; Điều 10 khoản 1; Điều 13; Điều 24 khoản 1; Điều 36 khoản 1; Điều 47; Điều 59 khoản 1; Điều 63; Điều 76 khoản 1; Điều 105; Điều 132; Điều 158; Điều 168 khoản 1; Điều 170 khoản 1; Điều 212 khoản 2; Điều 218",
+    "category": "chủ_thể",
+    "id": "C130",
+    "parent": null,
+    "keyphrases": [
+      "người lao động",
+      "nlđ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 10,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 13,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 24,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 36,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 59,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 63,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 76,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 105,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 132,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 158,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 170,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 212,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 218,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C096",
+      "C098",
+      "C131",
+      "C132"
+    ]
+  },
+  {
+    "name": "Người lao động cao tuổi",
+    "aliases": [],
+    "definition": "Người tiếp tục lao động sau độ tuổi theo quy định.",
+    "source": "Điều 148 khoản 1",
+    "category": "chủ_thể",
+    "id": "C131",
+    "parent": "C130",
+    "keyphrases": [
+      "người lao động cao tuổi"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 148,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người lao động nước ngoài",
+    "aliases": [],
+    "definition": "Người có quốc tịch nước ngoài làm việc tại Việt Nam.",
+    "source": "Điều 151 khoản 1",
+    "category": "chủ_thể",
+    "id": "C132",
+    "parent": "C130",
+    "keyphrases": [
+      "người lao động nước ngoài"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 151,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người lao động thuê lại",
+    "aliases": [],
+    "definition": "Là người lao động được một doanh nghiệp cho thuê lại để làm việc tại doanh nghiệp khác, theo hợp đồng cho thuê lao động.",
+    "source": "Điều 188",
+    "category": "chủ_thể",
+    "id": "C133",
+    "parent": null,
+    "keyphrases": [
+      "người lao động thuê lại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người làm việc không có quan hệ lao động",
+    "aliases": [],
+    "definition": "Là người thực hiện công việc nhưng không có hợp đồng lao động hoặc không thuộc đối tượng điều chỉnh của Bộ luật Lao động.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C134",
+    "parent": null,
+    "keyphrases": [
+      "người làm việc không có quan hệ lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Người sử dụng lao động",
+    "aliases": [],
+    "definition": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận.",
+    "source": "Điều 3 khoản 2; Điều 10 khoản 1; Điều 13; Điều 24 khoản 1; Điều 36 khoản 1; Điều 47; Điều 60 khoản 1; Điều 63; Điều 105; Điều 132; Điều 135 khoản 1; Điều 144 khoản 2; Điều 159; Điều 168 khoản 1; Điều 188; Điều 218",
+    "category": "chủ_thể",
+    "id": "C135",
+    "parent": null,
+    "keyphrases": [
+      "người sử dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 10,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 13,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 24,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 36,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 60,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 63,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 105,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 132,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 135,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 144,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 159,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 168,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 218,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nhà nước",
+    "aliases": [],
+    "definition": "Là tổ chức quyền lực chính trị cao nhất đại diện cho lợi ích của nhân dân, có trách nhiệm quản lý và điều hành các hoạt động lao động, việc làm trong xã hội.",
+    "source": "Điều 59 khoản 2",
+    "category": "chủ_thể",
+    "id": "C136",
+    "parent": null,
+    "keyphrases": [
+      "nhà nước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 59,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "nhà trẻ",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 135 khoản 5",
+    "category": "khác",
+    "id": "C137",
+    "parent": null,
+    "keyphrases": [
+      "nhà trẻ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nhận lại người lao động",
+    "aliases": [
+      "đưa người trở lại làm việc"
+    ],
+    "definition": "Là hành động của người sử dụng lao động trong việc tiếp nhận lại người lao động đã bị tạm hoãn hợp đồng lao động hoặc đã nghỉ việc.",
+    "source": "Điều 31",
+    "category": "hợp_đồng",
+    "id": "C138",
+    "parent": null,
+    "keyphrases": [
+      "nhận lại người lao động",
+      "đưa người trở lại làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 31,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nâng lương",
+    "aliases": [
+      "tăng lương",
+      "điều chỉnh lương"
+    ],
+    "definition": "Là việc điều chỉnh tăng mức lương của người lao động theo quy định của pháp luật và chính sách của người sử dụng lao động.",
+    "source": "Điều 67 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C139",
+    "parent": null,
+    "keyphrases": [
+      "nâng lương",
+      "tăng lương",
+      "điều chỉnh lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nơi sử dụng lao động không được đình công",
+    "aliases": [
+      "địa điểm không đình công"
+    ],
+    "definition": "Là các cơ sở, địa điểm mà người lao động không có quyền thực hiện hành vi đình công theo quy định của pháp luật.",
+    "source": "Điều 209",
+    "category": "khác",
+    "id": "C140",
+    "parent": null,
+    "keyphrases": [
+      "nơi sử dụng lao động không được đình công",
+      "địa điểm không đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 209,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nội quy lao động",
+    "aliases": [],
+    "definition": "Văn bản quy định các nội dung chủ yếu về thời giờ làm việc, trật tự tại nơi làm việc, an toàn, vệ sinh lao động, và các vấn đề khác liên quan đến kỷ luật lao động.",
+    "source": "Điều 6 khoản 2b; Điều 57; Điều 67 khoản 4; Điều 107 khoản 1; Điều 118; Điều 193",
+    "category": "khác",
+    "id": "C141",
+    "parent": null,
+    "keyphrases": [
+      "nội quy lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 6,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 57,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 67,
+        "khoan": 4,
+        "diem": null
+      },
+      {
+        "dieu": 107,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 118,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 193,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là các quy định bắt buộc nhằm đảm bảo an toàn và vệ sinh lao động tại nơi làm việc, bảo vệ sức khỏe và tính mạng của người lao động.",
+    "source": "Điều 134",
+    "category": "khác",
+    "id": "C142",
+    "parent": null,
+    "keyphrases": [
+      "nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 134,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phân biệt đối xử trong lao động",
+    "aliases": [],
+    "definition": "Hành vi phân biệt, loại trừ hoặc ưu tiên dựa trên nhiều yếu tố khác nhau có tác động làm ảnh hưởng đến bình đẳng về cơ hội việc làm hoặc nghề nghiệp.",
+    "source": "Điều 3 khoản 8",
+    "category": "vi phạm",
+    "id": "C143",
+    "parent": null,
+    "keyphrases": [
+      "phân biệt đối xử trong lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 8,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phòng Thương mại và Công nghiệp Việt Nam",
+    "aliases": [],
+    "definition": "Là cơ quan đại diện cho cộng đồng doanh nghiệp, có chức năng hỗ trợ và bảo vệ quyền lợi hợp pháp của doanh nghiệp trong lĩnh vực lao động.",
+    "source": "Điều 7 khoản 4",
+    "category": "cơ_quan",
+    "id": "C144",
+    "parent": null,
+    "keyphrases": [
+      "phòng thương mại và công nghiệp việt nam"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 7,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc",
+    "aliases": [],
+    "definition": "Là các biện pháp và quy định nhằm ngăn chặn, xử lý hành vi bạo lực và quấy rối tình dục đối với người lao động tại nơi làm việc.",
+    "source": "Điều 67 khoản 7",
+    "category": "khác",
+    "id": "C145",
+    "parent": null,
+    "keyphrases": [
+      "phòng, chống bạo lực và quấy rối tình dục tại nơi làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 7,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phòng, chống quấy rối tình dục",
+    "aliases": [],
+    "definition": "Là các hoạt động và chính sách nhằm ngăn chặn và xử lý các hành vi quấy rối tình dục trong môi trường làm việc.",
+    "source": "Điều 118 khoản 2d",
+    "category": "khác",
+    "id": "C146",
+    "parent": null,
+    "keyphrases": [
+      "phòng, chống quấy rối tình dục"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "phúc lợi về vật chất và tinh thần",
+    "aliases": [
+      "chế độ phúc lợi"
+    ],
+    "definition": "",
+    "source": "Điều 135 khoản 3",
+    "category": "lương_phúc_lợi",
+    "id": "C147",
+    "parent": null,
+    "keyphrases": [
+      "phúc lợi về vật chất và tinh thần",
+      "chế độ phúc lợi"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 135,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phương tiện hoạt động của tổ chức đại diện người lao động",
+    "aliases": [
+      "công cụ đại diện"
+    ],
+    "definition": "Là các công cụ, thiết bị và nguồn lực cần thiết để tổ chức đại diện người lao động thực hiện chức năng, nhiệm vụ của mình.",
+    "source": "Điều 67 khoản 5",
+    "category": "khác",
+    "id": "C148",
+    "parent": null,
+    "keyphrases": [
+      "phương tiện hoạt động của tổ chức đại diện người lao động",
+      "công cụ đại diện"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phương án sử dụng lao động",
+    "aliases": [],
+    "definition": "Là kế hoạch chi tiết về việc bố trí, sử dụng và quản lý nguồn lao động trong doanh nghiệp.",
+    "source": "Điều 44",
+    "category": "khác",
+    "id": "C149",
+    "parent": null,
+    "keyphrases": [
+      "phương án sử dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 44,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phụ lục hợp đồng lao động",
+    "aliases": [
+      "phụ lục HĐLĐ"
+    ],
+    "definition": "Bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động.",
+    "source": "Điều 22 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C150",
+    "parent": null,
+    "keyphrases": [
+      "phụ lục hợp đồng lao động",
+      "phụ lục hđlđ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 22,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quan hệ lao động",
+    "aliases": [],
+    "definition": "Quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền.",
+    "source": "Điều 3 khoản 5",
+    "category": "khác",
+    "id": "C151",
+    "parent": null,
+    "keyphrases": [
+      "quan hệ lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quy chế",
+    "aliases": [
+      "chế độ"
+    ],
+    "definition": "Là văn bản quy định các nguyên tắc, quy tắc và quy định cụ thể trong tổ chức và hoạt động của doanh nghiệp hoặc tổ chức.",
+    "source": "Điều 67 khoản 4",
+    "category": "khác",
+    "id": "C152",
+    "parent": null,
+    "keyphrases": [
+      "quy chế",
+      "chế độ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyết định giải quyết tranh chấp",
+    "aliases": [
+      "quyết định xử lý"
+    ],
+    "definition": "Là văn bản của cơ quan có thẩm quyền đưa ra để giải quyết tranh chấp lao động giữa người lao động và người sử dụng lao động, theo quy định tại Điều 197 khoản 3 Bộ luật Lao động 2019.",
+    "source": "Điều 197 khoản 3",
+    "category": "khác",
+    "id": "C153",
+    "parent": null,
+    "keyphrases": [
+      "quyết định giải quyết tranh chấp",
+      "quyết định xử lý"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 197,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyết định hoãn, ngừng đình công",
+    "aliases": [],
+    "definition": "Là quyết định của cơ quan nhà nước có thẩm quyền về việc tạm dừng hoặc ngừng hoạt động đình công nhằm bảo đảm trật tự, an toàn xã hội, theo quy định tại Điều 210 Bộ luật Lao động 2019.",
+    "source": "Điều 210",
+    "category": "khác",
+    "id": "C154",
+    "parent": null,
+    "keyphrases": [
+      "quyết định hoãn, ngừng đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 210,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyết định đình công",
+    "aliases": [],
+    "definition": "Là văn bản thông báo của tổ chức đại diện người lao động về việc tổ chức đình công nhằm bảo vệ quyền lợi hợp pháp của người lao động, theo quy định tại Điều 202 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 202 khoản 1",
+    "category": "khác",
+    "id": "C155",
+    "parent": null,
+    "keyphrases": [
+      "quyết định đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 202,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền của thanh tra lao động",
+    "aliases": [],
+    "definition": "Là quyền của thanh tra lao động trong việc kiểm tra, giám sát việc thực hiện pháp luật lao động tại nơi làm việc, theo quy định tại Điều 216 Bộ luật Lao động 2019.",
+    "source": "Điều 216",
+    "category": "khác",
+    "id": "C156",
+    "parent": null,
+    "keyphrases": [
+      "quyền của thanh tra lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 216,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "quyền lợi của người lao động",
+    "aliases": [],
+    "definition": "Là những lợi ích hợp pháp mà người lao động được hưởng từ hợp đồng lao động, thỏa ước lao động tập thể và quy định của pháp luật, theo quy định tại Điều 80 khoản 2 Bộ luật Lao động 2019.",
+    "source": "Điều 80 khoản 2",
+    "category": "lương_phúc_lợi",
+    "id": "C157",
+    "parent": null,
+    "keyphrases": [
+      "quyền lợi của người lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 80,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền lợi hợp pháp",
+    "aliases": [],
+    "definition": "Là những quyền lợi mà người lao động được pháp luật công nhận và bảo vệ, bao gồm lương, thưởng, phúc lợi và các quyền lợi khác theo quy định tại Điều 174 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 174 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C158",
+    "parent": null,
+    "keyphrases": [
+      "quyền lợi hợp pháp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 174,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền thành lập, gia nhập và tham gia hoạt động",
+    "aliases": [],
+    "definition": "Là quyền của người lao động được tự do thành lập, gia nhập và tham gia các tổ chức đại diện cho quyền lợi của mình, theo quy định tại Điều 170 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 170 khoản 1",
+    "category": "khác",
+    "id": "C159",
+    "parent": null,
+    "keyphrases": [
+      "quyền thành lập, gia nhập và tham gia hoạt động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 170,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền tự định đoạt",
+    "aliases": [],
+    "definition": "Quyền của các bên trong suốt quá trình giải quyết tranh chấp lao động.",
+    "source": "Điều 180 khoản 1",
+    "category": "quyền",
+    "id": "C160",
+    "parent": null,
+    "keyphrases": [
+      "quyền tự định đoạt"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 180,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền và nghĩa vụ",
+    "aliases": [],
+    "definition": "Là các quyền và nghĩa vụ mà người lao động và người sử dụng lao động phải thực hiện theo thỏa thuận trong hợp đồng lao động và quy định của pháp luật, theo quy định tại Điều 56 Bộ luật Lao động 2019.",
+    "source": "Điều 56",
+    "category": "khác",
+    "id": "C161",
+    "parent": null,
+    "keyphrases": [
+      "quyền và nghĩa vụ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 56,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền đình công",
+    "aliases": [],
+    "definition": "Là quyền của người lao động được tổ chức đình công để bảo vệ quyền lợi hợp pháp của mình theo quy định của pháp luật, theo quy định tại Điều 199 và Điều 217 Bộ luật Lao động 2019.",
+    "source": "Điều 199; Điều 217",
+    "category": "khác",
+    "id": "C162",
+    "parent": null,
+    "keyphrases": [
+      "quyền đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 199,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quyền đơn phương chấm dứt hợp đồng lao động",
+    "aliases": [],
+    "definition": "Là quyền của một bên trong hợp đồng lao động được chấm dứt hợp đồng mà không cần sự đồng ý của bên kia, theo quy định tại Điều 35 Bộ luật Lao động 2019.",
+    "source": "Điều 35",
+    "category": "hợp_đồng",
+    "id": "C163",
+    "parent": null,
+    "keyphrases": [
+      "quyền đơn phương chấm dứt hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 35,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "quyền, nghĩa vụ và lợi ích",
+    "aliases": [],
+    "definition": "Là các quyền, nghĩa vụ và lợi ích hợp pháp mà người lao động được hưởng và phải thực hiện theo quy định của pháp luật lao động, theo quy định tại Điều 81 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 81 khoản 1",
+    "category": "khác",
+    "id": "C164",
+    "parent": null,
+    "keyphrases": [
+      "quyền, nghĩa vụ và lợi ích"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 81,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quấy rối tình dục tại nơi làm việc",
+    "aliases": [],
+    "definition": "Hành vi có tính chất tình dục của bất kỳ người nào đối với người khác tại nơi làm việc mà không được người đó mong muốn hoặc chấp nhận.",
+    "source": "Điều 3 khoản 9",
+    "category": "vi phạm",
+    "id": "C165",
+    "parent": null,
+    "keyphrases": [
+      "quấy rối tình dục tại nơi làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 9,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Sa thải",
+    "aliases": [],
+    "definition": "Là hành vi chấm dứt hợp đồng lao động của người sử dụng lao động đối với người lao động do vi phạm nghiêm trọng nghĩa vụ lao động, theo quy định tại Điều 188 Bộ luật Lao động 2019.",
+    "source": "Điều 188",
+    "category": "kỷ_luật",
+    "id": "C166",
+    "parent": "C094",
+    "keyphrases": [
+      "sa thải"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Sổ quản lý lao động",
+    "aliases": [],
+    "definition": "Bản giấy hoặc bản điện tử dùng để quản lý lao động.",
+    "source": "Điều 12 khoản 1",
+    "category": "khác",
+    "id": "C167",
+    "parent": null,
+    "keyphrases": [
+      "sổ quản lý lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Sửa đổi, bổ sung hợp đồng lao động",
+    "aliases": [],
+    "definition": "Là việc thay đổi một hoặc một số điều khoản trong hợp đồng lao động đã ký kết giữa người lao động và người sử dụng lao động, theo quy định tại Điều 33 Bộ luật Lao động 2019.",
+    "source": "Điều 33",
+    "category": "hợp_đồng",
+    "id": "C168",
+    "parent": null,
+    "keyphrases": [
+      "sửa đổi, bổ sung hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 33,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "sửa đổi, bổ sung thỏa ước lao động tập thể",
+    "aliases": [
+      "điều chỉnh thỏa ước"
+    ],
+    "definition": "Là việc điều chỉnh nội dung của thỏa ước lao động tập thể đã được ký kết nhằm phù hợp với tình hình thực tế và quy định của pháp luật, theo quy định tại Điều 82 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 82 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C169",
+    "parent": null,
+    "keyphrases": [
+      "sửa đổi, bổ sung thỏa ước lao động tập thể",
+      "điều chỉnh thỏa ước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 82,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thai sản",
+    "aliases": [],
+    "definition": "Là thời gian nghỉ của người lao động nữ trước và sau khi sinh con, được hưởng chế độ bảo hiểm xã hội theo quy định của pháp luật, theo quy định tại Điều 137 khoản 1 Bộ luật Lao động 2019.",
+    "source": "Điều 137 khoản 1",
+    "category": "khác",
+    "id": "C170",
+    "parent": null,
+    "keyphrases": [
+      "thai sản"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 137,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thang lương",
+    "aliases": [],
+    "definition": "Cơ sở để tuyển dụng, sử dụng lao động, thỏa thuận mức lương theo công việc hoặc chức danh ghi trong hợp đồng lao động.",
+    "source": "Điều 93 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C171",
+    "parent": null,
+    "keyphrases": [
+      "thang lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 93,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thanh tra lao động",
+    "aliases": [],
+    "definition": "Là cơ quan nhà nước có thẩm quyền thực hiện việc kiểm tra, giám sát việc chấp hành pháp luật lao động tại các doanh nghiệp và tổ chức.",
+    "source": "Điều 214",
+    "category": "khác",
+    "id": "C172",
+    "parent": null,
+    "keyphrases": [
+      "thanh tra lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 214,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thành viên ban lãnh đạo",
+    "aliases": [],
+    "definition": "Là người được bổ nhiệm hoặc bầu chọn vào ban lãnh đạo của doanh nghiệp, có trách nhiệm quản lý và điều hành hoạt động của doanh nghiệp theo quy định của pháp luật.",
+    "source": "Điều 173 khoản 1",
+    "category": "chủ_thể",
+    "id": "C173",
+    "parent": null,
+    "keyphrases": [
+      "thành viên ban lãnh đạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 173,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thông báo quyết định đóng cửa tạm thời nơi làm việc",
+    "aliases": [],
+    "definition": "Là văn bản thông báo của người sử dụng lao động về việc tạm ngừng hoạt động của nơi làm việc, nhằm đảm bảo quyền lợi và an toàn cho người lao động.",
+    "source": "Điều 205",
+    "category": "thủ_tục",
+    "id": "C174",
+    "parent": null,
+    "keyphrases": [
+      "thông báo quyết định đóng cửa tạm thời nơi làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 205,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thương lượng tập thể",
+    "aliases": [],
+    "definition": "Việc đàm phán, thỏa thuận giữa một bên là một hoặc nhiều tổ chức đại diện người lao động với một bên là một hoặc nhiều người sử dụng lao động.",
+    "source": "Điều 65",
+    "category": "hợp_đồng",
+    "id": "C175",
+    "parent": null,
+    "keyphrases": [
+      "thương lượng tập thể"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 65,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thưởng",
+    "aliases": [],
+    "definition": "Số tiền hoặc tài sản hoặc bằng các hình thức khác mà người sử dụng lao động thưởng cho người lao động.",
+    "source": "Điều 67 khoản 1; Điều 104 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C176",
+    "parent": null,
+    "keyphrases": [
+      "thưởng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 104,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thẩm quyền thanh tra chuyên ngành về lao động",
+    "aliases": [],
+    "definition": "Là quyền hạn của cơ quan thanh tra lao động trong việc kiểm tra, xử lý vi phạm pháp luật lao động tại các doanh nghiệp và tổ chức.",
+    "source": "Điều 215",
+    "category": "khác",
+    "id": "C177",
+    "parent": null,
+    "keyphrases": [
+      "thẩm quyền thanh tra chuyên ngành về lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 215,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thỏa ước lao động tập thể",
+    "aliases": [
+      "TƯLĐTT"
+    ],
+    "definition": "Thỏa thuận đạt được thông qua thương lượng tập thể và được các bên ký kết bằng văn bản.",
+    "source": "Điều 5 khoản 2a; Điều 51; Điều 75 khoản 1; Điều 76 khoản 1; Điều 107 khoản 1; Điều 193; Điều 196 khoản 2; Điều 220",
+    "category": "hợp_đồng",
+    "id": "C178",
+    "parent": null,
+    "keyphrases": [
+      "thỏa ước lao động tập thể",
+      "tưlđtt"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 5,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 51,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 75,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 76,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 107,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 193,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 196,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thỏa ước lao động tập thể có nhiều doanh nghiệp",
+    "aliases": [],
+    "definition": "Là thỏa thuận giữa tổ chức đại diện người lao động và các doanh nghiệp khác nhau, quy định các điều kiện làm việc, quyền lợi và nghĩa vụ của các bên.",
+    "source": "Điều 75 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C179",
+    "parent": null,
+    "keyphrases": [
+      "thỏa ước lao động tập thể có nhiều doanh nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 75,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thỏa ước lao động tập thể doanh nghiệp",
+    "aliases": [],
+    "definition": "Là thỏa thuận giữa tổ chức đại diện người lao động và người sử dụng lao động trong cùng một doanh nghiệp, quy định các điều kiện làm việc và quyền lợi của người lao động.",
+    "source": "Điều 75 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C180",
+    "parent": null,
+    "keyphrases": [
+      "thỏa ước lao động tập thể doanh nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 75,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thỏa ước lao động tập thể ngành",
+    "aliases": [],
+    "definition": "Là thỏa thuận giữa tổ chức đại diện người lao động và các doanh nghiệp trong cùng một ngành nghề, quy định các điều kiện làm việc và quyền lợi của người lao động trong ngành đó.",
+    "source": "Điều 75 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C181",
+    "parent": null,
+    "keyphrases": [
+      "thỏa ước lao động tập thể ngành"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 75,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thỏa ước lao động tập thể vô hiệu",
+    "aliases": [
+      "thỏa ước vô hiệu"
+    ],
+    "definition": "Là thỏa thuận lao động tập thể không có giá trị pháp lý do vi phạm quy định của pháp luật hoặc không đáp ứng các điều kiện cần thiết.",
+    "source": "Điều 86 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C182",
+    "parent": null,
+    "keyphrases": [
+      "thỏa ước lao động tập thể vô hiệu",
+      "thỏa ước vô hiệu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 86,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời gian học nghề",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà người lao động tham gia vào các chương trình đào tạo nghề, nhằm nâng cao kỹ năng và trình độ chuyên môn.",
+    "source": "Điều 61 khoản 1",
+    "category": "thời_giờ",
+    "id": "C183",
+    "parent": null,
+    "keyphrases": [
+      "thời gian học nghề"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 61,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời gian làm việc",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà người lao động thực hiện công việc theo hợp đồng lao động, bao gồm cả thời gian làm thêm giờ nếu có.",
+    "source": "Điều 46 khoản 2; Điều 47",
+    "category": "khác",
+    "id": "C184",
+    "parent": null,
+    "keyphrases": [
+      "thời gian làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 46,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thời gian nghỉ thai sản",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà người lao động nữ được nghỉ để sinh con và chăm sóc con theo quy định của pháp luật.",
+    "source": "Điều 139 khoản 1",
+    "category": "khác",
+    "id": "C185",
+    "parent": null,
+    "keyphrases": [
+      "thời gian nghỉ thai sản"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 139,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời gian thử việc",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà người lao động làm việc thử để đánh giá khả năng làm việc trước khi chính thức ký hợp đồng lao động.",
+    "source": "Điều 25",
+    "category": "thời_giờ",
+    "id": "C186",
+    "parent": null,
+    "keyphrases": [
+      "thời gian thử việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 25,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời gian đào tạo",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà người lao động tham gia vào các khóa đào tạo nhằm nâng cao trình độ chuyên môn và kỹ năng nghề nghiệp.",
+    "source": "Điều 62 khoản 2b",
+    "category": "thời_giờ",
+    "id": "C187",
+    "parent": null,
+    "keyphrases": [
+      "thời gian đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời giờ làm việc",
+    "aliases": [],
+    "definition": "Thời gian mà người lao động làm việc trong một ngày hoặc một tuần.",
+    "source": "Điều 21 khoản 1 g; Điều 67 khoản 2; Điều 118 khoản 2a; Điều 146; Điều 166",
+    "category": "thời_giờ",
+    "id": "C188",
+    "parent": null,
+    "keyphrases": [
+      "thời giờ làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 21,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 67,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 146,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 166,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời giờ làm việc bình thường",
+    "aliases": [],
+    "definition": "Thời giờ làm việc không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần.",
+    "source": "Điều 105 khoản 1",
+    "category": "thời_giờ",
+    "id": "C189",
+    "parent": null,
+    "keyphrases": [
+      "thời giờ làm việc bình thường"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 105,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt",
+    "aliases": [],
+    "definition": "Quy định về thời giờ làm việc và nghỉ ngơi cho các công việc đặc biệt.",
+    "source": "Điều 116",
+    "category": "thời_giờ",
+    "id": "C190",
+    "parent": null,
+    "keyphrases": [
+      "thời giờ làm việc, thời giờ nghỉ ngơi đối với người làm công việc có tính chất đặc biệt"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 116,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời giờ nghỉ ngơi",
+    "aliases": [],
+    "definition": "Thời gian mà người lao động không làm việc.",
+    "source": "Điều 21 khoản 1 h; Điều 67 khoản 2; Điều 118 khoản 2a; Điều 166",
+    "category": "thời_giờ",
+    "id": "C191",
+    "parent": null,
+    "keyphrases": [
+      "thời giờ nghỉ ngơi"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 21,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 67,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 166,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hiệu xử lý kỷ luật lao động",
+    "aliases": [],
+    "definition": "Là khoảng thời gian quy định trong đó người sử dụng lao động có quyền xử lý kỷ luật đối với người lao động vi phạm nội quy lao động.",
+    "source": "Điều 123",
+    "category": "khác",
+    "id": "C192",
+    "parent": null,
+    "keyphrases": [
+      "thời hiệu xử lý kỷ luật lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 123,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hiệu yêu cầu",
+    "aliases": [],
+    "definition": "Là khoảng thời gian mà các bên có quyền yêu cầu thực hiện nghĩa vụ hoặc khởi kiện liên quan đến hợp đồng lao động.",
+    "source": "Điều 190",
+    "category": "thời_giờ",
+    "id": "C193",
+    "parent": null,
+    "keyphrases": [
+      "thời hiệu yêu cầu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 190,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thời hạn",
+    "aliases": [],
+    "definition": "Thời hạn là khoảng thời gian xác định mà trong đó một quyền hoặc nghĩa vụ phát sinh, thực hiện hoặc chấm dứt theo quy định của pháp luật lao động.",
+    "source": "Điều 78 khoản 3",
+    "category": "thời_giờ",
+    "id": "C194",
+    "parent": null,
+    "keyphrases": [
+      "thời hạn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 78,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hạn báo trước",
+    "aliases": [],
+    "definition": "Thời hạn báo trước là khoảng thời gian mà một bên phải thông báo cho bên kia trước khi chấm dứt hợp đồng lao động, nhằm đảm bảo quyền lợi cho các bên liên quan.",
+    "source": "Điều 36 khoản 2",
+    "category": "thủ_tục",
+    "id": "C195",
+    "parent": null,
+    "keyphrases": [
+      "thời hạn báo trước"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 36,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hạn cam kết",
+    "aliases": [],
+    "definition": "Thời hạn cam kết là khoảng thời gian mà người lao động và người sử dụng lao động thỏa thuận để thực hiện các nghĩa vụ trong hợp đồng lao động.",
+    "source": "Điều 62 khoản 2c",
+    "category": "khác",
+    "id": "C196",
+    "parent": null,
+    "keyphrases": [
+      "thời hạn cam kết"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thời hạn hợp đồng lao động",
+    "aliases": [],
+    "definition": "Thời gian mà hợp đồng lao động có hiệu lực.",
+    "source": "Điều 162",
+    "category": "hợp_đồng",
+    "id": "C197",
+    "parent": null,
+    "keyphrases": [
+      "thời hạn hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 162,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hạn tập nghề",
+    "aliases": [],
+    "definition": "Thời hạn tập nghề là khoảng thời gian mà người lao động tham gia vào quá trình học nghề nhằm nâng cao kỹ năng và trình độ chuyên môn.",
+    "source": "Điều 61 khoản 2",
+    "category": "thời_giờ",
+    "id": "C198",
+    "parent": null,
+    "keyphrases": [
+      "thời hạn tập nghề"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 61,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thủ tục cấp giấy phép lao động",
+    "aliases": [],
+    "definition": "Quy trình để cấp giấy phép lao động cho người lao động nước ngoài.",
+    "source": "Điều 157",
+    "category": "thủ_tục",
+    "id": "C199",
+    "parent": null,
+    "keyphrases": [
+      "thủ tục cấp giấy phép lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 157,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thủ tục hòa giải",
+    "aliases": [],
+    "definition": "Thủ tục hòa giải là quy trình giải quyết tranh chấp lao động thông qua việc thương lượng giữa các bên, nhằm đạt được thỏa thuận trước khi đưa vụ việc ra tòa án.",
+    "source": "Điều 188; Điều 196 khoản 1; Điều 32",
+    "category": "thủ_tục",
+    "id": "C200",
+    "parent": null,
+    "keyphrases": [
+      "thủ tục hòa giải"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 196,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thủ tục hòa giải lao động",
+    "aliases": [],
+    "definition": "Thủ tục bắt buộc phải qua hòa giải lao động trước khi chuyển đến Hội đồng trọng tài hoặc Tòa án.",
+    "source": "Điều 181 khoản 3",
+    "category": "thủ_tục",
+    "id": "C201",
+    "parent": null,
+    "keyphrases": [
+      "thủ tục hòa giải lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 181,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thủ tục đăng ký",
+    "aliases": [
+      "đăng ký lao động",
+      "thủ tục đăng ký",
+      "đăng ký giấy tờ"
+    ],
+    "definition": "Thủ tục đăng ký là quy trình mà người sử dụng lao động phải thực hiện để thông báo và ghi nhận các thông tin liên quan đến hợp đồng lao động với cơ quan nhà nước có thẩm quyền.",
+    "source": "Điều 172 khoản 4",
+    "category": "thủ_tục",
+    "id": "C202",
+    "parent": null,
+    "keyphrases": [
+      "thủ tục đăng ký",
+      "đăng ký lao động",
+      "đăng ký giấy tờ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 172,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương",
+    "aliases": [
+      "lương"
+    ],
+    "definition": "Số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc.",
+    "source": "Điều 46 khoản 3; Điều 47; Điều 62 khoản 2b; Điều 67 khoản 1; Điều 90 khoản 1; Điều 207",
+    "category": "lương_phúc_lợi",
+    "id": "C203",
+    "parent": null,
+    "keyphrases": [
+      "tiền lương",
+      "lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 46,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 90,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 207,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương làm thêm giờ",
+    "aliases": [],
+    "definition": "Tiền lương trả cho người lao động làm thêm giờ theo quy định.",
+    "source": "Điều 98 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C204",
+    "parent": null,
+    "keyphrases": [
+      "tiền lương làm thêm giờ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 98,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương ngừng việc",
+    "aliases": [],
+    "definition": "Tiền lương trả cho người lao động trong trường hợp phải ngừng việc.",
+    "source": "Điều 99",
+    "category": "lương_phúc_lợi",
+    "id": "C205",
+    "parent": null,
+    "keyphrases": [
+      "tiền lương ngừng việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 99,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương thử việc",
+    "aliases": [
+      "lương tập sự"
+    ],
+    "definition": "Tiền lương thử việc là mức lương mà người lao động nhận được trong thời gian thử việc, không thấp hơn mức lương tối thiểu theo quy định của pháp luật.",
+    "source": "Điều 26",
+    "category": "lương_phúc_lợi",
+    "id": "C206",
+    "parent": null,
+    "keyphrases": [
+      "tiền lương thử việc",
+      "lương tập sự"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 26,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tranh chấp lao động",
+    "aliases": [],
+    "definition": "Tranh chấp về quyền và nghĩa vụ, lợi ích phát sinh giữa các bên trong quá trình xác lập, thực hiện hoặc chấm dứt quan hệ lao động.",
+    "source": "Điều 177 khoản 3; Điều 179 khoản 1; Điều 212 khoản 5; Điều 32",
+    "category": "tranh_chấp",
+    "id": "C207",
+    "parent": null,
+    "keyphrases": [
+      "tranh chấp lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 177,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 179,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 212,
+        "khoan": 5,
+        "diem": null
+      },
+      {
+        "dieu": 32,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C208",
+      "C209"
+    ]
+  },
+  {
+    "name": "Tranh chấp lao động cá nhân",
+    "aliases": [],
+    "definition": "Tranh chấp giữa người lao động với người sử dụng lao động; giữa người lao động với doanh nghiệp, tổ chức đưa người lao động đi làm việc ở nước ngoài theo hợp đồng; giữa người lao động thuê lại với người sử dụng lao động thuê lại.",
+    "source": "Điều 179 khoản 1a; Điều 187",
+    "category": "tranh_chấp",
+    "id": "C208",
+    "parent": "C207",
+    "keyphrases": [
+      "tranh chấp lao động cá nhân"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 179,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 187,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "tranh chấp lao động tập thể",
+    "aliases": [],
+    "definition": "Tranh chấp về quyền hoặc về lợi ích giữa một hay nhiều tổ chức đại diện người lao động với người sử dụng lao động hoặc một hay nhiều tổ chức của người sử dụng lao động.",
+    "source": "Điều 79 khoản 3; Điều 179 khoản 1b",
+    "category": "tranh_chấp",
+    "id": "C209",
+    "parent": "C207",
+    "keyphrases": [
+      "tranh chấp lao động tập thể"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 79,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 179,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C210",
+      "C211"
+    ]
+  },
+  {
+    "name": "Tranh chấp lao động tập thể về lợi ích",
+    "aliases": [],
+    "definition": "Tranh chấp lao động phát sinh trong quá trình thương lượng tập thể hoặc khi một bên từ chối thương lượng hoặc không tiến hành thương lượng trong thời hạn theo quy định của pháp luật.",
+    "source": "Điều 179 khoản 3; Điều 195 khoản 1",
+    "category": "tranh_chấp",
+    "id": "C210",
+    "parent": "C209",
+    "keyphrases": [
+      "tranh chấp lao động tập thể về lợi ích"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 179,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 195,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tranh chấp lao động tập thể về quyền",
+    "aliases": [],
+    "definition": "Tranh chấp giữa một hay nhiều tổ chức đại diện người lao động với người sử dụng lao động hoặc một hay nhiều tổ chức của người sử dụng lao động phát sinh trong trường hợp có sự khác nhau trong việc hiểu và thực hiện quy định của thỏa ước lao động tập thể, nội quy lao động, quy chế và thỏa thuận hợp pháp khác.",
+    "source": "Điều 179 khoản 2; Điều 191",
+    "category": "tranh_chấp",
+    "id": "C211",
+    "parent": "C209",
+    "keyphrases": [
+      "tranh chấp lao động tập thể về quyền"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 179,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 191,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Truy cứu trách nhiệm hình sự",
+    "aliases": [],
+    "definition": "Truy cứu trách nhiệm hình sự là việc áp dụng các biện pháp pháp lý để xử lý hình sự đối với cá nhân hoặc tổ chức vi phạm pháp luật lao động, dẫn đến hậu quả nghiêm trọng.",
+    "source": "Điều 217",
+    "category": "kỷ_luật",
+    "id": "C212",
+    "parent": null,
+    "keyphrases": [
+      "truy cứu trách nhiệm hình sự"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trách nhiệm của người lao động",
+    "aliases": [],
+    "definition": "Trách nhiệm của người lao động là nghĩa vụ phải thực hiện công việc theo hợp đồng lao động và tuân thủ các quy định của pháp luật và nội quy lao động.",
+    "source": "Điều 62 khoản 2e",
+    "category": "khác",
+    "id": "C213",
+    "parent": null,
+    "keyphrases": [
+      "trách nhiệm của người lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trách nhiệm của người sử dụng lao động",
+    "aliases": [],
+    "definition": "Nghĩa vụ của người sử dụng lao động khi sử dụng người lao động nước ngoài.",
+    "source": "Điều 62 khoản 2đ; Điều 153",
+    "category": "khác",
+    "id": "C214",
+    "parent": null,
+    "keyphrases": [
+      "trách nhiệm của người sử dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 153,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trách nhiệm hoàn trả chi phí đào tạo",
+    "aliases": [
+      "hoàn trả đào tạo"
+    ],
+    "definition": "Trách nhiệm hoàn trả chi phí đào tạo là nghĩa vụ của người lao động phải hoàn trả chi phí đào tạo cho người sử dụng lao động nếu chấm dứt hợp đồng lao động trước thời hạn đã cam kết.",
+    "source": "Điều 62 khoản 2d",
+    "category": "khác",
+    "id": "C215",
+    "parent": null,
+    "keyphrases": [
+      "trách nhiệm hoàn trả chi phí đào tạo",
+      "hoàn trả đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trách nhiệm vật chất",
+    "aliases": [],
+    "definition": "Trách nhiệm vật chất là nghĩa vụ của người lao động phải bồi thường thiệt hại do lỗi của mình gây ra trong quá trình thực hiện công việc.",
+    "source": "Điều 118 khoản 2h",
+    "category": "khác",
+    "id": "C216",
+    "parent": null,
+    "keyphrases": [
+      "trách nhiệm vật chất"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trình tự đình công",
+    "aliases": [],
+    "definition": "Trình tự đình công là các bước thực hiện theo quy định của pháp luật để tổ chức đình công nhằm bảo vệ quyền lợi hợp pháp của người lao động.",
+    "source": "Điều 200",
+    "category": "thủ_tục",
+    "id": "C217",
+    "parent": null,
+    "keyphrases": [
+      "trình tự đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 200,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trình tự, thủ tục hòa giải tranh chấp lao động tập thể",
+    "aliases": [],
+    "definition": "Trình tự, thủ tục hòa giải tranh chấp lao động tập thể là quy trình mà các bên phải tuân thủ để giải quyết tranh chấp lao động tập thể thông qua hòa giải trước khi khởi kiện.",
+    "source": "Điều 192",
+    "category": "thủ_tục",
+    "id": "C218",
+    "parent": null,
+    "keyphrases": [
+      "trình tự, thủ tục hòa giải tranh chấp lao động tập thể"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 192,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trình độ",
+    "aliases": [
+      "trình độ học vấn"
+    ],
+    "definition": "Trình độ là mức độ hiểu biết, kỹ năng và năng lực của người lao động trong lĩnh vực nghề nghiệp mà họ đang làm việc.",
+    "source": "Điều 61 khoản 1",
+    "category": "khác",
+    "id": "C219",
+    "parent": null,
+    "keyphrases": [
+      "trình độ",
+      "trình độ học vấn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 61,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trình độ chuyên môn, kỹ thuật cao",
+    "aliases": [],
+    "definition": "Trình độ chuyên môn, kỹ thuật cao là mức độ chuyên môn và kỹ thuật vượt trội, đáp ứng yêu cầu công việc phức tạp và đòi hỏi kỹ năng cao trong lĩnh vực lao động.",
+    "source": "Điều 169 khoản 4",
+    "category": "khác",
+    "id": "C220",
+    "parent": null,
+    "keyphrases": [
+      "trình độ chuyên môn, kỹ thuật cao"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trường hợp",
+    "aliases": [],
+    "definition": "Là những tình huống cụ thể được quy định trong Bộ luật Lao động mà người lao động hoặc người sử dụng lao động có thể gặp phải trong quá trình thực hiện hợp đồng lao động.",
+    "source": "Điều 54",
+    "category": "khác",
+    "id": "C221",
+    "parent": null,
+    "keyphrases": [
+      "trường hợp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trả thù người tham gia đình công",
+    "aliases": [],
+    "definition": "Là hành vi của người sử dụng lao động nhằm xử lý, trừng phạt hoặc gây khó khăn cho người lao động vì đã tham gia đình công, vi phạm quyền lợi hợp pháp của họ.",
+    "source": "Điều 217",
+    "category": "kỷ_luật",
+    "id": "C222",
+    "parent": null,
+    "keyphrases": [
+      "trả thù người tham gia đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trật tự tại nơi làm việc",
+    "aliases": [],
+    "definition": "Là sự tuân thủ các quy định, nội quy và quy chế của doanh nghiệp nhằm bảo đảm an toàn, vệ sinh lao động và môi trường làm việc ổn định.",
+    "source": "Điều 118 khoản 2b",
+    "category": "khác",
+    "id": "C223",
+    "parent": null,
+    "keyphrases": [
+      "trật tự tại nơi làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 118,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trọng tài viên lao động",
+    "aliases": [],
+    "definition": "Người hiểu biết pháp luật, có kinh nghiệm trong lĩnh vực quan hệ lao động, có uy tín và công tâm.",
+    "source": "Điều 185 khoản 3a",
+    "category": "chủ_thể",
+    "id": "C224",
+    "parent": null,
+    "keyphrases": [
+      "trọng tài viên lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 185,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trợ cấp",
+    "aliases": [],
+    "definition": "Là khoản tiền hoặc lợi ích vật chất mà người lao động được nhận từ người sử dụng lao động hoặc quỹ bảo hiểm xã hội trong các trường hợp nhất định theo quy định của pháp luật.",
+    "source": "Điều 67 khoản 1; Điều 141",
+    "category": "lương_phúc_lợi",
+    "id": "C225",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 141,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trợ cấp khi chấm dứt hợp đồng lao động",
+    "aliases": [],
+    "definition": "Là khoản tiền mà người lao động được nhận khi hợp đồng lao động chấm dứt theo quy định của Bộ luật Lao động, nhằm hỗ trợ họ trong thời gian tìm kiếm việc làm mới.",
+    "source": "Điều 188",
+    "category": "lương_phúc_lợi",
+    "id": "C226",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp khi chấm dứt hợp đồng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trợ cấp mất việc làm",
+    "aliases": [],
+    "definition": "Là khoản trợ cấp mà người lao động được nhận khi bị mất việc làm do nguyên nhân khách quan, không phải do lỗi của họ.",
+    "source": "Điều 47",
+    "category": "lương_phúc_lợi",
+    "id": "C227",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp mất việc làm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "trợ cấp thai sản",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 139 khoản 4",
+    "category": "lương_phúc_lợi",
+    "id": "C228",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp thai sản"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 139,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trợ cấp thôi việc",
+    "aliases": [],
+    "definition": "Là khoản tiền mà người lao động được nhận khi chấm dứt hợp đồng lao động theo quy định, nhằm hỗ trợ họ trong thời gian tìm kiếm việc làm mới.",
+    "source": "Điều 46",
+    "category": "lương_phúc_lợi",
+    "id": "C229",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp thôi việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 46,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tuổi nghỉ hưu",
+    "aliases": [
+      "độ tuổi nghỉ hưu"
+    ],
+    "definition": "Là độ tuổi mà người lao động được phép nghỉ hưu và nhận lương hưu theo quy định của pháp luật, tùy thuộc vào giới tính và điều kiện làm việc.",
+    "source": "Điều 169 khoản 1",
+    "category": "thời_giờ",
+    "id": "C230",
+    "parent": null,
+    "keyphrases": [
+      "tuổi nghỉ hưu",
+      "độ tuổi nghỉ hưu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tòa án nhân dân",
+    "aliases": [],
+    "definition": "Là cơ quan có thẩm quyền giải quyết tranh chấp lao động và bảo vệ quyền lợi hợp pháp của người lao động và người sử dụng lao động theo quy định của pháp luật.",
+    "source": "Điều 50; Điều 87; Điều 187",
+    "category": "cơ_quan",
+    "id": "C231",
+    "parent": null,
+    "keyphrases": [
+      "tòa án nhân dân"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 50,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 87,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 187,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tạm hoãn thực hiện hợp đồng lao động",
+    "aliases": [
+      "hoãn hợp đồng"
+    ],
+    "definition": "Là việc tạm ngừng thực hiện nghĩa vụ của các bên trong hợp đồng lao động trong một khoảng thời gian nhất định theo thỏa thuận hoặc quy định của pháp luật.",
+    "source": "Điều 30",
+    "category": "hợp_đồng",
+    "id": "C232",
+    "parent": null,
+    "keyphrases": [
+      "tạm hoãn thực hiện hợp đồng lao động",
+      "hoãn hợp đồng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 30,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tạm đình chỉ công việc",
+    "aliases": [],
+    "definition": "Là biện pháp tạm thời do người sử dụng lao động áp dụng đối với người lao động trong trường hợp cần thiết, nhằm điều tra hoặc xử lý vi phạm.",
+    "source": "Điều 128",
+    "category": "thủ_tục",
+    "id": "C233",
+    "parent": null,
+    "keyphrases": [
+      "tạm đình chỉ công việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 128,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tạm ứng tiền lương",
+    "aliases": [
+      "tạm ứng lương",
+      "ứng lương"
+    ],
+    "definition": "Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận.",
+    "source": "Điều 101 khoản 1",
+    "category": "lương_phúc_lợi",
+    "id": "C234",
+    "parent": null,
+    "keyphrases": [
+      "tạm ứng tiền lương",
+      "tạm ứng lương",
+      "ứng lương"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 101,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "tố cáo",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 5",
+    "category": "khác",
+    "id": "C235",
+    "parent": null,
+    "keyphrases": [
+      "tố cáo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức của người lao động tại doanh nghiệp",
+    "aliases": [
+      "công đoàn"
+    ],
+    "definition": "Là tổ chức đại diện cho quyền và lợi ích hợp pháp của người lao động trong doanh nghiệp, nhằm bảo vệ quyền lợi của họ và tham gia vào quản lý doanh nghiệp.",
+    "source": "Điều 172 khoản 1",
+    "category": "chủ_thể",
+    "id": "C236",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức của người lao động tại doanh nghiệp",
+      "công đoàn"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 172,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức dịch vụ việc làm",
+    "aliases": [],
+    "definition": "Là tổ chức có chức năng cung cấp dịch vụ tư vấn, giới thiệu việc làm và hỗ trợ người lao động tìm kiếm việc làm phù hợp.",
+    "source": "Điều 10 khoản 2",
+    "category": "khác",
+    "id": "C237",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức dịch vụ việc làm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 10,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức xã hội",
+    "aliases": [],
+    "definition": "Là tổ chức được thành lập nhằm mục đích bảo vệ quyền và lợi ích hợp pháp của người lao động, góp phần xây dựng mối quan hệ lao động hài hòa.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C238",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức xã hội"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức đưa người lao động đi làm việc ở nước ngoài",
+    "aliases": [
+      "đơn vị đưa người lao động"
+    ],
+    "definition": "Là tổ chức có chức năng và nhiệm vụ tổ chức, quản lý việc đưa người lao động Việt Nam đi làm việc tại nước ngoài theo quy định của pháp luật.",
+    "source": "Điều 188",
+    "category": "chủ_thể",
+    "id": "C239",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức đưa người lao động đi làm việc ở nước ngoài",
+      "đơn vị đưa người lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức đại diện người lao động",
+    "aliases": [
+      "tổ chức đại diện"
+    ],
+    "definition": "Là tổ chức được thành lập nhằm đại diện cho quyền và lợi ích hợp pháp của người lao động trong quan hệ lao động, bao gồm các hoạt động thương lượng tập thể và bảo vệ quyền lợi của người lao động.",
+    "source": "Điều 36 khoản 1; Điều 63; Điều 76 khoản 2; Điều 170 khoản 3; Điều 199 khoản 1; Điều 217",
+    "category": "khác",
+    "id": "C240",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức đại diện người lao động",
+      "tổ chức đại diện"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 36,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 63,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 76,
+        "khoan": 2,
+        "diem": null
+      },
+      {
+        "dieu": 170,
+        "khoan": 3,
+        "diem": null
+      },
+      {
+        "dieu": 199,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tổ chức đại diện người lao động tại cơ sở",
+    "aliases": [
+      "công đoàn cơ sở",
+      "đại diện tại cơ sở"
+    ],
+    "definition": "Tổ chức được thành lập trên cơ sở tự nguyện của người lao động tại một đơn vị sử dụng lao động nhằm mục đích bảo vệ quyền và lợi ích hợp pháp, chính đáng của người lao động.",
+    "source": "Điều 3 khoản 3",
+    "category": "chủ_thể",
+    "id": "C241",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức đại diện người lao động tại cơ sở",
+      "công đoàn cơ sở",
+      "đại diện tại cơ sở"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": [
+      "C044"
+    ]
+  },
+  {
+    "name": "Tổ chức đại diện người sử dụng lao động",
+    "aliases": [],
+    "definition": "Tổ chức được thành lập hợp pháp, đại diện và bảo vệ quyền, lợi ích hợp pháp của người sử dụng lao động trong quan hệ lao động.",
+    "source": "Điều 3 khoản 4",
+    "category": "chủ_thể",
+    "id": "C242",
+    "parent": null,
+    "keyphrases": [
+      "tổ chức đại diện người sử dụng lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Vi phạm an toàn, vệ sinh lao động",
+    "aliases": [],
+    "definition": "Là hành vi không tuân thủ các quy định về an toàn, vệ sinh lao động, gây ảnh hưởng đến sức khỏe và tính mạng của người lao động trong quá trình làm việc.",
+    "source": "Điều 214",
+    "category": "kỷ_luật",
+    "id": "C243",
+    "parent": null,
+    "keyphrases": [
+      "vi phạm an toàn, vệ sinh lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 214,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "vi phạm pháp luật",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 5",
+    "category": "kỷ_luật",
+    "id": "C244",
+    "parent": null,
+    "keyphrases": [
+      "vi phạm pháp luật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Vi phạm quy định",
+    "aliases": [],
+    "definition": "Là hành vi vi phạm các quy định của pháp luật lao động hoặc nội quy, quy chế của cơ sở lao động, có thể bị xử lý kỷ luật theo quy định.",
+    "source": "Điều 39",
+    "category": "kỷ_luật",
+    "id": "C245",
+    "parent": null,
+    "keyphrases": [
+      "vi phạm quy định"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 39,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Viên chức",
+    "aliases": [
+      "cán bộ"
+    ],
+    "definition": "Là người làm việc trong các cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, có nhiệm vụ thực hiện các công việc theo chức năng, nhiệm vụ của cơ quan, tổ chức đó.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C246",
+    "parent": null,
+    "keyphrases": [
+      "viên chức",
+      "cán bộ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Việc làm",
+    "aliases": [],
+    "definition": "Hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.",
+    "source": "Điều 9 khoản 1",
+    "category": "khác",
+    "id": "C247",
+    "parent": null,
+    "keyphrases": [
+      "việc làm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 9,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+    "aliases": [
+      "vùng đặc biệt"
+    ],
+    "definition": "Là khu vực địa lý được xác định bởi Nhà nước có điều kiện kinh tế - xã hội khó khăn, cần được ưu tiên hỗ trợ trong phát triển kinh tế và xã hội.",
+    "source": "Điều 169 khoản 3",
+    "category": "khác",
+    "id": "C248",
+    "parent": null,
+    "keyphrases": [
+      "vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+      "vùng đặc biệt"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "văn bản quy phạm pháp luật về lao động",
+    "aliases": [],
+    "definition": "",
+    "source": "Điều 212 khoản 1",
+    "category": "khác",
+    "id": "C249",
+    "parent": null,
+    "keyphrases": [
+      "văn bản quy phạm pháp luật về lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 212,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xã viên hợp tác xã",
+    "aliases": [],
+    "definition": "Là người tham gia vào hợp tác xã, có quyền và nghĩa vụ theo quy định của pháp luật và điều lệ của hợp tác xã, nhằm mục đích phát triển kinh tế tập thể.",
+    "source": "Điều 220",
+    "category": "chủ_thể",
+    "id": "C250",
+    "parent": null,
+    "keyphrases": [
+      "xã viên hợp tác xã"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 220,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xóa kỷ luật",
+    "aliases": [
+      "gỡ kỷ luật"
+    ],
+    "definition": "Là việc hủy bỏ quyết định kỷ luật đối với người lao động, khi có đủ điều kiện theo quy định của pháp luật lao động.",
+    "source": "Điều 126",
+    "category": "kỷ_luật",
+    "id": "C251",
+    "parent": null,
+    "keyphrases": [
+      "xóa kỷ luật",
+      "gỡ kỷ luật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 126,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xử lý bồi thường thiệt hại",
+    "aliases": [
+      "bồi thường"
+    ],
+    "definition": "Là quy trình giải quyết yêu cầu bồi thường thiệt hại do hành vi vi phạm pháp luật lao động gây ra, theo quy định của pháp luật.",
+    "source": "Điều 130",
+    "category": "thủ_tục",
+    "id": "C252",
+    "parent": null,
+    "keyphrases": [
+      "xử lý bồi thường thiệt hại",
+      "bồi thường"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 130,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xử lý cuộc đình công không đúng trình tự, thủ tục",
+    "aliases": [
+      "xử lý đình công"
+    ],
+    "definition": "Là biện pháp xử lý đối với cuộc đình công diễn ra không theo quy định về trình tự, thủ tục, có thể dẫn đến hậu quả pháp lý cho các bên liên quan.",
+    "source": "Điều 211",
+    "category": "thủ_tục",
+    "id": "C253",
+    "parent": null,
+    "keyphrases": [
+      "xử lý cuộc đình công không đúng trình tự, thủ tục",
+      "xử lý đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 211,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xử lý kỷ luật",
+    "aliases": [],
+    "definition": "Là quy trình áp dụng các biện pháp kỷ luật đối với người lao động vi phạm quy định của pháp luật lao động hoặc nội quy lao động.",
+    "source": "Điều 217",
+    "category": "kỷ_luật",
+    "id": "C254",
+    "parent": null,
+    "keyphrases": [
+      "xử lý kỷ luật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Xử phạt vi phạm hành chính",
+    "aliases": [],
+    "definition": "Là biện pháp chế tài áp dụng đối với hành vi vi phạm hành chính trong lĩnh vực lao động, theo quy định của pháp luật.",
+    "source": "Điều 217",
+    "category": "kỷ_luật",
+    "id": "C255",
+    "parent": null,
+    "keyphrases": [
+      "xử phạt vi phạm hành chính"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Điều kiện hưởng lương hưu",
+    "aliases": [
+      "hưởng lương hưu"
+    ],
+    "definition": "Là các tiêu chí mà người lao động cần đáp ứng để được nhận lương hưu, bao gồm thời gian đóng bảo hiểm xã hội và độ tuổi theo quy định của pháp luật.",
+    "source": "Điều 54",
+    "category": "lương_phúc_lợi",
+    "id": "C256",
+    "parent": null,
+    "keyphrases": [
+      "điều kiện hưởng lương hưu",
+      "hưởng lương hưu"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Điều kiện lao động bình thường",
+    "aliases": [],
+    "definition": "Là các yếu tố cơ bản đảm bảo an toàn, sức khỏe và môi trường làm việc không có yếu tố nguy hiểm, độc hại, theo quy định của pháp luật.",
+    "source": "Điều 169 khoản 2",
+    "category": "khác",
+    "id": "C257",
+    "parent": null,
+    "keyphrases": [
+      "điều kiện lao động bình thường"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 169,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Điều kiện làm việc",
+    "aliases": [],
+    "definition": "Là các yếu tố liên quan đến môi trường, trang thiết bị và điều kiện vật chất mà người lao động phải làm việc trong đó, nhằm đảm bảo quyền lợi và sức khỏe của họ.",
+    "source": "Điều 67 khoản 5",
+    "category": "khác",
+    "id": "C258",
+    "parent": null,
+    "keyphrases": [
+      "điều kiện làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 67,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Điều kiện tuyển dụng",
+    "aliases": [],
+    "definition": "Các yêu cầu cần có để tuyển dụng người lao động nước ngoài.",
+    "source": "Điều 152",
+    "category": "khác",
+    "id": "C259",
+    "parent": null,
+    "keyphrases": [
+      "điều kiện tuyển dụng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 152,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+    "aliases": [],
+    "definition": "Là văn bản quy định về quyền, nghĩa vụ và tổ chức hoạt động của tổ chức đại diện người lao động tại doanh nghiệp, nhằm bảo vệ quyền lợi hợp pháp của người lao động.",
+    "source": "Điều 174 khoản 1",
+    "category": "khác",
+    "id": "C260",
+    "parent": null,
+    "keyphrases": [
+      "điều lệ tổ chức của người lao động tại doanh nghiệp"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 174,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Đình công",
+    "aliases": [],
+    "definition": "Sự ngừng việc tạm thời, tự nguyện và có tổ chức của người lao động nhằm đạt được yêu cầu trong quá trình giải quyết tranh chấp lao động.",
+    "source": "Điều 5 khoản 1e; Điều 178 khoản 5; Điều 198; Điều 217",
+    "category": "khác",
+    "id": "C261",
+    "parent": null,
+    "keyphrases": [
+      "đình công"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 5,
+        "khoan": 1,
+        "diem": null
+      },
+      {
+        "dieu": 178,
+        "khoan": 5,
+        "diem": null
+      },
+      {
+        "dieu": 198,
+        "khoan": null,
+        "diem": null
+      },
+      {
+        "dieu": 217,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Đăng ký nội quy lao động",
+    "aliases": [
+      "đăng ký quy định"
+    ],
+    "definition": "Là thủ tục mà người sử dụng lao động phải thực hiện để công bố nội quy lao động tại doanh nghiệp, nhằm đảm bảo quyền lợi và nghĩa vụ của cả người lao động và người sử dụng lao động.",
+    "source": "Điều 119",
+    "category": "thủ_tục",
+    "id": "C262",
+    "parent": null,
+    "keyphrases": [
+      "đăng ký nội quy lao động",
+      "đăng ký quy định"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 119,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Đơn phương chấm dứt hợp đồng lao động",
+    "aliases": [
+      "đơn phương nghỉ việc"
+    ],
+    "definition": "Là hành vi của một bên trong hợp đồng lao động chấm dứt quan hệ lao động mà không cần sự đồng ý của bên còn lại, phải tuân thủ các quy định pháp luật về lý do và thủ tục.",
+    "source": "Điều 188",
+    "category": "hợp_đồng",
+    "id": "C263",
+    "parent": null,
+    "keyphrases": [
+      "đơn phương chấm dứt hợp đồng lao động",
+      "đơn phương nghỉ việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 188,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Địa điểm đào tạo",
+    "aliases": [
+      "nơi đào tạo",
+      "địa chỉ đào tạo"
+    ],
+    "definition": "Là nơi tổ chức các hoạt động đào tạo, bồi dưỡng nghề nghiệp cho người lao động, nhằm nâng cao trình độ chuyên môn và kỹ năng làm việc.",
+    "source": "Điều 62 khoản 2b",
+    "category": "khác",
+    "id": "C264",
+    "parent": null,
+    "keyphrases": [
+      "địa điểm đào tạo",
+      "nơi đào tạo",
+      "địa chỉ đào tạo"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 62,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Định mức lao động",
+    "aliases": [],
+    "definition": "Cơ sở để tuyển dụng, sử dụng lao động, thỏa thuận mức lương theo công việc hoặc chức danh ghi trong hợp đồng lao động.",
+    "source": "Điều 93 khoản 1",
+    "category": "hợp_đồng",
+    "id": "C265",
+    "parent": null,
+    "keyphrases": [
+      "định mức lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 93,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Đối thoại tại nơi làm việc",
+    "aliases": [],
+    "definition": "Việc chia sẻ thông tin, tham khảo, thảo luận, trao đổi ý kiến giữa người sử dụng lao động với người lao động hoặc tổ chức đại diện người lao động.",
+    "source": "Điều 63 khoản 1",
+    "category": "khác",
+    "id": "C266",
+    "parent": null,
+    "keyphrases": [
+      "đối thoại tại nơi làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 63,
+        "khoan": 1,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Ủy ban nhân dân",
+    "aliases": [],
+    "definition": "Là cơ quan hành chính nhà nước ở địa phương, có trách nhiệm thực hiện quản lý nhà nước về lao động và các lĩnh vực khác theo quy định của pháp luật.",
+    "source": "Điều 213 khoản 4",
+    "category": "cơ_quan",
+    "id": "C267",
+    "parent": null,
+    "keyphrases": [
+      "ủy ban nhân dân"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 213,
+        "khoan": 4,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Ủy ban nhân dân cấp tỉnh",
+    "aliases": [],
+    "definition": "Là cơ quan hành chính nhà nước cấp tỉnh, có chức năng quản lý nhà nước về lao động, việc làm và các vấn đề liên quan trong phạm vi địa phương.",
+    "source": "Điều 76 khoản 5",
+    "category": "cơ_quan",
+    "id": "C268",
+    "parent": null,
+    "keyphrases": [
+      "ủy ban nhân dân cấp tỉnh"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 76,
+        "khoan": 5,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Doanh nghiệp cho thuê lại",
+    "category": "chủ_thể",
+    "source": "NĐ145 Điều 12",
+    "definition": "Doanh nghiệp được cấp giấy phép hoạt động cho thuê lại lao động, tuyển dụng và giao kết HĐLĐ với NLĐ rồi chuyển sang làm việc cho bên thuê lại.",
+    "id": "C269",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "doanh nghiệp cho thuê lại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Bên thuê lại lao động",
+    "category": "chủ_thể",
+    "source": "NĐ145 Điều 13",
+    "definition": "Doanh nghiệp, cơ quan, tổ chức có sử dụng người lao động thuê lại.",
+    "id": "C270",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "bên thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 13,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Ký quỹ",
+    "category": "thủ_tục",
+    "source": "NĐ145 Điều 15-20",
+    "definition": "Tiền ký quỹ 2 tỷ đồng tại ngân hàng, điều kiện bắt buộc để cấp giấy phép cho thuê lại lao động.",
+    "id": "C271",
+    "aliases": [
+      "đặt cọc",
+      "quỹ bảo đảm"
+    ],
+    "parent": null,
+    "keyphrases": [
+      "ký quỹ",
+      "đặt cọc",
+      "quỹ bảo đảm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 15,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Giấy phép cho thuê lại",
+    "category": "tài_liệu",
+    "source": "NĐ145 Điều 21-28",
+    "definition": "Giấy phép hoạt động cho thuê lại lao động do Chủ tịch UBND cấp tỉnh cấp, thời hạn tối đa 60 tháng.",
+    "id": "C272",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "giấy phép cho thuê lại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 21,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Lương tối thiểu vùng",
+    "category": "tiền_lương",
+    "source": "NĐ145 Điều 49-53",
+    "definition": "Mức lương tối thiểu xác lập theo vùng do Hội đồng tiền lương quốc gia tư vấn Chính phủ.",
+    "id": "C273",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "lương tối thiểu vùng"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 49,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương ban đêm",
+    "category": "tiền_lương",
+    "source": "NĐ145 Điều 56",
+    "definition": "Tiền lương làm việc vào ban đêm, được trả thêm ít nhất 30% so với lương giờ bình thường.",
+    "id": "C274",
+    "aliases": [
+      "lương ca đêm",
+      "tiền lương đêm",
+      "lương làm đêm"
+    ],
+    "parent": null,
+    "keyphrases": [
+      "tiền lương ban đêm",
+      "lương ca đêm",
+      "tiền lương đêm",
+      "lương làm đêm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 56,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Ca làm việc",
+    "category": "thời_giờ",
+    "source": "NĐ145 Điều 63",
+    "definition": "Khoảng thời gian làm việc từ khi bắt đầu đến khi kết thúc và bàn giao nhiệm vụ.",
+    "id": "C275",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "ca làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 63,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quy chế dân chủ ở cơ sở",
+    "category": "quy_định",
+    "source": "NĐ145 Điều 42-48",
+    "definition": "Quy chế do NSDLĐ ban hành để thực hiện đối thoại và dân chủ tại nơi làm việc.",
+    "id": "C276",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "quy chế dân chủ ở cơ sở"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 42,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Hội nghị người lao động",
+    "category": "hoạt_động",
+    "source": "NĐ145 Điều 47",
+    "definition": "Hội nghị do NSDLĐ phối hợp tổ chức hằng năm theo hình thức toàn thể hoặc đại biểu.",
+    "id": "C277",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "hội nghị người lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 47,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Quấy rối tình dục",
+    "category": "hành_vi",
+    "source": "NĐ145 Điều 69(d), 85",
+    "definition": "Hành vi bị cấm tại nơi làm việc, phải được quy định trong nội quy lao động.",
+    "id": "C278",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "quấy rối tình dục"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 69,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Phòng vắt, trữ sữa mẹ",
+    "category": "cơ_sở_vật_chất",
+    "source": "NĐ145 Điều 76",
+    "definition": "Không gian riêng tư tại nơi làm việc để lao động nữ cho con bú hoặc vắt, trữ sữa.",
+    "id": "C279",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "phòng vắt, trữ sữa mẹ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 76,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nhóm đại diện đối thoại",
+    "category": "chủ_thể",
+    "source": "NĐ145 Điều 37-38",
+    "definition": "Nhóm NLĐ không tham gia tổ chức đại diện tự lựa chọn thành viên đại diện tham gia đối thoại.",
+    "id": "C280",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "nhóm đại diện đối thoại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 37,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương theo thời gian",
+    "category": "tiền_lương",
+    "source": "NĐ145 Điều 54",
+    "definition": "Hình thức trả lương căn cứ vào thời gian làm việc theo tháng, tuần, ngày, giờ.",
+    "id": "C281",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "tiền lương theo thời gian"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương theo sản phẩm",
+    "category": "tiền_lương",
+    "source": "NĐ145 Điều 54",
+    "definition": "Hình thức trả lương căn cứ vào mức độ hoàn thành số lượng, chất lượng sản phẩm.",
+    "id": "C282",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "tiền lương theo sản phẩm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Tiền lương khoán",
+    "category": "tiền_lương",
+    "source": "NĐ145 Điều 54",
+    "definition": "Hình thức trả lương căn cứ vào khối lượng, chất lượng công việc và thời gian phải hoàn thành.",
+    "id": "C283",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "tiền lương khoán"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 54,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thời hiệu xử lý kỷ luật",
+    "category": "thời_hạn",
+    "source": "NĐ145 Điều 70-72",
+    "definition": "Thời hạn để NSDLĐ tiến hành xử lý kỷ luật lao động hoặc bồi thường thiệt hại.",
+    "id": "C284",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "thời hiệu xử lý kỷ luật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 70,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Biên bản vi phạm",
+    "category": "tài_liệu",
+    "source": "NĐ145 Điều 70",
+    "definition": "Văn bản lập khi phát hiện NLĐ có hành vi vi phạm kỷ luật lao động.",
+    "id": "C285",
+    "aliases": [],
+    "parent": null,
+    "keyphrases": [
+      "biên bản vi phạm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 70,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "chăm sóc sức khỏe sinh sản",
+    "aliases": [],
+    "definition": "Các chế độ chăm sóc sức khỏe sinh sản cho lao động nữ trong thời kỳ kinh nguyệt, mang thai.",
+    "source": "NĐ145 Điều 80",
+    "category": "quyền_lợi",
+    "id": "C286",
+    "parent": null,
+    "keyphrases": [
+      "chăm sóc sức khỏe sinh sản"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 80,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "hỗ trợ chi phí gửi trẻ",
+    "aliases": [],
+    "definition": "Trách nhiệm hỗ trợ chi phí gửi trẻ, mẫu giáo cho người lao động có con nhỏ.",
+    "source": "NĐ145 Điều 82",
+    "category": "quyền_lợi",
+    "id": "C287",
+    "parent": null,
+    "keyphrases": [
+      "hỗ trợ chi phí gửi trẻ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 82,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "bảo hiểm xã hội trong thử việc",
+    "aliases": [],
+    "definition": "Quy định về đóng bảo hiểm xã hội trong thời gian thử việc.",
+    "source": "NĐ145 Điều 8",
+    "category": "quyền_lợi",
+    "id": "C288",
+    "parent": null,
+    "keyphrases": [
+      "bảo hiểm xã hội trong thử việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 8,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "nơi làm việc",
+    "aliases": [
+      "địa điểm làm việc"
+    ],
+    "definition": "Địa điểm, nơi mà người lao động thực tế làm việc theo thỏa thuận hoặc phân công.",
+    "source": "NĐ145 Điều 84",
+    "category": "khác",
+    "id": "C289",
+    "parent": null,
+    "keyphrases": [
+      "nơi làm việc",
+      "địa điểm làm việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 84,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "làm thêm giờ",
+    "aliases": [],
+    "definition": "Thời gian làm việc ngoài thời giờ làm việc bình thường theo quy định.",
+    "source": "NĐ145 Điều 60-62",
+    "category": "thời_gian",
+    "id": "C290",
+    "parent": null,
+    "keyphrases": [
+      "làm thêm giờ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 60,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "trợ cấp thôi việc",
+    "aliases": [],
+    "definition": "Khoản tiền NSDLĐ trả cho NLĐ khi chấm dứt HĐLĐ theo quy định.",
+    "source": "NĐ145 Điều 8",
+    "category": "quyền_lợi",
+    "id": "C291",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp thôi việc"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 8,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "trợ cấp mất việc làm",
+    "aliases": [],
+    "definition": "Khoản tiền NSDLĐ trả cho NLĐ bị mất việc do thay đổi cơ cấu, công nghệ.",
+    "source": "NĐ145 Điều 8",
+    "category": "quyền_lợi",
+    "id": "C292",
+    "parent": null,
+    "keyphrases": [
+      "trợ cấp mất việc làm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 8,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "hồ sơ giả mạo",
+    "aliases": [
+      "mượn hồ sơ"
+    ],
+    "definition": "Hành vi sử dụng hồ sơ, giấy tờ giả hoặc của người khác để giao kết HĐLĐ.",
+    "source": "NĐ145 Điều 10",
+    "category": "vi_phạm",
+    "id": "C293",
+    "parent": null,
+    "keyphrases": [
+      "hồ sơ giả mạo",
+      "mượn hồ sơ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 10,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "đối thoại tại nơi làm việc",
+    "aliases": [
+      "đối thoại"
+    ],
+    "definition": "Việc chia sẻ thông tin, tham khảo, thảo luận giữa NSDLĐ và NLĐ.",
+    "source": "NĐ145 Điều 37-41",
+    "category": "quy_trình",
+    "id": "C294",
+    "parent": null,
+    "keyphrases": [
+      "đối thoại tại nơi làm việc",
+      "đối thoại"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 37,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "giải quyết tranh chấp lao động",
+    "aliases": [],
+    "definition": "Trình tự, thủ tục giải quyết tranh chấp giữa NLĐ và NSDLĐ.",
+    "source": "NĐ145 Điều 89-101",
+    "category": "quy_trình",
+    "id": "C295",
+    "parent": null,
+    "keyphrases": [
+      "giải quyết tranh chấp lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 89,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "cho thuê lại lao động",
+    "aliases": [],
+    "definition": "Việc NLĐ đã tuyển dụng được đưa sang làm việc cho NSDLĐ khác.",
+    "source": "NĐ145 Điều 12-36",
+    "category": "hợp_đồng",
+    "id": "C296",
+    "parent": null,
+    "keyphrases": [
+      "cho thuê lại lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 12,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "nghỉ hằng năm",
+    "aliases": [],
+    "definition": "Số ngày nghỉ có hưởng lương hằng năm của người lao động.",
+    "source": "NĐ145 Điều 65-66",
+    "category": "quyền_lợi",
+    "id": "C297",
+    "parent": null,
+    "keyphrases": [
+      "nghỉ hằng năm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 65,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "xử lý kỷ luật lao động",
+    "aliases": [],
+    "definition": "Trình tự, thủ tục xử lý vi phạm kỷ luật đối với NLĐ.",
+    "source": "NĐ145 Điều 69-73",
+    "category": "quy_trình",
+    "id": "C298",
+    "parent": null,
+    "keyphrases": [
+      "xử lý kỷ luật lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 69,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "sổ quản lý lao động",
+    "aliases": [],
+    "definition": "Sổ ghi chép thông tin về NLĐ mà NSDLĐ phải lập và quản lý.",
+    "source": "NĐ145 Điều 3",
+    "category": "khác",
+    "id": "C299",
+    "parent": null,
+    "keyphrases": [
+      "sổ quản lý lao động"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 3,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "thời gian nghỉ giữa ca",
+    "aliases": [],
+    "definition": "Thời gian nghỉ ngơi trong ca làm việc của NLĐ.",
+    "source": "NĐ145 Điều 64",
+    "category": "thời_gian",
+    "id": "C300",
+    "parent": null,
+    "keyphrases": [
+      "thời gian nghỉ giữa ca"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 64,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Lao động nữ mang thai",
+    "aliases": [],
+    "definition": "Người lao động nữ đang trong thời kỳ mang thai, được pháp luật bảo vệ đặc biệt về thời giờ làm việc, điều kiện lao động và chống sa thải.",
+    "source": "BLLĐ Điều 137",
+    "category": "chủ_thể",
+    "id": "C301",
+    "parent": "C098",
+    "keyphrases": [
+      "lao động nữ mang thai"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 137,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thỏa thuận không cạnh tranh",
+    "aliases": [],
+    "definition": "Thỏa thuận bằng văn bản giữa NSDLĐ và NLĐ về việc bảo vệ bí mật kinh doanh, bí mật công nghệ, bao gồm nội dung, thời hạn, quyền lợi và bồi thường.",
+    "source": "BLLĐ Điều 21 khoản 2",
+    "category": "hợp_đồng",
+    "id": "C302",
+    "parent": null,
+    "keyphrases": [
+      "thỏa thuận không cạnh tranh"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 21,
+        "khoan": 2,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Trả lương bằng hiện vật",
+    "aliases": [],
+    "definition": "Hình thức trả lương bằng hàng hóa, sản phẩm thay vì tiền mặt hoặc chuyển khoản — bị pháp luật lao động cấm.",
+    "source": "BLLĐ Điều 96",
+    "category": "tiền_lương",
+    "id": "C303",
+    "parent": null,
+    "keyphrases": [
+      "trả lương bằng hiện vật"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 96,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Nghề nặng nhọc, độc hại, nguy hiểm",
+    "aliases": [],
+    "definition": "Các nghề, công việc có yếu tố nặng nhọc, độc hại hoặc nguy hiểm theo danh mục do Bộ LĐ-TB&XH ban hành, NLĐ được hưởng chế độ ưu đãi đặc biệt.",
+    "source": "BLLĐ Điều 105, 113, 137",
+    "category": "điều_kiện_lao_động",
+    "id": "C304",
+    "parent": null,
+    "keyphrases": [
+      "nghề nặng nhọc, độc hại, nguy hiểm"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 105,
+        "khoan": null,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  },
+  {
+    "name": "Thanh toán phép năm chưa nghỉ",
+    "aliases": [],
+    "definition": "Khi NLĐ chấm dứt hợp đồng mà chưa nghỉ hết phép năm, NSDLĐ phải thanh toán bằng tiền cho những ngày chưa nghỉ.",
+    "source": "BLLĐ Điều 113 khoản 3",
+    "category": "tiền_lương",
+    "id": "C305",
+    "parent": null,
+    "keyphrases": [
+      "thanh toán phép năm chưa nghỉ"
+    ],
+    "inner_rules": [
+      {
+        "dieu": 113,
+        "khoan": 3,
+        "diem": null
+      }
+    ],
+    "attrs": []
+  }
+]

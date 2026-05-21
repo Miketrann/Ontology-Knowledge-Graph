@@ -1,0 +1,497 @@
+[
+  {
+    "id": "R01",
+    "name": "có_quyền",
+    "description": "Chủ thể X có quyền thực hiện hành động / được hưởng Y",
+    "domain": "chủ_thể",
+    "range": "hành_động | quyền_lợi",
+    "example": "Người lao động → có_quyền → đơn phương chấm dứt HĐLĐ",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R02",
+    "name": "có_nghĩa_vụ",
+    "description": "Chủ thể X có nghĩa vụ phải thực hiện Y",
+    "domain": "chủ_thể",
+    "range": "hành_động | nghĩa_vụ",
+    "example": "NSDLĐ → có_nghĩa_vụ → trả lương đúng hạn",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R03",
+    "name": "bị_cấm",
+    "description": "Chủ thể X bị cấm thực hiện hành vi Y",
+    "domain": "chủ_thể | hành_vi",
+    "range": "hành_vi",
+    "example": "NSDLĐ → bị_cấm → phạt tiền thay kỷ luật",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R04",
+    "name": "thuộc_loại",
+    "description": "X là loại con / thuộc phân loại Y (is-a)",
+    "domain": "khái_niệm",
+    "range": "khái_niệm",
+    "example": "HĐLĐ xác định thời hạn → thuộc_loại → HĐLĐ",
+    "rel_type": "R_hirer"
+  },
+  {
+    "id": "R05",
+    "name": "áp_dụng_cho",
+    "description": "Quy định X áp dụng cho đối tượng Y",
+    "domain": "quy_định | chế_độ",
+    "range": "chủ_thể | đối_tượng",
+    "example": "Nghỉ thai sản → áp_dụng_cho → Lao động nữ",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R06",
+    "name": "có_điều_kiện",
+    "description": "X chỉ được thực hiện khi thỏa mãn điều kiện Y",
+    "domain": "hành_động | quyền",
+    "range": "điều_kiện",
+    "example": "Làm thêm giờ → có_điều_kiện → được sự đồng ý của NLĐ",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R07",
+    "name": "có_thời_hạn",
+    "description": "X có giới hạn thời gian là Y",
+    "domain": "khái_niệm",
+    "range": "thời_hạn",
+    "example": "Thử việc (đại học) → có_thời_hạn → không quá 60 ngày",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R08",
+    "name": "được_hưởng",
+    "description": "Chủ thể X được hưởng quyền lợi / chế độ Y",
+    "domain": "chủ_thể",
+    "range": "quyền_lợi | chế_độ",
+    "example": "NLĐ → được_hưởng → trợ cấp thôi việc",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R09",
+    "name": "ngoại_trừ",
+    "description": "Quy định X không áp dụng trong trường hợp Y (exception)",
+    "domain": "quy_định",
+    "range": "trường_hợp",
+    "example": "Trợ cấp thôi việc → ngoại_trừ → NLĐ bị sa thải",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R10",
+    "name": "yêu_cầu",
+    "description": "Thủ tục / hành động X yêu cầu điều kiện / tài liệu Y",
+    "domain": "thủ_tục | hành_động",
+    "range": "điều_kiện | tài_liệu",
+    "example": "Giao kết HĐLĐ (< 18 tuổi) → yêu_cầu → đồng ý người đại diện",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R11",
+    "name": "bằng_mức",
+    "description": "X có giá trị / mức bằng Y (số liệu, tỷ lệ %)",
+    "domain": "chế_độ | phụ_cấp",
+    "range": "giá_trị",
+    "example": "Lương thử việc → bằng_mức → ít nhất 85% lương chính thức",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R12",
+    "name": "do_cơ_quan",
+    "description": "X được thực hiện / quản lý bởi cơ quan Y",
+    "domain": "thủ_tục | hoạt_động",
+    "range": "cơ_quan",
+    "example": "Đăng ký nội quy lao động → do_cơ_quan → Sở LĐTBXH",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R13",
+    "name": "dẫn_đến",
+    "description": "Hành vi / sự kiện X dẫn đến hệ quả Y",
+    "domain": "hành_vi | sự_kiện",
+    "range": "hệ_quả",
+    "example": "Đơn phương chấm dứt HĐLĐ trái luật → dẫn_đến → bồi thường",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R14",
+    "name": "bao_gồm",
+    "description": "X bao gồm / chứa các thành phần Y (part-of)",
+    "domain": "khái_niệm",
+    "range": "khái_niệm",
+    "example": "HĐLĐ → bao_gồm → công việc, địa điểm, lương, thời hạn...",
+    "rel_type": "R_hirer"
+  },
+  {
+    "id": "R15",
+    "name": "xử_lý_bằng",
+    "description": "Vi phạm / tranh chấp X được xử lý bằng biện pháp Y",
+    "domain": "vi_phạm | tranh_chấp",
+    "range": "biện_pháp",
+    "example": "Vi phạm kỷ luật → xử_lý_bằng → khiển trách",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R16",
+    "name": "trước_khi",
+    "description": "X phải thực hiện trước khi làm Y (quy trình)",
+    "domain": "thủ_tục",
+    "range": "thủ_tục",
+    "example": "Hòa giải → trước_khi → khởi kiện tại Tòa án",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R17",
+    "name": "tương_đương",
+    "description": "X tương đương / đồng nghĩa với Y",
+    "domain": "khái_niệm",
+    "range": "khái_niệm",
+    "example": "NLĐ → tương_đương → Người lao động",
+    "rel_type": "R_hirer"
+  },
+  {
+    "id": "R18",
+    "name": "có_mức_phạt",
+    "description": "Vi phạm X chịu mức xử lý / chế tài Y",
+    "domain": "vi_phạm",
+    "range": "chế_tài",
+    "example": "Quấy rối tình dục → có_mức_phạt → sa thải",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R19",
+    "name": "trong_phạm_vi",
+    "description": "X chỉ áp dụng trong phạm vi / giới hạn Y",
+    "domain": "quy_định",
+    "range": "phạm_vi",
+    "example": "Làm thêm giờ → trong_phạm_vi → không quá 40h/tháng",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R20",
+    "name": "được_quy_định_tại",
+    "description": "X được quy định chi tiết tại điều khoản Y",
+    "domain": "khái_niệm",
+    "range": "điều_khoản",
+    "example": "Trợ cấp thôi việc → được_quy_định_tại → Điều 46",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R21",
+    "name": "có_trách_nhiệm",
+    "description": "Chủ thể X có trách nhiệm phải thực hiện Y",
+    "domain": "auto",
+    "range": "auto",
+    "example": "Người sử dụng lao động có trách nhiệm đảm bảo an toàn lao động cho người lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R22",
+    "name": "được_bảo_vệ",
+    "description": "Chủ thể X được bảo vệ khỏi hành vi Y",
+    "domain": "auto",
+    "range": "auto",
+    "example": "Người lao động được bảo vệ khỏi các hành vi quấy rối tình dục tại nơi làm việc.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R23",
+    "name": "được_hỗ_trợ",
+    "description": "Chủ thể X được hỗ trợ trong việc thực hiện Y",
+    "domain": "auto",
+    "range": "auto",
+    "example": "Người lao động được hỗ trợ trong việc tìm kiếm việc làm.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R24",
+    "name": "có_quyền_khiếu_nại",
+    "description": "Chủ thể X có quyền khiếu nại về hành vi Y",
+    "domain": "auto",
+    "range": "auto",
+    "example": "Người lao động có quyền khiếu nại về việc không được trả lương đúng hạn.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R25",
+    "name": "được_tham_gia",
+    "description": "Chủ thể X được tham gia vào quá trình Y",
+    "domain": "auto",
+    "range": "auto",
+    "example": "Người lao động được tham gia vào các cuộc thương lượng tập thể.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R26",
+    "name": "khuyến_khích",
+    "description": "Nhà nước/NSDLĐ khuyến khích chủ thể X thực hiện hành động Y (không bắt buộc)",
+    "domain": "chủ_thể",
+    "range": "hành_động",
+    "example": "Nhà nước khuyến khích người sử dụng lao động tạo điều kiện cho lao động nữ có việc làm thường xuyên.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R27",
+    "name": "thỏa_thuận",
+    "description": "X được/phải thỏa thuận giữa hai bên về nội dung Y",
+    "domain": "khái_niệm | chế_độ",
+    "range": "nội_dung | điều_kiện",
+    "example": "Hai bên thỏa thuận hình thức trả lương trong hợp đồng lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R28",
+    "name": "có_thẩm_quyền",
+    "description": "Cơ quan/chủ thể X có thẩm quyền quyết định/giải quyết Y",
+    "domain": "cơ_quan | chủ_thể",
+    "range": "thủ_tục | quyết_định",
+    "example": "Chủ tịch UBND cấp tỉnh có thẩm quyền cấp giấy phép hoạt động cho thuê lại lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R29",
+    "name": "làm_cơ_sở",
+    "description": "X làm căn cứ/cơ sở pháp lý để thực hiện/tính toán Y",
+    "domain": "khái_niệm | quy_định",
+    "range": "hành_động | tính_toán",
+    "example": "Thang lương, bảng lương làm cơ sở để tuyển dụng, sử dụng lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R30",
+    "name": "được_tính_theo",
+    "description": "X được tính/xác định theo công thức hoặc phương pháp Y",
+    "domain": "chế_độ | tiền_lương",
+    "range": "công_thức | phương_pháp",
+    "example": "Tiền lương làm thêm giờ được tính theo tiền lương giờ thực trả nhân mức ít nhất 150%.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R31",
+    "name": "có_hiệu_lực",
+    "description": "X có hiệu lực áp dụng từ thời điểm / trong khoảng thời gian Y",
+    "domain": "quy_định | hợp_đồng",
+    "range": "thời_điểm | thời_hạn",
+    "example": "Hợp đồng lao động có hiệu lực kể từ ngày hai bên ký kết.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R32",
+    "name": "bình_đẳng_với",
+    "description": "X có quyền bình đẳng với Y (không bị phân biệt đối xử)",
+    "domain": "chủ_thể",
+    "range": "chủ_thể",
+    "example": "Lao động nữ bình đẳng với lao động nam về cơ hội việc làm.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R33",
+    "name": "được_xây_dựng_bởi",
+    "description": "X (quy chế, nội quy, kế hoạch) được xây dựng/soạn thảo bởi chủ thể Y",
+    "domain": "tài_liệu | quy_định",
+    "range": "chủ_thể | cơ_quan",
+    "example": "Nội quy lao động được xây dựng bởi người sử dụng lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R34",
+    "name": "phụ_thuộc_vào",
+    "description": "X phụ thuộc/căn cứ vào điều kiện/yếu tố Y",
+    "domain": "khái_niệm",
+    "range": "điều_kiện | yếu_tố",
+    "example": "Mức trợ cấp thôi việc phụ thuộc vào thời gian làm việc thực tế.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R35",
+    "name": "có_chính_sách",
+    "description": "Nhà nước/NSDLĐ có chính sách X đối với đối tượng Y",
+    "domain": "chủ_thể | nhà_nước",
+    "range": "chính_sách | biện_pháp",
+    "example": "Nhà nước có chính sách hỗ trợ việc làm cho người khuyết tật.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R36",
+    "name": "không_có_nghĩa_vụ",
+    "description": "Chủ thể X được miễn trừ / không có nghĩa vụ thực hiện Y",
+    "domain": "chủ_thể",
+    "range": "hành_động | nghĩa_vụ",
+    "example": "Người lao động không có nghĩa vụ làm thêm giờ khi mang thai từ tháng thứ 7.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R37",
+    "name": "được_ưu_tiên",
+    "description": "Chủ thể/đối tượng X được ưu tiên trong việc Y",
+    "domain": "chủ_thể | đối_tượng",
+    "range": "hành_động | quyền_lợi",
+    "example": "Lao động nữ được ưu tiên tuyển dụng khi có cùng trình độ.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R38",
+    "name": "giám_sát",
+    "description": "Chủ thể X có trách nhiệm giám sát/kiểm tra hoạt động Y",
+    "domain": "cơ_quan | chủ_thể",
+    "range": "hoạt_động | quá_trình",
+    "example": "Thanh tra lao động giám sát việc thực hiện pháp luật lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R39",
+    "name": "được_công_nhận",
+    "description": "X được công nhận/thừa nhận tư cách/quyền Y",
+    "domain": "chủ_thể | tổ_chức",
+    "range": "tư_cách | quyền",
+    "example": "Tổ chức đại diện người lao động được công nhận tại cơ sở.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R40",
+    "name": "chịu_trách_nhiệm_trước",
+    "description": "X chịu trách nhiệm trước cơ quan/chủ thể Y về hoạt động của mình",
+    "domain": "chủ_thể | cơ_quan",
+    "range": "cơ_quan | chủ_thể",
+    "example": "Người sử dụng lao động chịu trách nhiệm trước pháp luật về an toàn lao động.",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R41",
+    "name": "đồng_xuất_hiện",
+    "description": "Keyphrase X và keyphrase Y cùng xuất hiện trong một Điều luật (co-occurrence)",
+    "domain": "keyphrase",
+    "range": "keyphrase",
+    "example": "tiền lương → đồng_xuất_hiện → HĐLĐ (cùng Điều 21)",
+    "rel_type": "R_Phrases"
+  },
+  {
+    "id": "R42",
+    "name": "không_vượt_quá",
+    "description": "X không được vượt quá giá trị/mức Y",
+    "domain": "quy_định|thời_gian",
+    "range": "giá_trị|mức",
+    "example": "Thời giờ làm việc → không_vượt_quá → 8 giờ/ngày",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R43",
+    "name": "tối_thiểu",
+    "description": "X phải đạt tối thiểu mức Y",
+    "domain": "quy_định|chế_độ",
+    "range": "giá_trị|mức",
+    "example": "Lương thử việc → tối_thiểu → 85%",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R44",
+    "name": "tối_đa",
+    "description": "X không được vượt quá mức tối đa Y",
+    "domain": "quy_định|thời_gian",
+    "range": "giá_trị|mức",
+    "example": "Làm thêm giờ → tối_đa → 40 giờ/tháng",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R45",
+    "name": "trong_thời_hạn",
+    "description": "X phải thực hiện trong thời hạn Y",
+    "domain": "hành_động|thủ_tục",
+    "range": "thời_gian",
+    "example": "Báo trước → trong_thời_hạn → 30 ngày",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R46",
+    "name": "khi_vi_phạm",
+    "description": "Khi X vi phạm thì bị xử lý Y",
+    "domain": "hành_vi",
+    "range": "hình_thức_xử_lý",
+    "example": "Tiết lộ bí mật → khi_vi_phạm → sa thải",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R47",
+    "name": "trừ_trường_hợp",
+    "description": "Quy định X không áp dụng khi Y",
+    "domain": "quy_định",
+    "range": "trường_hợp",
+    "example": "Cấm sa thải → trừ_trường_hợp → vi phạm nghiêm trọng",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R48",
+    "name": "được_trả",
+    "description": "X được trả/nhận khoản Y",
+    "domain": "chủ_thể",
+    "range": "khoản_tiền|chế_độ",
+    "example": "NLĐ → được_trả → trợ cấp thôi việc",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R49",
+    "name": "phải_thông_báo",
+    "description": "X phải thông báo cho Y trước khi thực hiện",
+    "domain": "chủ_thể",
+    "range": "chủ_thể|nội_dung",
+    "example": "NLĐ → phải_thông_báo → NSDLĐ",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R50",
+    "name": "được_nghỉ",
+    "description": "X được nghỉ/hưởng chế độ Y",
+    "domain": "chủ_thể",
+    "range": "chế_độ_nghỉ",
+    "example": "NLĐ → được_nghỉ → 12 ngày/năm",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R51",
+    "name": "bị_xử_lý",
+    "description": "X bị xử lý bằng hình thức Y khi vi phạm",
+    "domain": "chủ_thể|hành_vi",
+    "range": "hình_thức_kỷ_luật",
+    "example": "NLĐ trộm cắp → bị_xử_lý → sa thải",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R52",
+    "name": "phải_bồi_thường",
+    "description": "X phải bồi thường cho Y",
+    "domain": "chủ_thể",
+    "range": "khoản_tiền|thiệt_hại",
+    "example": "NSDLĐ sa thải trái luật → phải_bồi_thường → tiền lương",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R53",
+    "name": "có_thời_gian",
+    "description": "X có thời gian/thời hạn là Y",
+    "domain": "chế_độ|hợp_đồng",
+    "range": "thời_gian",
+    "example": "Thử việc → có_thời_gian → 60 ngày",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R54",
+    "name": "do_quyết_định",
+    "description": "X do Y quyết định/ban hành",
+    "domain": "quy_định|chính_sách",
+    "range": "chủ_thể|cơ_quan",
+    "example": "Mức lương tối thiểu → do_quyết_định → Chính phủ",
+    "rel_type": "R_conc"
+  },
+  {
+    "id": "R55",
+    "name": "gồm_nội_dung",
+    "description": "X bao gồm/chứa nội dung Y",
+    "domain": "văn_bản|hợp_đồng",
+    "range": "nội_dung",
+    "example": "HĐLĐ → gồm_nội_dung → tiền lương",
+    "rel_type": "R_conc"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "version": "V2.0",
+  "raw_triples": 1469,
+  "e1_edges": 1308,
+  "e2_edges": 1892,
+  "total_edges": 3200,
+  "beta": 0.92,
+  "alpha": 0.15,
+  "c_min": 0.5
+}
